@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 276" width="480" height="276">
+  <rect width="480" height="276" fill="#F8F6F1" rx="4"/>
+
+  <!-- Unit disk x1^2 + x2^2 < 1 -->
+  <circle cx="166" cy="140" r="94" fill="#DCE6F0" fill-opacity="0.35" stroke="#1C1B18" stroke-width="2.2" stroke-dasharray="6,4"/>
+
+  <!-- Coordinate axes -->
+  <line x1="54.0" y1="140.0" x2="278.8" y2="140.0" stroke="#6B655B" stroke-width="1.4"/>
+  <polygon points="284.0,140.0 276.0,143.4 278.2,140.0 276.0,136.6" fill="#6B655B"/>
+  <line x1="166.0" y1="252.0" x2="166.0" y2="29.2" stroke="#6B655B" stroke-width="1.4"/>
+  <polygon points="166.0,24.0 169.4,32.0 166.0,29.8 162.6,32.0" fill="#6B655B"/>
+  <text x="288.0" y="145.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" text-anchor="start">x</text>
+  <text x="298.0" y="149.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-size="11" text-anchor="start">1</text>
+  <text x="178.0" y="32.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" text-anchor="start">x</text>
+  <text x="188.0" y="36.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-size="11" text-anchor="start">2</text>
+
+  <!-- Hyperbolic geodesics = Euclidean chords -->
+  <line x1="89.0" y1="86.1" x2="253.2" y2="104.8" stroke="#265C8F" stroke-width="2.2"/>
+  <line x1="89.0" y1="193.9" x2="251.2" y2="179.7" stroke="#265C8F" stroke-width="1.7" opacity="0.75"/>
+
+  <circle cx="89.0" cy="86.1" r="3.5" fill="#F8F6F1" stroke="#265C8F" stroke-width="1.8"/>
+  <circle cx="253.2" cy="104.8" r="3.5" fill="#F8F6F1" stroke="#265C8F" stroke-width="1.8"/>
+
+  <!-- Polar radius vector r and angle theta -->
+  <line x1="166" y1="140" x2="208" y2="100" stroke="#B84A27" stroke-width="2"/>
+  <path d="M 192 140 A 26 26 0 0 0 184.8 122.1" fill="none" stroke="#B84A27" stroke-width="1.6"/>
+    <text x="200.0" y="130.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="15" text-anchor="middle">&#952;</text>
+    <text x="190.0" y="112.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="15" text-anchor="middle">r</text>
+
+  <!-- Points x and y -->
+  <circle cx="144" cy="106" r="4.8" fill="#1C1B18"/>
+    <text x="132.0" y="123.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="16" text-anchor="middle">x</text>
+  <circle cx="208" cy="100" r="4.8" fill="#B84A27"/>
+    <text x="220.0" y="90.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="16" text-anchor="middle">y</text>
+
+  <!-- Metric & curvature summary box on right -->
+  <rect x="326" y="56" width="142" height="162" rx="6" fill="#EFEAE0" stroke="#6B655B" stroke-width="1"/>
+    <text x="397.0" y="78.0" fill="#1C1B18" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="bold" font-size="12.5" text-anchor="middle">Klein Disk Model</text>
+    <text x="397.0" y="98.0" fill="#6B655B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="11.5" text-anchor="middle">Boundary: r = 1</text>
+    <text x="397.0" y="118.0" fill="#265C8F" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="11.5" text-anchor="middle">Geodesics: chords</text>
+    <text x="397.0" y="146.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="12.5" text-anchor="middle">ds&#178; = dr&#178;/(1&#8722;r&#178;)&#178;</text>
+    <text x="397.0" y="166.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="12.5" text-anchor="middle">+ r&#178;d&#952;&#178;/(1&#8722;r&#178;)</text>
+    <text x="397.0" y="194.0" fill="#6B655B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="11.5" text-anchor="middle">Constant curvature:</text>
+    <text x="397.0" y="211.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="14" text-anchor="middle">K = &#8722;1,  R = &#8722;2</text>
+
+</svg>

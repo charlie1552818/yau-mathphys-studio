@@ -29,7 +29,7 @@ export interface StudyIndex {
 export const STUDY_INDEX: StudyIndex = {
   "meta": {
     "courseTitle": "丘成桐大学生数学竞赛 · 数学物理方向",
-    "textbookVersion": "官方 Syllabus（Ⅵ）6 大模块 · 剑桥 David Tong 全 7 册 + Kardar MIT 8.333 + Carroll / Blau / Srednicki / Coleman 开源原著",
+    "textbookVersion": "官方 Syllabus（Ⅵ）6 大模块 · 已全本上传本地 21 部指定经典教材与名校开源专著（Landau/Goldstein/Arnold/Griffiths/Tong 7册/Kardar/Carroll/Blau/Srednicki/Coleman）",
     "examFormat": [
       {
         "name": "半决赛笔试",
@@ -49,7 +49,7 @@ export const STUDY_INDEX: StudyIndex = {
       }
     ],
     "verifiedQuotesCount": 18,
-    "wordParagraphsIndexed": 1301,
+    "wordParagraphsIndexed": 946,
     "pptSlidesIndexed": 1589
   },
   "chapters": [
@@ -115,7 +115,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "最小作用量、广义诺特定理与非定常约束雅可比积分",
       "syllabusTag": "Module 1 · 拉格朗日与诺特",
       "anchorCount": 1,
-      "searchText": "最小作用量、广义诺特定理与非定常约束雅可比积分 Module 1 · 拉格朗日与诺特 广义诺特定理：δL = ε dF/dt ⇒ 守恒荷 Q = ∑ p_i δq_i - F 循环坐标 ∂L/∂q_k = 0 立即导出广义动量守恒，先消元再做小角展开 非定常驱动约束（2025 Written P1 旋转圆环）下机械能 E 不守恒，但 ∂L/∂t=0 保证 H = T_2 - T_0 + V 守恒"
+      "searchText": "最小作用量、广义诺特定理与非定常约束雅可比积分 Module 1 · 拉格朗日与诺特 广义诺特定理：$\\delta L = \\epsilon \\frac{\\mathrm{d}F}{\\mathrm{d}t} \\implies Q = \\sum_i p_i \\delta q_i - F$ 守恒 循环坐标 $\\partial L/\\partial q_k = 0$ 立即导出广义动量守恒，先消元再做微幅展开 非定常驱动约束（2025 Written P1 旋转圆环）下机械能 $E$ 不守恒，但 $\\partial L/\\p"
     },
     {
       "id": "kc-ch1-2",
@@ -123,7 +123,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "开普勒 LRL 隐藏对称、滑移摆微振动与刚体欧拉方程",
       "syllabusTag": "Module 1 · 开普勒与刚体",
       "anchorCount": 1,
-      "searchText": "开普勒 LRL 隐藏对称、滑移摆微振动与刚体欧拉方程 Module 1 · 开普勒与刚体 开普勒势 V=-k/r 存在 Laplace-Runge-Lenz 守恒矢量 A = p×L - mk r̂，生成 SO(4) 对称 滑移单摆与圆锥摆（2026 Written P1）：以共同质心为轴列半径比并检查 M→∞ 极限 自由刚体主轴欧拉方程 I_1 ω̇_1 - (I_2-I_3)ω_2 ω_3 = 0：绕中间主轴 I_2 转动线性不稳定"
+      "searchText": "开普勒 LRL 隐藏对称、滑移摆微振动与刚体欧拉方程 Module 1 · 开普勒与刚体 开普勒势 $V=-k/r$ 存在 Laplace-Runge-Lenz 矢量 $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$，生成 $SO(4)$ 隐藏对称 滑移单摆与圆锥摆（2026 Written P1）：以共同质心为轴列半径比并检查 $M\\to\\infty$ 极限 自由刚体欧拉方程 $I_1\\dot\\omega_1 - (I_2-I_3)\\om"
     },
     {
       "id": "kc-ch1-3",
@@ -131,7 +131,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "泊松括号代数、刘维尔定理、正则变换与 Hamilton-Jacobi",
       "syllabusTag": "Module 1 · 哈密顿正则体系",
       "anchorCount": 1,
-      "searchText": "泊松括号代数、刘维尔定理、正则变换与 Hamilton-Jacobi Module 1 · 哈密顿正则体系 变换正则 ⇔ 保持基本泊松括号 {Q_i,P_j}=δ_ij 或 p dq - P dQ = dF 为全微分 泊松定理：{A,H}={B,H}=0 ⇒ {{A,B},H}=0；相空间体积元 ω^n/n! 守恒（刘维尔定理） 作用量变量 I = (1/2π)∮ p dq 为绝热不变量；分离变量解 H-J 方程 ∂S/∂t + H(q,∂S/∂q)=0"
+      "searchText": "泊松括号代数、刘维尔定理、正则变换与 Hamilton-Jacobi Module 1 · 哈密顿正则体系 正则变换充要条件：保持基本泊松括号 $\\{Q_i,P_j\\}=\\delta_{ij}$ 或 $p\\,\\mathrm{d}q - P\\,\\mathrm{d}Q = \\mathrm{d}F$ 泊松定理：$\\{A,H\\}=\\{B,H\\}=0 \\implies \\{\\{A,B\\},H\\}=0$；相空间体积元 $\\omega^n/n!$ 守恒（刘维尔定理） 作用量变量 $I = \\frac{1}{2\\pi}\\oint "
     },
     {
       "id": "kc-ch2-1",
@@ -139,7 +139,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "拉普拉斯边值、球面镜像法与同轴线圈近轴磁场展开",
       "syllabusTag": "Module 2 · 静电磁与边值",
       "anchorCount": 1,
-      "searchText": "拉普拉斯边值、球面镜像法与同轴线圈近轴磁场展开 Module 2 · 静电磁与边值 接地导体球镜像法：q' = -(R/d)q 位于 d' = R²/d，利用反演几何直接等势 亥姆霍兹双线圈（2026 Written P2）：中心 B_z''(0)=0 锁定最优间距 h = a 无源轴对称近轴场绝招：由 ∇·B=0 一步得 B_ρ(ρ,z) ≈ -(ρ/2) ∂_z B_z(0,z)"
+      "searchText": "拉普拉斯边值、球面镜像法与同轴线圈近轴磁场展开 Module 2 · 静电磁与边值 接地导体球镜像法：$q' = -\\frac{R}{d}q$ 位于 $d' = \\frac{R^2}{d}$，利用反演几何直接满足球面等势 亥姆霍兹双线圈（2026 Written P2）：令中心 $B_z''(0)=0$ 锁定最优间距 $h = a$ 无源轴对称近轴磁场绝招：由 $\\nabla\\cdot\\mathbf{B}=0$ 一步得 $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial"
     },
     {
       "id": "kc-ch2-2",
@@ -147,7 +147,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "麦克斯韦规范对称、坡印廷守恒、波包衍射与拉莫尔辐射",
       "syllabusTag": "Module 2 · 电磁波与波包",
       "anchorCount": 1,
-      "searchText": "麦克斯韦规范对称、坡印廷守恒、波包衍射与拉莫尔辐射 Module 2 · 电磁波与波包 洛伦兹规范 ∂_μ A^μ = 0 使方程退耦为 □A^μ = μ_0 J^μ，并保留 □χ = 0 残余规范自由度 有限横向宽度波包 E_0(x,y)（2025 Written P2）：∇·E=0 迫使出现纵向分量 E_z ≈ (i/k) ∇_⊥·E_⊥ 电偶极拉莫尔辐射功率 P = μ_0 |p̈|²/(6πc)；矩形波导主模 TE_10，布儒斯特角 tanθ_B = n_2/n_1"
+      "searchText": "麦克斯韦规范对称、坡印廷守恒、波包衍射与拉莫尔辐射 Module 2 · 电磁波与波包 洛伦兹规范 $\\partial_\\mu A^\\mu = 0$ 使方程退耦为 $\\Box A^\\mu = \\mu_0 J^\\mu$，保留 $\\Box\\chi = 0$ 残余自由度 有限横向宽度波包 $E_0(x,y)$（2025 Written P2）：$\\nabla\\cdot\\mathbf{E}=0$ 迫使出现纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\pe"
     },
     {
       "id": "kc-ch2-3",
@@ -155,7 +155,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "协变场强 F_μν、d 维 Maxwell、Born-Infeld 与高斯环绕数",
       "syllabusTag": "Module 2 · 协变与前沿拓展",
       "anchorCount": 1,
-      "searchText": "协变场强 F_μν、d 维 Maxwell、Born-Infeld 与高斯环绕数 Module 2 · 协变与前沿拓展 两项独立洛伦兹不变量：F_μν F^μν = 2(B²-E²/c²) 与 F̃_μν F^μν ∝ E·B d 维自由光子偏振数为 d-2（d=2 无传播光子，d=4 具电磁对偶与经典共形不变性） Born-Infeld（2025 Ind P1）：D = ∂L/∂E 仍满足高斯定律，E(0)=b 有限且总自能收敛；安培环路导高斯环绕数"
+      "searchText": "协变场强 F_μν、d 维 Maxwell、Born-Infeld 与高斯环绕数 Module 2 · 协变与前沿拓展 两项独立洛伦兹不变量：$F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2-E^2/c^2)$ 与 $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$ $d$ 维无质量光子自由偏振数为 $d-2$（$d=2$ 无传播光子，$d=4$ 具电磁对偶与 $T^\\mu_{\\;\\mu}=0$） Born-Infeld（2025"
     },
     {
       "id": "kc-ch3-1",
@@ -163,7 +163,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "四大热力学势、麦克斯韦关系、正则涨落与黑洞负热容",
       "syllabusTag": "Module 3 · 热力学与涨落",
       "anchorCount": 1,
-      "searchText": "四大热力学势、麦克斯韦关系、正则涨落与黑洞负热容 Module 3 · 热力学与涨落 勒让德变换统一 (U,F,H,G,Ω)，混合偏导立得麦克斯韦关系如 (∂S/∂V)_T = (∂P/∂T)_V 正则系综能量涨落 ⟨(ΔE)²⟩ = k_B T² C_V 保证正常广延系统 C_V ≥ 0 黑洞/自引力系统（2025 Team P2）：凸熵 S∝E² 致 Z(β) 发散、微正则与正则不等价，C = -2S < 0"
+      "searchText": "四大热力学势、麦克斯韦关系、正则涨落与黑洞负热容 Module 3 · 热力学与涨落 勒让德变换统一 $(U,F,H,G,\\Omega)$，混合偏导立得麦克斯韦关系 $\\left(\\frac{\\partial S}{\\partial V}\\right)_T = \\left(\\frac{\\partial P}{\\partial T}\\right)_V$ 正则系综能量涨落 $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V$ 保证正常广延系统 $C_V \\ge 0$ 黑洞/自引力系统（2"
     },
     {
       "id": "kc-ch3-2",
@@ -171,7 +171,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "巨正则配分函数、通用物态方程、BEC 与 1D 无质量玻色子",
       "syllabusTag": "Module 3 · 量子统计气体",
       "anchorCount": 1,
-      "searchText": "巨正则配分函数、通用物态方程、BEC 与 1D 无质量玻色子 Module 3 · 量子统计气体 一般 d 维色散 ε∝k^s 理想气体通用物态方程：PV = (s/d) U 1D 无质量单偏振玻色子（2023 Written P4）：计左右行因子 2，U = πL(k_B T)²/(6ħc)，对应 CFT c=1 非相对论玻色气体（s=2）仅在 d > 2 存在有限温 BEC；3D 费米能 ε_F ∝ n^(2/3)"
+      "searchText": "巨正则配分函数、通用物态方程、BEC 与 1D 无质量玻色子 Module 3 · 量子统计气体 一般 $d$ 维色散 $\\varepsilon\\propto k^s$ 理想气体通用物态方程：$PV = \\frac{s}{d}U$ 1D 无质量单偏振玻色子（2023 Written P4）：计左右行因子 $2$，$U = \\frac{\\pi L(k_B T)^2}{6\\hbar c}$，对应 CFT $c=1$ 非相对论玻色气体（$s=2$）仅在 $d > 2$ 存在有限温 BEC；3D 非相对论费米能 $\\var"
     },
     {
       "id": "kc-ch3-3",
@@ -179,7 +179,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "1D/2D 伊辛精确解、朗道平均场与 1D 长程伊辛临界性",
       "syllabusTag": "Module 3 · 伊辛与相变",
       "anchorCount": 1,
-      "searchText": "1D/2D 伊辛精确解、朗道平均场与 1D 长程伊辛临界性 Module 3 · 伊辛与相变 1D 最近邻短程伊辛 T_c = 0；2D 正方格子 Kramers-Wannier 自对偶 sinh(2J/k_B T_c)=1 朗道自由能 f = f_0 + a(T-T_c)m² + bm⁴ - hm 导出经典临界指数 (α,β,γ,δ) = (0, 1/2, 1, 3) 1D 长程伊辛 J(r)∝r^(-α)（2025 Ind P2）：1 < α ≤ 2 时畴壁能量发散从而存在有限 T_c(α) > 0"
+      "searchText": "1D/2D 伊辛精确解、朗道平均场与 1D 长程伊辛临界性 Module 3 · 伊辛与相变 1D 最近邻短程伊辛 $T_c = 0$；2D 正方格子 Kramers-Wannier 自对偶 $\\sinh\\left(\\frac{2J}{k_B T_c}\\right)=1$ 朗道自由能 $f = f_0 + a(T-T_c)m^2 + bm^4 - hm$ 导出平均场临界指数 $(\\alpha,\\beta,\\gamma,\\delta)=(0,\\frac{1}{2},1,3)$ 1D 长程伊辛 $J(r)\\propto"
     },
     {
       "id": "kc-ch4-1",
@@ -187,7 +187,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "Wigner 对称定理、反幺正时间反演 Θ 与 Kramers 简并",
       "syllabusTag": "Module 4 · 对称与时间反演",
       "anchorCount": 1,
-      "searchText": "Wigner 对称定理、反幺正时间反演 Θ 与 Kramers 简并 Module 4 · 对称与时间反演 若 Θ 为幺正算符则推出 ΘHΘ⁻¹=-H 致能谱无下界，故 Θ 必须反幺正（Θi=-iΘ，2022 Written P1） 给定 Θ|x⟩=|x⟩，反线性展开直接给出 ⟨x|Θ|ψ⟩ = ψ(x)*，1D 非简并束缚态可重新定相为纯实函数 半整数自旋 Θ²=-1 ⇒ ⟨Θψ|ψ⟩=0，每个能级至少二重 Kramers 简并"
+      "searchText": "Wigner 对称定理、反幺正时间反演 Θ 与 Kramers 简并 Module 4 · 对称与时间反演 若 $\\Theta$ 幺正则推出 $\\Theta H\\Theta^{-1}=-H$ 致能谱无下界，故 $\\Theta$ 必反幺正（$\\Theta i=-i\\Theta$，2022 P1） 给定 $\\Theta|x\\rangle=|x\\rangle$，反线性展开证 $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$，1D 非简并束缚态可取纯实函数 半整数自旋 $\\Theta^2"
     },
     {
       "id": "kc-ch4-2",
@@ -195,7 +195,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "2D 谐振子手性对角化、SU(2) 对称、朗道能级与 Berry 相",
       "syllabusTag": "Module 4 · 谐振子与磁场",
       "anchorCount": 1,
-      "searchText": "2D 谐振子手性对角化、SU(2) 对称、朗道能级与 Berry 相 Module 4 · 谐振子与磁场 2D 各向同性谐振子（2023 Written P2）：手性算符 a_±=(a_x∓ia_y)/√2 同时对角化 H 与 L_z，简并度 N+1 垂直磁场中力学动量 [π_x,π_y]=iħqB 直接给出朗道能级 ħω_c(n+1/2) 与单位面积简并度 |qB|/(2πħ) 参数闭合回路绝热演化获得几何相位 γ_n(C) = i∮⟨n|∇_R n⟩·dR = ∬ Ω_n·dS（独立于演化速率）"
+      "searchText": "2D 谐振子手性对角化、SU(2) 对称、朗道能级与 Berry 相 Module 4 · 谐振子与磁场 2D 各向同性谐振子（2023 P2）：手性算符 $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ 同时对角化 $H$ 与 $L_z$，简并度 $N+1$ 垂直磁场力学动量 $[\\pi_x,\\pi_y]=i\\hbar qB$ 直接给出朗道能级 $\\hbar\\omega_c(n+\\frac{1}{2})$ 与单位面积简并度 $\\frac{|qB|}{2\\pi\\hbar}$ 参"
     },
     {
       "id": "kc-ch4-3",
@@ -203,7 +203,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "微扰变分、Hellmann-Feynman、玻恩散射与光学定理",
       "syllabusTag": "Module 4 · 微扰与散射",
       "anchorCount": 1,
-      "searchText": "微扰变分、Hellmann-Feynman、玻恩散射与光学定理 Module 4 · 微扰与散射 基态二阶微扰永不升高 E_0^(2) ≤ 0；变分试探波函数误差 O(ε) 给出能量误差 O(ε²) Hellmann-Feynman 定理 ∂E_n/∂λ = ⟨n|∂H/∂λ|n⟩ 速算氢原子与谐振子期望值 一阶玻恩近似 f(q) = -(m/2πħ²)∫e^(-iq·r)V(r)d³r；光学定理 σ_tot = (4π/k) Im f(0)"
+      "searchText": "微扰变分、Hellmann-Feynman、玻恩散射与光学定理 Module 4 · 微扰与散射 基态二阶微扰永不升高 $E_0^{(2)} \\le 0$；变分试探态误差 $O(\\epsilon)$ 给出能量误差 $O(\\epsilon^2)$ 海尔曼-费曼定理 $\\frac{\\partial E_n}{\\partial\\lambda} = \\langle n|\\frac{\\partial H}{\\partial\\lambda}|n\\rangle$ 速算氢原子与谐振子期望值 一阶玻恩近似 $f(\\mathbf{q}"
     },
     {
       "id": "kc-ch5-1",
@@ -211,7 +211,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "拉格朗日速求克氏符、Killing 矢量方程与二阶导恒等式",
       "syllabusTag": "Module 5 · 曲率与 Killing",
       "anchorCount": 1,
-      "searchText": "拉格朗日速求克氏符、Killing 矢量方程与二阶导恒等式 Module 5 · 曲率与 Killing 绝不硬套 40 分量公式：由测地线拉格朗日量 L=½ g_μν ẋ^μ ẋ^ν 列欧拉-拉格朗日方程秒读全部非零 Γ Killing 方程 ∇_μ k_ν + ∇_ν k_μ = 0（2022 Written P3）保证沿仿射测地线 k_μ u^μ = const 三式轮换 + 第一 Bianchi 恒等式推出 ∇_μ∇_ν k_ρ = R^σ_μνρ k_σ 与 □k_μ = -R_μν k^ν"
+      "searchText": "拉格朗日速求克氏符、Killing 矢量方程与二阶导恒等式 Module 5 · 曲率与 Killing 绝不硬套 40 分量公式：由测地线拉氏量 $L=\\frac{1}{2}g_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu$ 列欧拉-拉格朗日方程秒读全部非零 $\\Gamma^\\lambda_{\\mu\\nu}$ Killing 方程 $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$（2022 P3）保证沿仿射测地线 $k_\\mu u^\\mu = \\text{const}"
     },
     {
       "id": "kc-ch5-2",
@@ -219,7 +219,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "爱因斯坦-希尔伯特变分、史瓦西有效势、ISCO 与 Kruskal",
       "syllabusTag": "Module 5 · 史瓦西与爱因斯坦",
       "anchorCount": 1,
-      "searchText": "爱因斯坦-希尔伯特变分、史瓦西有效势、ISCO 与 Kruskal Module 5 · 史瓦西与爱因斯坦 关键变分恒等式 δ√(-g) = -½√(-g) g_μν δg^μν；4D 取迹得 R = 4Λ - 8πG T 史瓦西有效势仅比牛顿多 -GML²/r³：大质量粒子 ISCO=6GM，光子球 r=3GM，光线偏折 4GM/(c²b) r=2GM 处 Kretschmann 标量 48G²M²/r⁶ 有限为坐标奇点（Kruskal 延拓）；Birkhoff 定理禁戒球对称引力波"
+      "searchText": "爱因斯坦-希尔伯特变分、史瓦西有效势、ISCO 与 Kruskal Module 5 · 史瓦西与爱因斯坦 关键变分恒等式 $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$；4D 场方程取迹得 $R = 4\\Lambda - 8\\pi G T$ 史瓦西有效势仅比牛顿多 $-\\frac{GML^2}{r^3}$：大质量粒子 $\\text{ISCO}=6GM$，光子球 $r=3GM$，光线偏折 $\\frac{4GM}{c^2 b"
     },
     {
       "id": "kc-ch5-3",
@@ -227,7 +227,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "霍金辐射蒸发寿命、原初黑洞阈值、引力波与 FLRW",
       "syllabusTag": "Module 5 · 黑洞蒸发与宇宙学",
       "anchorCount": 1,
-      "searchText": "霍金辐射蒸发寿命、原初黑洞阈值、引力波与 FLRW Module 5 · 黑洞蒸发与宇宙学 霍金温度 T_H = ħc³/(8πGMk_B)，蒸发功率 P ∝ M⁻²，总寿命 τ = 5120π G² M³/(ħc⁴)（2024 Ind P3） 宇宙年龄蒸发极限 M_max ≈ 1.7×10¹¹ kg，最后 1 秒蒸发 ≈ 2.3×10⁵ kg；极端电荷 Q_ext = √(4πε_0 G) M 平直 FLRW：辐射 a∝t^(1/2)、尘埃 a∝t^(2/3)、Λ 主导 a∝e^(Ht)；线性引力波最低阶为质量四"
+      "searchText": "霍金辐射蒸发寿命、原初黑洞阈值、引力波与 FLRW Module 5 · 黑洞蒸发与宇宙学 霍金温度 $T_H = \\frac{\\hbar c^3}{8\\pi GM k_B}$，蒸发功率 $P\\propto M^{-2}$，总寿命 $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$（2024 Ind P3） 宇宙年龄原初黑洞阈值 $M_{\\max}\\approx 1.7\\times 10^{11}\\,\\text{kg}$，最后 1 秒蒸发 $\\approx 2.3\\times 10"
     },
     {
       "id": "kc-ch6-1",
@@ -235,7 +235,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "诺特流、标量场微因果性、库仑规范横向 δ^⊥ 与 Klein 佯谬",
       "syllabusTag": "Module 6 · 自由场与规范量子化",
       "anchorCount": 1,
-      "searchText": "诺特流、标量场微因果性、库仑规范横向 δ^⊥ 与 Klein 佯谬 Module 6 · 自由场与规范量子化 实标量场 [ϕ(x),π(y)] = iδ³(x-y) 保证类空间隔 [ϕ(x),ϕ(y)]=0；复标量 U(1) 荷计粒子减反粒子数 库仑规范 ∇·A=0（2025 Ind P3）：高斯定律消 A_0，必须用横向 δ_ij^⊥ 投影对易子，余 d-2 偏振 阶跃势背景标量场量子化（2024 Team P2）：区分 x→±∞ 正频模与 Bogoliubov 变换粒子对产生"
+      "searchText": "诺特流、标量场微因果性、库仑规范横向 δ^⊥ 与 Klein 佯谬 Module 6 · 自由场与规范量子化 实标量场 $[\\phi(\\mathbf{x},t),\\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$ 保证类空间隔微因果性 $[\\phi(x),\\phi(y)]=0$ 库仑规范 $\\nabla\\cdot\\mathbf{A}=0$（2025 Ind P3）：高斯定律消 $A_0$，必须用横向 $\\delta_{ij}^\\perp$ "
     },
     {
       "id": "kc-ch6-2",
@@ -243,7 +243,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "狄拉克反对易量子化、γ 矩阵迹、Wick 定理与 LSZ 约化",
       "syllabusTag": "Module 6 · 旋量与费曼图",
       "anchorCount": 1,
-      "searchText": "狄拉克反对易量子化、γ 矩阵迹、Wick 定理与 LSZ 约化 Module 6 · 旋量与费曼图 克利福德代数 {γ^μ,γ^ν}=2η^μν，Tr(γ^μ γ^ν)=4η^μν，奇数个 γ 矩阵迹恒为零 旋量场必须反对易量子化以保证哈密顿量正定（泡利不相容）；每条费米子闭环乘 (-1) 费曼传播子 i/(p²-m²+iε)；Wick 全收缩生成费曼图；LSZ 截除外腿极点提取在壳 S 矩阵元"
+      "searchText": "狄拉克反对易量子化、γ 矩阵迹、Wick 定理与 LSZ 约化 Module 6 · 旋量与费曼图 克利福德代数 $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}\\mathbf{1}_4$，$\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu)=4\\eta^{\\mu\\nu}$，奇数个 $\\gamma$ 矩阵迹恒为零 旋量场必须反对易量子化以保证哈密顿量正定（泡利不相容）；每条费米子闭环乘 $(-1)$ 费曼传播子 $\\tilde D_F(p)=\\frac{"
     },
     {
       "id": "kc-ch6-3",
@@ -251,7 +251,7 @@ export const STUDY_INDEX: StudyIndex = {
       "title": "连通泛函 W[J]、O(N) 基本/伴随自发破缺与非线性 σ 模型",
       "syllabusTag": "Module 6 · 路径积分与 SSB",
       "anchorCount": 1,
-      "searchText": "连通泛函 W[J]、O(N) 基本/伴随自发破缺与非线性 σ 模型 Module 6 · 路径积分与 SSB 路径积分：Z[J]=e^(iW[J])，W[J]=-i ln Z[J] 生成连通图，勒让德变换 Γ[ϕ] 生成 1PI 顶角 O(N) 基本表示破缺到 O(N-1)（2025 Team P1）：真空流形 S^(N-1)，N-1 个无质量 Goldstone + 1 个重 Higgs 低能冻结径向模得 G/H 非线性 σ 模型有效作用量 L_eff = ½ v² g_ij(π) ∂_μ π^i ∂^μ π^j"
+      "searchText": "连通泛函 W[J]、O(N) 基本/伴随自发破缺与非线性 σ 模型 Module 6 · 路径积分与 SSB 路径积分：$Z[J]=e^{iW[J]}$，$W[J]=-i\\ln Z[J]$ 生成连通图，勒让德变换 $\\Gamma[\\phi_{\\text{cl}}]$ 生成 1PI 顶角 $O(N)$ 基本表示破缺到 $O(N-1)$（2025 Team P1）：真空流形 $S^{N-1}$，$N-1$ 个无质量 Goldstone + 1 个重 Higgs 低能冻结径向模得 $G/H$ 非线性 $\\sigma$ 模"
     }
   ],
   "problemIndex": [

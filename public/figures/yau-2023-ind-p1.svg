@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 275" width="480" height="275">
+  <rect width="480" height="275" fill="#F8F6F1" rx="4"/>
+
+  <!-- Shaded regions V1 (x<0) and V2 (x>0) -->
+  <rect x="40" y="22" width="200" height="236" fill="#DCE6F0" opacity="0.32"/>
+  <rect x="240" y="22" width="200" height="236" fill="#F3E2DC" opacity="0.32"/>
+
+  <!-- Potential region labels -->
+  <text x="92.0" y="52.0" fill="#265C8F" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" text-anchor="start">V</text>
+  <text x="102.0" y="56.0" fill="#265C8F" font-family="Georgia, 'Times New Roman', serif" font-size="13" text-anchor="start">1</text>
+    <text x="142.0" y="52.0" fill="#6B655B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="13" text-anchor="middle">(x &lt; 0)</text>
+
+  <text x="352.0" y="52.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" text-anchor="start">V</text>
+  <text x="362.0" y="56.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-size="13" text-anchor="start">2</text>
+    <text x="402.0" y="52.0" fill="#6B655B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="13" text-anchor="middle">(x &gt; 0)</text>
+
+  <!-- Axes -->
+  <line x1="48.0" y1="145.0" x2="428.5" y2="145.0" stroke="#1C1B18" stroke-width="1.8"/>
+  <polygon points="434.0,145.0 425.5,148.6 427.9,145.0 425.5,141.4" fill="#1C1B18"/>
+  <line x1="240.0" y1="252.0" x2="240.0" y2="31.5" stroke="#1C1B18" stroke-width="1.8"/>
+  <polygon points="240.0,26.0 243.6,34.5 240.0,32.1 236.4,34.5" fill="#1C1B18"/>
+    <text x="442.0" y="151.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="17" text-anchor="start">x</text>
+    <text x="252.0" y="34.0" fill="#1C1B18" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="normal" font-size="17" text-anchor="start">y</text>
+
+  <!-- Incoming trajectory (x < 0) -->
+  <line x1="95" y1="210" x2="240" y2="145" stroke="#265C8F" stroke-width="2.5"/>
+  <polygon points="176.6,173.4 169.2,181.3 170.1,176.4 165.8,173.7" fill="#265C8F"/>
+
+  <!-- Outgoing trajectory (x > 0) -->
+  <line x1="240" y1="145" x2="340" y2="37" stroke="#B84A27" stroke-width="2.5"/>
+  <polygon points="296.8,83.7 293.1,93.9 291.9,88.9 286.9,88.1" fill="#B84A27"/>
+
+  <!-- Angle arcs theta1 and theta2 -->
+  <path d="M 194 145 A 46 46 0 0 0 198.1 163.8" fill="none" stroke="#265C8F" stroke-width="1.7"/>
+  <text x="166.0" y="165.0" fill="#265C8F" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" text-anchor="start">&#952;</text>
+  <text x="176.0" y="169.0" fill="#265C8F" font-family="Georgia, 'Times New Roman', serif" font-size="12" text-anchor="start">1</text>
+
+  <path d="M 282 145 A 42 42 0 0 0 268.5 114.2" fill="none" stroke="#B84A27" stroke-width="1.7"/>
+  <text x="290.0" y="130.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" text-anchor="start">&#952;</text>
+  <text x="300.0" y="134.0" fill="#B84A27" font-family="Georgia, 'Times New Roman', serif" font-size="12" text-anchor="start">2</text>
+
+</svg>

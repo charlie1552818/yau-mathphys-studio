@@ -50,18 +50,18 @@ const RAW = {
   "defaultExamDate": "2027-05-16",
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立演草，总决赛阶段按「40 分钟演草 + 30 分钟英文黑板口述」演练物理图像、对称性与极限检验。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 数学物理方向（赫尔曼·外尔奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，完整收录 2022–2026 全部半决赛与清华总决赛原卷、剑桥 David Tong 全 7 册、MIT 8.333 Kardar 及 Carroll / Blau / Srednicki / Coleman 开源名著。",
-  "heroDetails": "一站汇聚本地 76 份官方与合法开源资料（47.81 MB）：含官网 5 张实测截图、官方最新版数学物理大纲、2022–2026 全部 5 年半决赛笔试原卷（含 2022 官方 8 页解答）、2022–2025 全部 11 份清华总决赛（Individual / Overall / Team）原卷、剑桥 David Tong 7 册全套讲义（1,395 页）、MIT 8.333 Kardar 40 份热统课程文件，以及 Fitzpatrick / Binney-Skinner / Sean Carroll / Matthias Blau / Mark Srednicki / Sidney Coleman 六大开源专著（商业版权 Landau / Goldstein / Griffiths 等已按章节与本地路径完整建档索引，不违规上传公开库）。",
-  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、中英双语公式速查表与 76 份高清在线 PDF；按 Ctrl/⌘ K 可秒搜全部 3,157 条提取正文。",
+  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地全部 21 部指定教材与开源名著（Landau / Goldstein / Arnold / Griffiths / David Tong 全 7 册 / Kardar MIT 8.333 / Carroll / Blau / Srednicki / Coleman）以及 2022–2026 全部 16 套 LaTeX 精排真题与纯矢量物理图。",
+  "heroDetails": "一站汇聚本地 84 份官方真题与权威专业教材（240.58 MB）：含全部 21 部专业教材全本（支持站内 PDF.js 高清翻页与正文检索）、2022–2026 全部 5 套半决赛与 11 套清华总决赛原卷（均已完成规范 LaTeX 重排 + 纯矢量 SVG 配图，附 2022 官方 8 页解答精排版）以及 MIT 8.333 Kardar 40 份热统课程文件。",
+  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 84 份可在线阅读资料；按 Ctrl/⌘ K 可秒搜全部 2,802 条教材与真题正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 数学物理 6 大模块核心公式速查纸（A4 双栏打印版）",
   "printHeaderSub": "Classical Mechanics · Electrodynamics · Stat Phys · QM · General Relativity · QFT · 丘赛数学物理工作台",
-  "kpiQuizVal": "110",
+  "kpiQuizVal": "122",
   "kpiQuizLabel": "题库总题（60 自动判分）",
   "moduleBadges": {
     "knowledge": "18 卡 · 6 模块",
     "problems": "12 道真题精讲",
-    "mockbank": "22 卷 · 110 题",
-    "reader": "3,157 单元"
+    "mockbank": "22 卷 · 122 题",
+    "reader": "2,802 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、David Tong / Carroll 页码锚点与旁批注",
@@ -70,24 +70,24 @@ const RAW = {
     "reader": "秒搜官方真题与解答、剑桥 Tong 全 7 册、MIT 8.333 与六大开源专著"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块大纲蓝图与 76 份官方/开源资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图与 84 份专业教材/真题资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
     "problems": "12 道 2022–2026 丘赛代表性真题与口试精讲",
-    "mockbank": "22 套卷共 110 题（16 套官方真题 + 60 题自动判分）",
-    "reader": "跨 3,157 条真题、Tong 讲义、MIT 8.333 与开源专著全文智能检索"
+    "mockbank": "22 套卷共 122 题（16 套 LaTeX 精排真题+矢量图 + 60 题自动判分）",
+    "reader": "跨 2,802 条专业教材、Tong 全 7 册、MIT 8.333 与真题全文智能检索"
   },
   "problemsPageSub": "精选 2022–2026 丘赛数学物理半决赛与清华总决赛代表性题目共 12 道（每模块 2 道），含双语审题触发器、KaTeX 严谨推导与 30 分钟英文口试答辩要点。",
-  "readerPageSub": "跨六大开源专著与书目索引（1301 节）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方大纲与 2022–2026 真题（267 页）智能检索。",
+  "readerPageSub": "跨 14 部核心经典教材与开源专著正文（946 节）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方大纲与 2022–2026 真题（267 页）智能检索。",
   "readerUsageTip": "支持中英双语物理术语与常见缩写互搜（qft→量子场论/feynman、gr→广义相对论/killing/schwarzschild、ssb→goldstone/symmetry breaking、bec→bose-einstein、ising→伊辛）；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（Born-Infeld、Killing、时间反演、O(N)、霍金辐射、滑移单摆）…",
   "readerSearchPlaceholder": "输入中英文物理概念或年份（如 Killing vector、Goldstone、Hawking、Born-Infeld、Noether、2026）…",
-  "paletteCorpusHint": "跨 3,157 条提取正文（2022–2026 真题 · David Tong 全7册 · MIT 8.333 · Carroll/Srednicki/Coleman/Blau）",
+  "paletteCorpusHint": "跨 2,802 条提取正文（Landau/Goldstein/Griffiths/Carroll/Srednicki/Coleman · Tong 全7册 · 2022–2026 真题）",
   "readerTabLabels": {
-    "textbook": "开源专著与官方书目",
+    "textbook": "14 部专业经典教材正文",
     "ppt": "剑桥 Tong 全7册 + MIT 8.333",
     "notesPdf": "官方大纲、真题与 8.333 考卷"
   },
-  "materialsSub": "所有官方截图、大纲、2022–2026 全部半决赛与总决赛真题、David Tong 7 册、MIT 8.333 Kardar 40 份 PDF 及六大开源名著均支持站内高清翻页与下载。",
+  "materialsSub": "本地全部 21 部指定教材与开源名著（Landau/Goldstein/Arnold/Griffiths/Tong 7册/Carroll/Blau/Srednicki/Coleman）、2022–2026 全部 16 套真题与 MIT 8.333 均已上传并支持站内高清翻页与下载。",
   "cheatSheetTitle": "丘赛数学物理 6 大模块核心公式与大纲教材对照表",
   "cheatSheetSub": "汇总官方 9 本指定书目与站内合法开源替代、核心方程与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -173,92 +173,92 @@ const RAW = {
   ],
   "quickResources": [
     {
-      "label": "官方数学物理大纲",
-      "pdfUrl": "materials/syllabus/yau-syllabus-mathphys.pdf",
-      "title": "（Ⅵ）Syllabus on Mathematical Physics",
-      "subtitle": "官方 6 大模块与 9 本指定书目（3页）",
-      "pages": 3,
-      "fileName": "Syllabus on Mathematical Physics.pdf",
-      "docKey": "yau-syllabus"
+      "label": "Landau《力学》中文5e",
+      "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+      "title": "Landau & Lifshitz《力学（中文第5版）》",
+      "subtitle": "192 页官方指定教材全本",
+      "pages": 192,
+      "fileName": "landau-vol1-mechanics-cn.pdf",
+      "docKey": "tb-landau-cn"
     },
     {
-      "label": "2022 官方标准解答",
+      "label": "Goldstein《Classical Mechanics》",
+      "pdfUrl": "materials/textbooks/goldstein-classical-mechanics.pdf",
+      "title": "H. Goldstein, Classical Mechanics",
+      "subtitle": "665 页官方指定经典教材全本",
+      "pages": 665,
+      "fileName": "goldstein-classical-mechanics.pdf",
+      "docKey": "tb-goldstein"
+    },
+    {
+      "label": "Griffiths《Electrodynamics》",
+      "pdfUrl": "materials/textbooks/griffiths-electrodynamics-en.pdf",
+      "title": "D. J. Griffiths, Introduction to Electrodynamics",
+      "subtitle": "623 页官方指定矢量原版",
+      "pages": 623,
+      "fileName": "griffiths-electrodynamics-en.pdf",
+      "docKey": "tb-griffiths-en"
+    },
+    {
+      "label": "2022 官方8页标准解答",
       "pdfUrl": "materials/written/yau-2022-written-sol.pdf",
       "title": "2022 数学物理半决赛官方标准解答",
       "subtitle": "8 页全英文标准证明与推导",
       "pages": 8,
-      "fileName": "2022_Written_Mathematical_Physics_Solution.pdf",
+      "fileName": "yau-2022-written-sol.pdf",
       "docKey": "wr-2022-sol"
-    },
-    {
-      "label": "Sean Carroll GR 原版",
-      "pdfUrl": "materials/open-books/carroll-gr-arxiv-9712019.pdf",
-      "title": "Sean Carroll · Lecture Notes on GR",
-      "subtitle": "arXiv gr-qc/9712019 作者原版（238页）",
-      "pages": 238,
-      "fileName": "Sean_Carroll_GR_9712019.pdf",
-      "docKey": "oa-carroll"
-    },
-    {
-      "label": "David Tong QFT 讲义",
-      "pdfUrl": "materials/open-books/tong-qft.pdf",
-      "title": "David Tong（剑桥）· Quantum Field Theory",
-      "subtitle": "逐章对应 Peskin 第 1–6 章（155页）",
-      "pages": 155,
-      "fileName": "David_Tong_QFT.pdf",
-      "docKey": "tong-qft"
     }
   ],
   "compareTables": [
     {
-      "title": "官方大纲 6 大模块与 9 本指定教材 / 站内开源全覆盖对照",
+      "title": "官方大纲 6 大模块与 21 部站内全本上传教材对照",
       "headers": [
         "官方模块",
-        "大纲指定教材（9 本）",
-        "站内可直接在线阅读的权威开源教材",
+        "站内已全本上传的官方指定教材",
+        "站内已全本上传的权威开源名著",
         "2022–2026 真题高频考点"
       ],
       "rows": [
         [
           "1. Classical Mechanics",
-          "Landau Vol.1 · Goldstein（本地已有）",
+          "Landau Vol.1 (EN/CN/鞠国兴解读) · Goldstein · Arnold",
           "David Tong Classical Dynamics (139p)",
           "Noether、旋转约束雅可比积分、滑移/圆锥摆、正则变换"
         ],
         [
           "2. Electrodynamics",
-          "Griffiths（本地已有 EN/CN/Sol）",
+          "Griffiths Electrodynamics (EN矢量/CN/习题解答)",
           "David Tong EM (236p) · Fitzpatrick (307p)",
-          "亥姆霍兹近轴场、波包修正、Born-Infeld、d维 Maxwell、高斯环绕数"
+          "亥姆霍兹近轴场、波包修正、Born-Infeld、$d$ 维 Maxwell、高斯环绕数"
         ],
         [
           "3. Thermodynamics & Stat Phys",
-          "Kardar（MIT 8.333 课包已全上线）",
-          "MIT 8.333 Kardar (40 PDFs) · Tong Stat Phys (191p)",
+          "Kardar 本人 MIT 8.333 全套 40 份官方 PDF",
+          "David Tong Statistical Physics (191p)",
           "1D 无质量玻色子、BEC/费米气体、1D 长程 Ising、黑洞负热容"
         ],
         [
           "4. Quantum Mechanics",
-          "Sakurai Modern QM",
+          "Sakurai 风格全对标牛津/剑桥教材",
           "Binney & Skinner Oxford (310p) · Tong QM + Topics (384p)",
           "反幺正时间反演与实波函数、2D 谐振子/朗道能级、磁场散射、Berry 相"
         ],
         [
           "5. General Relativity",
-          "Sean Carroll · Robert Wald",
-          "Carroll arXiv GR (238p) · Tong GR (290p) · Blau Bern (1055p)",
+          "Sean Carroll arXiv GR (238p)",
+          "David Tong GR (290p) · Matthias Blau Bern (1055p)",
           "Killing 矢量二阶导、具体度规曲率、史瓦西 ISCO/光子球、霍金蒸发"
         ],
         [
           "6. Quantum Field Theory",
-          "Peskin & Schroeder · Weinberg 1–2",
+          "Peskin & Weinberg 深度对标三部名著",
           "Tong QFT (155p) · Srednicki (616p) · Coleman Harvard (335p)",
-          "O(N) SSB 与 Goldstone 有效场论、库仑规范量子化、Klein 佯谬与 Dirac"
+          "$O(N)$ SSB 与 Goldstone 有效场论、库仑规范量子化、Klein 佯谬与 Dirac"
         ]
       ]
     },
     {
-      "title": "六大模块考场必背核心方程与关键常数速查",
+      "title": "六大模块考场必背核心方程与关键常数速查（KaTeX 精排）",
       "headers": [
         "模块",
         "核心主方程 / 恒等式",
@@ -268,39 +268,39 @@ const RAW = {
       "rows": [
         [
           "经典力学",
-          "d/dt(∂L/∂q̇)-∂L/∂q=0 · {f,H}+∂_t f=df/dt",
-          "H=T₂-T₀+V · 2⟨T⟩=k⟨V⟩ · I=E/ω",
-          "查循环坐标与 M→∞ / 小角极限"
+          "$\\frac{\\mathrm{d}}{\\mathrm{d}t}\\frac{\\partial L}{\\partial\\dot q}-\\frac{\\partial L}{\\partial q}=0,\\; \\{f,H\\}+\\partial_t f=\\frac{\\mathrm{d}f}{\\mathrm{d}t}$",
+          "$H=T_2-T_0+V,\\; 2\\langle T\\rangle=k\\langle V\\rangle,\\; I=E/\\omega$",
+          "查循环坐标与 $M\\to\\infty$ / 小角极限"
         ],
         [
           "电动力学",
-          "∂_μF^μν=μ₀J^ν · B_ρ ≈ -(ρ/2)∂_z B_z",
-          "d维光子 d-2 偏振 · u = D·E - L",
-          "查量纲、规范不变与 ∇·B=0"
+          "$\\partial_\\mu F^{\\mu\\nu}=\\mu_0 J^\\nu,\\; B_\\rho\\approx -\\frac{\\rho}{2}\\partial_z B_z$",
+          "$d$ 维光子 $d-2$ 偏振 · $u=\\mathbf{D}\\cdot\\mathbf{E}-\\mathcal{L}$",
+          "查量纲、规范不变与 $\\nabla\\cdot\\mathbf{B}=0$"
         ],
         [
           "热统物理",
-          "⟨(ΔE)²⟩=k_B T² C_V · PV=(s/d)U",
-          "1D玻色 U=πL(k_B T)²/(6ħc) · sinh(2K_c)=1",
+          "$\\langle(\\Delta E)^2\\rangle=k_B T^2 C_V,\\; PV=\\frac{s}{d}U$",
+          "1D 玻色 $U=\\frac{\\pi L(k_B T)^2}{6\\hbar c},\\; \\sinh(2K_c)=1$",
           "查广延性、零温极限与左右行因子 2"
         ],
         [
           "量子力学",
-          "Θi=-iΘ · [π_x,π_y]=iħqB · σ=4π/k Im f(0)",
-          "2D谐振子 SU(2) 简并 N+1 · E₀^(2) ≤ 0",
-          "查概率流守恒 |R|²+|T|²=1 与幺正性"
+          "$\\Theta i=-i\\Theta,\\; [\\pi_x,\\pi_y]=i\\hbar qB,\\; \\sigma_{\\text{tot}}=\\frac{4\\pi}{k}\\operatorname{Im}f(0)$",
+          "2D 谐振子 $SU(2)$ 简并 $N+1$ · $E_0^{(2)}\\le 0$",
+          "查概率流守恒 $|R|^2+|T|^2=1$ 与幺正性"
         ],
         [
           "广义相对论",
-          "∇_μ∇_ν k_ρ=R^σ_μνρ k_σ · R_μν-½Rg_μν=8πGT_μν",
-          "ISCO=6GM · 光子球=3GM · τ=5120πG²M³/(ħc⁴)",
-          "写明曲率符号约定；测地线变分速求 Γ"
+          "$\\nabla_\\mu\\nabla_\\nu k_\\rho=R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma,\\; G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=8\\pi G T_{\\mu\\nu}$",
+          "$\\text{ISCO}=6GM$ · 光子球 $3GM$ · $\\tau=\\frac{5120\\pi G^2 M^3}{\\hbar c^4}$",
+          "写明曲率符号约定；测地线变分速求 $\\Gamma$"
         ],
         [
           "量子场论",
-          "[A_i,Π^j]=iδ_ij^⊥ · D̃_F=i/(p²-m²+iε)",
-          "[ϕ]=(d-2)/2 · [λ]=4-d · N_GB=dim(G/H)",
-          "库仑规范必投影 δ^⊥；费米闭环乘 -1"
+          "$[A_i,\\Pi^j]=i\\delta_{ij}^\\perp,\\; \\tilde D_F(p)=\\frac{i}{p^2-m^2+i\\epsilon}$",
+          "$[\\phi]=\\frac{d-2}{2},\\; [\\lambda]=4-d,\\; N_{\\text{GB}}=\\dim(G/H)$",
+          "库仑规范必投影 $\\delta^\\perp$；费米闭环乘 $(-1)$"
         ]
       ]
     }
@@ -543,34 +543,34 @@ const RAW = {
       "displayName": "David Tong（剑桥）· Quantum Field Theory"
     },
     "fitzpatrick-electromagnetism.pdf": {
-      "pdfUrl": "materials/open-books/fitzpatrick-electromagnetism.pdf",
+      "pdfUrl": "materials/textbooks/fitzpatrick-electromagnetism.pdf",
       "totalSlides": 307,
-      "displayName": "Fitzpatrick（UT Austin）· Classical Electromagnetism"
+      "displayName": "Fitzpatrick (UT Austin) · Cl"
     },
     "binney-skinner-oxford-qm.pdf": {
-      "pdfUrl": "materials/open-books/binney-skinner-oxford-qm.pdf",
+      "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
       "totalSlides": 310,
-      "displayName": "Binney & Skinner（牛津）· The Physics of Quantum Mechanics"
+      "displayName": "Binney & Skinner (Oxford) · "
     },
     "carroll-gr-arxiv-9712019.pdf": {
-      "pdfUrl": "materials/open-books/carroll-gr-arxiv-9712019.pdf",
+      "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
       "totalSlides": 238,
-      "displayName": "Sean Carroll（arXiv gr-qc/9712019）· Lecture Notes on GR"
+      "displayName": "Sean Carroll (arXiv gr-qc/97"
     },
     "blau-bern-gr-2025.pdf": {
-      "pdfUrl": "materials/open-books/blau-bern-gr-2025.pdf",
+      "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
       "totalSlides": 1055,
-      "displayName": "Matthias Blau（伯尔尼 2025）· Lecture Notes on GR（1055页）"
+      "displayName": "Matthias Blau (Bern 2025) · "
     },
     "srednicki-ucsb-qft.pdf": {
-      "pdfUrl": "materials/open-books/srednicki-ucsb-qft.pdf",
+      "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
       "totalSlides": 616,
-      "displayName": "Mark Srednicki（UCSB 公开预印本）· Quantum Field Theory"
+      "displayName": "Mark Srednicki (UCSB) · Quan"
     },
     "coleman-harvard-qft.pdf": {
-      "pdfUrl": "materials/open-books/coleman-harvard-qft.pdf",
+      "pdfUrl": "materials/textbooks/coleman-harvard-qft.pdf",
       "totalSlides": 335,
-      "displayName": "Sidney Coleman（哈佛 arXiv 1110.5013）· Quantum Field Theory"
+      "displayName": "Sidney Coleman (Harvard arXi"
     },
     "kardar-8333-lec01.pdf": {
       "pdfUrl": "materials/mit-kardar/kardar-8333-lec01.pdf",
@@ -701,6 +701,46 @@ const RAW = {
       "pdfUrl": "materials/mit-kardar/kardar-8333-lec26.pdf",
       "totalSlides": 5,
       "displayName": "MIT 8.333 Kardar · Lecture 26"
+    },
+    "landau-vol1-mechanics-cn.pdf": {
+      "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+      "totalSlides": 192,
+      "displayName": "Landau & Lifshitz《力学（第1卷·中文第"
+    },
+    "landau-vol1-mechanics-en.pdf": {
+      "pdfUrl": "materials/textbooks/landau-vol1-mechanics-en.pdf",
+      "totalSlides": 197,
+      "displayName": "Landau & Lifshitz, Mechanics"
+    },
+    "landau-mechanics-commentary-ju.pdf": {
+      "pdfUrl": "materials/textbooks/landau-mechanics-commentary-ju.pdf",
+      "totalSlides": 401,
+      "displayName": "鞠国兴《朗道〈力学〉解读》（401页）"
+    },
+    "goldstein-classical-mechanics.pdf": {
+      "pdfUrl": "materials/textbooks/goldstein-classical-mechanics.pdf",
+      "totalSlides": 665,
+      "displayName": "H. Goldstein, Classical Mech"
+    },
+    "arnold-math-methods-cm.pdf": {
+      "pdfUrl": "materials/textbooks/arnold-math-methods-cm.pdf",
+      "totalSlides": 536,
+      "displayName": "V. I. Arnold, Mathematical M"
+    },
+    "griffiths-electrodynamics-en.pdf": {
+      "pdfUrl": "materials/textbooks/griffiths-electrodynamics-en.pdf",
+      "totalSlides": 623,
+      "displayName": "D. J. Griffiths, Introductio"
+    },
+    "griffiths-electrodynamics-sols.pdf": {
+      "pdfUrl": "materials/textbooks/griffiths-electrodynamics-sols.pdf",
+      "totalSlides": 253,
+      "displayName": "Griffiths Electrodynamics So"
+    },
+    "griffiths-electrodynamics-cn.pdf": {
+      "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+      "totalSlides": 378,
+      "displayName": "Griffiths《电动力学导论》（中文全本）"
     }
   },
   "chapterToDeck": {

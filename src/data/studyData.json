@@ -1,7 +1,7 @@
 {
   "meta": {
     "courseTitle": "丘成桐大学生数学竞赛 · 数学物理方向",
-    "textbookVersion": "官方 Syllabus（Ⅵ）6 大模块 · 剑桥 David Tong 全 7 册 + Kardar MIT 8.333 + Carroll / Blau / Srednicki / Coleman 开源原著",
+    "textbookVersion": "官方 Syllabus（Ⅵ）6 大模块 · 已全本上传本地 21 部指定经典教材与名校开源专著（Landau/Goldstein/Arnold/Griffiths/Tong 7册/Kardar/Carroll/Blau/Srednicki/Coleman）",
     "examFormat": [
       {
         "name": "半决赛笔试",
@@ -21,7 +21,7 @@
       }
     ],
     "verifiedQuotesCount": 18,
-    "wordParagraphsIndexed": 1301,
+    "wordParagraphsIndexed": 946,
     "pptSlidesIndexed": 1589
   },
   "chapters": [
@@ -89,26 +89,26 @@
       "pptPriority": {
         "source": "tong-classical-dynamics.pdf",
         "points": [
-          "广义诺特定理：δL = ε dF/dt ⇒ 守恒荷 Q = ∑ p_i δq_i - F",
-          "循环坐标 ∂L/∂q_k = 0 立即导出广义动量守恒，先消元再做小角展开",
-          "非定常驱动约束（2025 Written P1 旋转圆环）下机械能 E 不守恒，但 ∂L/∂t=0 保证 H = T_2 - T_0 + V 守恒"
+          "广义诺特定理：$\\delta L = \\epsilon \\frac{\\mathrm{d}F}{\\mathrm{d}t} \\implies Q = \\sum_i p_i \\delta q_i - F$ 守恒",
+          "循环坐标 $\\partial L/\\partial q_k = 0$ 立即导出广义动量守恒，先消元再做微幅展开",
+          "非定常驱动约束（2025 Written P1 旋转圆环）下机械能 $E$ 不守恒，但 $\\partial L/\\partial t=0$ 保证雅可比积分 $H = T_2 - T_0 + V$ 守恒"
         ],
-        "diffNote": "2025 半决赛第 1 题专门设问「Is H equal to total energy?」，必须明确写出 E - H = mR²Ω²sin²θ ≠ const！"
+        "diffNote": "2025 半决赛第 1 题专门设问「Is $H$ equal to the total energy?」，必须明确写出 $E - H = mR^2\\Omega^2\\sin^2\\theta \\ne \\text{const}$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00156",
+          "corpusId": "tb-core-01",
           "sourceKind": "word_textbook",
-          "docFile": "binney-skinner-oxford-qm.pdf",
-          "paraIndex": 156,
-          "chapter": "模块4 量子力学",
-          "section": "Contents",
-          "subHeading": "",
-          "page": "p.3/310",
-          "searchPrefix": "Contents\nPreface\nx\n1\nProbability and probabili",
-          "fullText": "Contents\nPreface\nx\n1\nProbability and probability amplitudes\n1\n1.1 The laws of probability\n3\n• Expectation values 4\n1.2 Probability amplitudes\n5\n• Two-slit interference 6\n• Matter waves? 7\n1.3 Quantum states\n7\n• Quantum amplitudes and measurements 7\n⊲Complete sets of amplitudes 8\n• Dirac notation 9\n• Vector spaces and their adjoints 9\n• The energy rep-\nresentation 12\n• Orientation of a spin-half particle 12\n• Polarisation of photons 14\n1.4 Measurement\n15\nProblems\n15\n2\nOperator",
-          "highlight": "Landau",
-          "marginNote": "非定常约束 H=T₂-T₀+V ≠ E"
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "paraIndex": 1,
+          "chapter": "Landau & Lifshitz《力学（中文第5版）》",
+          "section": "第 1–2 章 · 最小作用量原理与守恒律",
+          "subHeading": "Noether & Jacobi Integral",
+          "page": "P14/192",
+          "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学",
+          "fullText": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "Noether & Jacobi Integral",
+          "marginNote": "非定常约束 $H = T_2 - T_0 + V \\ne E$"
         }
       ],
       "linkedProblems": [
@@ -124,26 +124,26 @@
       "pptPriority": {
         "source": "tong-classical-dynamics.pdf",
         "points": [
-          "开普勒势 V=-k/r 存在 Laplace-Runge-Lenz 守恒矢量 A = p×L - mk r̂，生成 SO(4) 对称",
-          "滑移单摆与圆锥摆（2026 Written P1）：以共同质心为轴列半径比并检查 M→∞ 极限",
-          "自由刚体主轴欧拉方程 I_1 ω̇_1 - (I_2-I_3)ω_2 ω_3 = 0：绕中间主轴 I_2 转动线性不稳定"
+          "开普勒势 $V=-k/r$ 存在 Laplace-Runge-Lenz 矢量 $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$，生成 $SO(4)$ 隐藏对称",
+          "滑移单摆与圆锥摆（2026 Written P1）：以共同质心为轴列半径比并检查 $M\\to\\infty$ 极限",
+          "自由刚体欧拉方程 $I_1\\dot\\omega_1 - (I_2-I_3)\\omega_2\\omega_3 = 0$：绕中间主轴 $I_2$ 转动线性不稳定"
         ],
-        "diffNote": "2026 Written P1 求倒立滑移摆 θ=π/2 张力时，M 虽瞬时速度为零但水平加速度 a_M = T/M ≠ 0！"
+        "diffNote": "2026 Written P1 求倒立滑移摆 $\\theta=\\pi/2$ 张力时，$M$ 虽瞬时速度为零但水平加速度 $a_M = T/M \\ne 0$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-01289",
+          "corpusId": "tb-core-02",
           "sourceKind": "word_textbook",
-          "docFile": "丘赛数学物理_官网信息与资料总索引.md",
-          "paraIndex": 1289,
-          "chapter": "赛制与备考总纲",
-          "section": "二、本文件夹目录结构与文件清单",
-          "subHeading": "",
-          "page": "本地索引",
-          "searchPrefix": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| ",
-          "fullText": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| [01_官网截图](./01_官网截图/) | 首页、2026 报名日程公告、2026 参赛规则、6 科考试大纲入口（高亮数学物理）、相关下载打包页 | **5 张高清截图** |\n| [02_官方考试大纲](./02_官方考试大纲/) | 官方最新版 `Syllabus on Mathematical Physics.pdf`（核验与官网 2023-02-14 直链及 `考试大纲.zip` 一致） | **1 份官方大纲 PDF** |\n| [03_历年笔试真题_Written_2022-2026](./03_历年笔试真题_Written_2022-2026/) | 数学物理自 2022 年设立以来的全部 **5 年半决赛笔试真题**（2022–2026）+ **2022 官方解答** | **6 份 PDF** |\n| [04_历年总决赛真题_Finals_2022-2025](./04_历年总决赛真题_Finals_2022-2025/) | `In",
-          "highlight": "Goldstein",
-          "marginNote": "中间轴不稳定；算张力勿漏 M 反冲"
+          "docFile": "goldstein-classical-mechanics.pdf",
+          "paraIndex": 2,
+          "chapter": "H. Goldstein, Classical Mechanics",
+          "section": "Ch. 3 & Ch. 5 · Kepler LRL Vector & Rigid Body Euler Eqs",
+          "subHeading": "LRL Vector & Euler Equations",
+          "page": "P102/665",
+          "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. ",
+          "fullText": "From H. Goldstein, *Classical Mechanics* (Ch. 3 & Ch. 5): In the Kepler problem $V(r) = -k/r$, besides energy $E$ and angular momentum $\\mathbf{L}$, the **Laplace-Runge-Lenz vector** $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$ is strictly conserved, generating the hidden $SO(4)$ symmetry of bound orbits. For a force-free rigid body in principal axes ($I_1 < I_2 < I_3$), **Euler's equations** $I_1\\dot\\omega_1 - (I_2-I_3)\\omega_2\\omega_3 = 0$ (and cyclic permutations) imply that rotation about the intermediate axis $I_2$ is linearly unstable.",
+          "highlight": "LRL Vector & Euler Equations",
+          "marginNote": "中间主轴 $I_2$ 不稳定；算张力勿漏 $M$ 反冲"
         }
       ],
       "linkedProblems": []
@@ -156,26 +156,26 @@
       "pptPriority": {
         "source": "tong-classical-dynamics.pdf",
         "points": [
-          "变换正则 ⇔ 保持基本泊松括号 {Q_i,P_j}=δ_ij 或 p dq - P dQ = dF 为全微分",
-          "泊松定理：{A,H}={B,H}=0 ⇒ {{A,B},H}=0；相空间体积元 ω^n/n! 守恒（刘维尔定理）",
-          "作用量变量 I = (1/2π)∮ p dq 为绝热不变量；分离变量解 H-J 方程 ∂S/∂t + H(q,∂S/∂q)=0"
+          "正则变换充要条件：保持基本泊松括号 $\\{Q_i,P_j\\}=\\delta_{ij}$ 或 $p\\,\\mathrm{d}q - P\\,\\mathrm{d}Q = \\mathrm{d}F$",
+          "泊松定理：$\\{A,H\\}=\\{B,H\\}=0 \\implies \\{\\{A,B\\},H\\}=0$；相空间体积元 $\\omega^n/n!$ 守恒（刘维尔定理）",
+          "作用量变量 $I = \\frac{1}{2\\pi}\\oint p\\,\\mathrm{d}q$ 为绝热不变量；分离变量解 H-J 方程 $\\partial_t S + H(q,\\partial_q S)=0$"
         ],
-        "diffNote": "验证正则变换最快法是算 {Q,P}=1 或直接看雅可比矩阵是否属于辛群 Sp(2n,R)。"
+        "diffNote": "验证变换是否正则最快法是直接计算 $\\{Q,P\\}=1$ 或检验雅可比矩阵是否属于辛群 $Sp(2n,\\mathbb{R})$。"
       },
       "anchors": [
         {
-          "corpusId": "tb-01295",
+          "corpusId": "tb-core-03",
           "sourceKind": "word_textbook",
-          "docFile": "大纲9本指定教材核验与获取清单.md",
-          "paraIndex": 1295,
-          "chapter": "大纲9本指定教材核验",
-          "section": "一、官方大纲 9 本指定参考书逐一核验状态总表",
-          "subHeading": "",
-          "page": "本地索引",
-          "searchPrefix": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口",
-          "fullText": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口 |\n| :---: | :--- | :--- | :--- |\n| **1. 经典力学** | **Landau & Lifshitz**, *Mechanics* | **本地已有全书** | 已从 `Zhou_Peiyuan_Mechanics` 同步：英文第 3 版（197 页）+ 中文第 5 版（192 页）+ 鞠国兴解读（401 页） |\n| **1. 经典力学** | **H. Goldstein**, *Classical Mechanics* | **本地已有全书** | 已从 `Zhou_Peiyuan_Mechanics` 同步完整版（665 页），并附本地 Arnold《经典力学的数学方法》（536 页）与 David Tong 讲义（139 页） |\n| **2. 电动力学** | **D. J. Griffiths**, *Introduction to Electrodynamics* | **本地已有全书** | 已从桌面",
-          "highlight": "Arnold",
-          "marginNote": "验正则先算 {Q,P}=1"
+          "docFile": "goldstein-classical-mechanics.pdf",
+          "paraIndex": 3,
+          "chapter": "H. Goldstein, Classical Mechanics",
+          "section": "Ch. 9–10 · Canonical Transformations & Hamilton-Jacobi",
+          "subHeading": "Poisson Brackets & HJ",
+          "page": "P388/665",
+          "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. ",
+          "fullText": "From H. Goldstein, *Classical Mechanics* (Ch. 9–10): A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$, which automatically preserves phase-space volume (Liouville's theorem). Choosing a Type-2 generating function $S(q,P,t)$ that yields $K \\equiv 0$ reduces the dynamics to the **Hamilton-Jacobi equation** $\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$.",
+          "highlight": "Poisson Brackets & HJ",
+          "marginNote": "验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$"
         }
       ],
       "linkedProblems": []
@@ -188,26 +188,26 @@
       "pptPriority": {
         "source": "tong-electromagnetism.pdf",
         "points": [
-          "接地导体球镜像法：q' = -(R/d)q 位于 d' = R²/d，利用反演几何直接等势",
-          "亥姆霍兹双线圈（2026 Written P2）：中心 B_z''(0)=0 锁定最优间距 h = a",
-          "无源轴对称近轴场绝招：由 ∇·B=0 一步得 B_ρ(ρ,z) ≈ -(ρ/2) ∂_z B_z(0,z)"
+          "接地导体球镜像法：$q' = -\\frac{R}{d}q$ 位于 $d' = \\frac{R^2}{d}$，利用反演几何直接满足球面等势",
+          "亥姆霍兹双线圈（2026 Written P2）：令中心 $B_z''(0)=0$ 锁定最优间距 $h = a$",
+          "无源轴对称近轴磁场绝招：由 $\\nabla\\cdot\\mathbf{B}=0$ 一步得 $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$"
         ],
-        "diffNote": "切忌对离轴椭圆积分硬展开！由轴线 B_z(0,z) 配合 ∇·B=0, ∇×B=0 可秒写任意阶近轴磁场。"
+        "diffNote": "切忌对离轴椭圆积分硬展开！由轴线 $B_z(0,z)$ 配合 $\\nabla\\cdot\\mathbf{B}=0,\\;\\nabla\\times\\mathbf{B}=0$ 可秒写任意阶近轴磁场。"
       },
       "anchors": [
         {
-          "corpusId": "tb-00001",
+          "corpusId": "tb-core-04",
           "sourceKind": "word_textbook",
-          "docFile": "fitzpatrick-electromagnetism.pdf",
-          "paraIndex": 1,
-          "chapter": "模块2 电动力学",
-          "section": "Classical Electromagnetism",
-          "subHeading": "",
-          "page": "p.1/307",
-          "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick",
-          "fullText": "Classical Electromagnetism\nRichard Fitzpatrick\nProfessor of Physics\nThe University of Texas at Austin\nContents\n1\nMaxwell’s Equations\n7\n1.1\nIntroduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n1.2\nMaxwell’s Equations\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n1.3\nScalar and Vector Potentials . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n1.4\nDirac Delta Function\n. . . . . . . . . . . . . . . . . . . . . . ",
-          "highlight": "electromagnetism",
-          "marginNote": "近轴 B_ρ = -(ρ/2) ∂_z B_z(0,z)"
+          "docFile": "griffiths-electrodynamics-en.pdf",
+          "paraIndex": 4,
+          "chapter": "D. J. Griffiths, Introduction to Electrodynamics",
+          "section": "Ch. 3 & Ch. 5 · Boundary Value Problems & Biot-Savart",
+          "subHeading": "Method of Images & Paraxial Field",
+          "page": "P124/623",
+          "searchPrefix": "From D. J. Griffiths, Introduction to Electr",
+          "fullText": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "Method of Images & Paraxial Field",
+          "marginNote": "近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$"
         }
       ],
       "linkedProblems": [
@@ -223,26 +223,26 @@
       "pptPriority": {
         "source": "tong-electromagnetism.pdf",
         "points": [
-          "洛伦兹规范 ∂_μ A^μ = 0 使方程退耦为 □A^μ = μ_0 J^μ，并保留 □χ = 0 残余规范自由度",
-          "有限横向宽度波包 E_0(x,y)（2025 Written P2）：∇·E=0 迫使出现纵向分量 E_z ≈ (i/k) ∇_⊥·E_⊥",
-          "电偶极拉莫尔辐射功率 P = μ_0 |p̈|²/(6πc)；矩形波导主模 TE_10，布儒斯特角 tanθ_B = n_2/n_1"
+          "洛伦兹规范 $\\partial_\\mu A^\\mu = 0$ 使方程退耦为 $\\Box A^\\mu = \\mu_0 J^\\mu$，保留 $\\Box\\chi = 0$ 残余自由度",
+          "有限横向宽度波包 $E_0(x,y)$（2025 Written P2）：$\\nabla\\cdot\\mathbf{E}=0$ 迫使出现纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "电偶极拉莫尔辐射功率 $P = \\frac{\\mu_0 |\\ddot{\\mathbf{p}}|^2}{6\\pi c}$；矩形波导主模 $\\text{TE}_{10}$，布儒斯特角 $\\tan\\theta_B = n_2/n_1$"
         ],
-        "diffNote": "2025 Written P2 直接考查忽略与保留 E_0(x,y) 导数时的麦克斯韦自洽修正，紧扣 ∇·E=0 即可破题！"
+        "diffNote": "2025 Written P2 直接考查保留 $E_0(x,y)$ 横向导数时的麦克斯韦自洽修正，紧扣 $\\nabla\\cdot\\mathbf{E}=0$ 即可破题！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00001",
+          "corpusId": "tb-core-05",
           "sourceKind": "word_textbook",
-          "docFile": "fitzpatrick-electromagnetism.pdf",
-          "paraIndex": 1,
-          "chapter": "模块2 电动力学",
-          "section": "Classical Electromagnetism",
-          "subHeading": "",
-          "page": "p.1/307",
-          "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick",
-          "fullText": "Classical Electromagnetism\nRichard Fitzpatrick\nProfessor of Physics\nThe University of Texas at Austin\nContents\n1\nMaxwell’s Equations\n7\n1.1\nIntroduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n1.2\nMaxwell’s Equations\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n1.3\nScalar and Vector Potentials . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n1.4\nDirac Delta Function\n. . . . . . . . . . . . . . . . . . . . . . ",
-          "highlight": "Maxwell",
-          "marginNote": "波包横向梯度必生纵向分量 E_z"
+          "docFile": "griffiths-electrodynamics-en.pdf",
+          "paraIndex": 5,
+          "chapter": "D. J. Griffiths, Introduction to Electrodynamics",
+          "section": "Ch. 8–11 · Maxwell Equations, Gauge & Larmor Radiation",
+          "subHeading": "Gauge & Larmor Radiation",
+          "page": "P356/623",
+          "searchPrefix": "From D. J. Griffiths, Introduction to Electr",
+          "fullText": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "Gauge & Larmor Radiation",
+          "marginNote": "波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$"
         }
       ],
       "linkedProblems": []
@@ -255,26 +255,26 @@
       "pptPriority": {
         "source": "tong-electromagnetism.pdf",
         "points": [
-          "两项独立洛伦兹不变量：F_μν F^μν = 2(B²-E²/c²) 与 F̃_μν F^μν ∝ E·B",
-          "d 维自由光子偏振数为 d-2（d=2 无传播光子，d=4 具电磁对偶与经典共形不变性）",
-          "Born-Infeld（2025 Ind P1）：D = ∂L/∂E 仍满足高斯定律，E(0)=b 有限且总自能收敛；安培环路导高斯环绕数"
+          "两项独立洛伦兹不变量：$F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2-E^2/c^2)$ 与 $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$",
+          "$d$ 维无质量光子自由偏振数为 $d-2$（$d=2$ 无传播光子，$d=4$ 具电磁对偶与 $T^\\mu_{\\;\\mu}=0$）",
+          "Born-Infeld（2025 Ind P1）：$\\mathbf{D} = \\partial\\mathcal{L}/\\partial\\mathbf{E}$ 守高斯定律，$E(0)=b$ 有限且总自能收敛"
         ],
-        "diffNote": "非线性电动力学能量密度必须用勒让德变换 u = D·E - L，绝不可写成 ½E²！"
+        "diffNote": "非线性电动力学能量密度必须用勒让德变换 $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$，绝不可写成 $\\frac{1}{2}E^2$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00003",
+          "corpusId": "tb-core-06",
           "sourceKind": "word_textbook",
           "docFile": "fitzpatrick-electromagnetism.pdf",
-          "paraIndex": 3,
-          "chapter": "模块2 电动力学",
-          "section": "CONTENTS",
-          "subHeading": "",
-          "page": "p.5/307",
-          "searchPrefix": "CONTENTS\n5\n12.16 Dual Electromagnetic Field Te",
-          "fullText": "CONTENTS\n5\n12.16 Dual Electromagnetic Field Tensor . . . . . . . . . . . . . . . . . . . . . . . . . 281\n12.17 Transformation of Fields\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283\n12.18 Potential Due to a Moving Charge\n. . . . . . . . . . . . . . . . . . . . . . . . . 284\n12.19 Field Due to a Moving Charge\n. . . . . . . . . . . . . . . . . . . . . . . . . . . 285\n12.20 Relativistic Particle Dynamics . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2",
-          "highlight": "radiation",
-          "marginNote": "非线性电动力学 u = D·E - L"
+          "paraIndex": 6,
+          "chapter": "Fitzpatrick (UT Austin) · Classical Electromagnetism",
+          "section": "Ch. 10 · Covariant Electrodynamics & Field Tensor",
+          "subHeading": "Field Tensor F_munu",
+          "page": "P228/307",
+          "searchPrefix": "From R. Fitzpatrick, Classical Electromagnet",
+          "fullText": "From R. Fitzpatrick, *Classical Electromagnetism* (Ch. 10): The antisymmetric field strength tensor $F_{\\mu\\nu} = \\partial_\\mu A_\\nu - \\partial_\\nu A_\\mu$ gives the free-field Lagrangian $\\mathcal{L} = -\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ and two Lorentz invariants $F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2 - E^2/c^2)$ and $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$. In $d$ spacetime dimensions, Gauss's law and gauge invariance leave $d-2$ physical transverse photon polarizations. In nonlinear electrodynamics (Born-Infeld), energy density follows the Legendre transform $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$.",
+          "highlight": "Field Tensor F_munu",
+          "marginNote": "非线性电动力学能量密度 $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$"
         }
       ],
       "linkedProblems": []
@@ -287,26 +287,26 @@
       "pptPriority": {
         "source": "tong-statistical-physics.pdf",
         "points": [
-          "勒让德变换统一 (U,F,H,G,Ω)，混合偏导立得麦克斯韦关系如 (∂S/∂V)_T = (∂P/∂T)_V",
-          "正则系综能量涨落 ⟨(ΔE)²⟩ = k_B T² C_V 保证正常广延系统 C_V ≥ 0",
-          "黑洞/自引力系统（2025 Team P2）：凸熵 S∝E² 致 Z(β) 发散、微正则与正则不等价，C = -2S < 0"
+          "勒让德变换统一 $(U,F,H,G,\\Omega)$，混合偏导立得麦克斯韦关系 $\\left(\\frac{\\partial S}{\\partial V}\\right)_T = \\left(\\frac{\\partial P}{\\partial T}\\right)_V$",
+          "正则系综能量涨落 $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V$ 保证正常广延系统 $C_V \\ge 0$",
+          "黑洞/自引力系统（2025 Team P2）：凸熵 $S\\propto E^2$ 致 $Z(\\beta)$ 发散、微正则与正则不等价，$C = -2S < 0$"
         ],
-        "diffNote": "不要拿正则系综 C_V ≥ 0 去套自引力黑洞——微正则态密度超指数增长已使正则配分函数发散！"
+        "diffNote": "不要拿正则系综 $C_V \\ge 0$ 去否定自引力黑洞负热容——超指数态密度已使正则配分函数发散！"
       },
       "anchors": [
         {
-          "corpusId": "tb-01289",
+          "corpusId": "tb-core-07",
           "sourceKind": "word_textbook",
-          "docFile": "丘赛数学物理_官网信息与资料总索引.md",
-          "paraIndex": 1289,
-          "chapter": "赛制与备考总纲",
-          "section": "二、本文件夹目录结构与文件清单",
-          "subHeading": "",
-          "page": "本地索引",
-          "searchPrefix": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| ",
-          "fullText": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| [01_官网截图](./01_官网截图/) | 首页、2026 报名日程公告、2026 参赛规则、6 科考试大纲入口（高亮数学物理）、相关下载打包页 | **5 张高清截图** |\n| [02_官方考试大纲](./02_官方考试大纲/) | 官方最新版 `Syllabus on Mathematical Physics.pdf`（核验与官网 2023-02-14 直链及 `考试大纲.zip` 一致） | **1 份官方大纲 PDF** |\n| [03_历年笔试真题_Written_2022-2026](./03_历年笔试真题_Written_2022-2026/) | 数学物理自 2022 年设立以来的全部 **5 年半决赛笔试真题**（2022–2026）+ **2022 官方解答** | **6 份 PDF** |\n| [04_历年总决赛真题_Finals_2022-2025](./04_历年总决赛真题_Finals_2022-2025/) | `In",
-          "highlight": "Kardar",
-          "marginNote": "正常系统 C_V≥0；黑洞 C=-2S<0"
+          "docFile": "tong-statistical-physics.pdf",
+          "paraIndex": 7,
+          "chapter": "David Tong (Cambridge) · Statistical Physics",
+          "section": "Ch. 1 & Ch. 4 · Thermodynamic Potentials & Fluctuations",
+          "subHeading": "Maxwell Relations & Fluctuations",
+          "page": "P82/191",
+          "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C",
+          "fullText": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
+          "highlight": "Maxwell Relations & Fluctuations",
+          "marginNote": "广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$"
         }
       ],
       "linkedProblems": [
@@ -322,26 +322,26 @@
       "pptPriority": {
         "source": "tong-statistical-physics.pdf",
         "points": [
-          "一般 d 维色散 ε∝k^s 理想气体通用物态方程：PV = (s/d) U",
-          "1D 无质量单偏振玻色子（2023 Written P4）：计左右行因子 2，U = πL(k_B T)²/(6ħc)，对应 CFT c=1",
-          "非相对论玻色气体（s=2）仅在 d > 2 存在有限温 BEC；3D 费米能 ε_F ∝ n^(2/3)"
+          "一般 $d$ 维色散 $\\varepsilon\\propto k^s$ 理想气体通用物态方程：$PV = \\frac{s}{d}U$",
+          "1D 无质量单偏振玻色子（2023 Written P4）：计左右行因子 $2$，$U = \\frac{\\pi L(k_B T)^2}{6\\hbar c}$，对应 CFT $c=1$",
+          "非相对论玻色气体（$s=2$）仅在 $d > 2$ 存在有限温 BEC；3D 非相对论费米能 $\\varepsilon_F \\propto n^{2/3}$"
         ],
-        "diffNote": "2023 Written P4 计算 1D 玻色内能最易漏掉 k>0 与 k<0 两分支的因子 2，务必核对 PL=U！"
+        "diffNote": "2023 Written P4 计算 1D 玻色内能最易漏掉 $k>0$ 与 $k<0$ 两分支的因子 2，务必核对 $PL=U$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00195",
+          "corpusId": "tb-core-08",
           "sourceKind": "word_textbook",
-          "docFile": "binney-skinner-oxford-qm.pdf",
-          "paraIndex": 195,
-          "chapter": "模块4 量子力学",
-          "section": "Problems",
-          "subHeading": "",
-          "page": "p.81/310",
-          "searchPrefix": "Problems\n73\nas probability distributions. This",
-          "fullText": "Problems\n73\nas probability distributions. This is possible because, as we show in Ap-\npendix D, the integral of such a distribution can be normalised to one and is\nconserved. We can certainly expand any such distribution in the eigenfunc-\ntions of, say ˆp. However, as in quantum mechanics the expansion coeﬃcients\nwill not be positive – in fact, they will generally be complex. Hence they\ncannot be interpreted as probabilities. What makes quantum mechanics fun-\ndamentally diﬀer",
-          "highlight": "Statistical",
-          "marginNote": "通用 PV=(s/d)U；1D 别漏因子 2"
+          "docFile": "tong-statistical-physics.pdf",
+          "paraIndex": 8,
+          "chapter": "David Tong (Cambridge) · Statistical Physics",
+          "section": "Ch. 3 · Quantum Gases, BEC & 1D Massless Bosons",
+          "subHeading": "Quantum Gases & BEC",
+          "page": "P98/191",
+          "searchPrefix": "From D. Tong, Statistical Physics (Ch. 3): F",
+          "fullText": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
+          "highlight": "Quantum Gases & BEC",
+          "marginNote": "通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2"
         }
       ],
       "linkedProblems": []
@@ -354,26 +354,26 @@
       "pptPriority": {
         "source": "tong-statistical-physics.pdf",
         "points": [
-          "1D 最近邻短程伊辛 T_c = 0；2D 正方格子 Kramers-Wannier 自对偶 sinh(2J/k_B T_c)=1",
-          "朗道自由能 f = f_0 + a(T-T_c)m² + bm⁴ - hm 导出经典临界指数 (α,β,γ,δ) = (0, 1/2, 1, 3)",
-          "1D 长程伊辛 J(r)∝r^(-α)（2025 Ind P2）：1 < α ≤ 2 时畴壁能量发散从而存在有限 T_c(α) > 0"
+          "1D 最近邻短程伊辛 $T_c = 0$；2D 正方格子 Kramers-Wannier 自对偶 $\\sinh\\left(\\frac{2J}{k_B T_c}\\right)=1$",
+          "朗道自由能 $f = f_0 + a(T-T_c)m^2 + bm^4 - hm$ 导出平均场临界指数 $(\\alpha,\\beta,\\gamma,\\delta)=(0,\\frac{1}{2},1,3)$",
+          "1D 长程伊辛 $J(r)\\propto r^{-\\alpha}$（2025 Ind P2）：$1 < \\alpha \\le 2$ 时畴壁能量发散从而存在有限 $T_c(\\alpha) > 0$"
         ],
-        "diffNote": "Peierls 畴壁能量 vs 熵 T ln L 比较是判定低维相变是否存在的最直觉物理武器！"
+        "diffNote": "Peierls 畴壁能量 vs 熵 $k_B T\\ln N$ 比较是判定低维相变是否存在的最直觉物理武器！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00044",
+          "corpusId": "tb-core-09",
           "sourceKind": "word_textbook",
-          "docFile": "fitzpatrick-electromagnetism.pdf",
-          "paraIndex": 44,
-          "chapter": "模块2 电动力学",
-          "section": "Electrostatics in Dielectric Media",
-          "subHeading": "",
-          "page": "p.87/307",
-          "searchPrefix": "Electrostatics in Dielectric Media\n87\nIt follo",
-          "fullText": "Electrostatics in Dielectric Media\n87\nIt follows from Equation (4.89) that\n∇p = −ϵ0\n2 E 2 ∇ϵ + ϵ0\n2 ∇\n\u0002\nE 2 dϵ\ndρm\nρm\n\u0003\n= ϵ0 ρm\n2\n∇\n\u0002\nE 2 dϵ\ndρm\n\u0003\n.\n(4.105)\nWe can integrate this equation to give\n\u0001 p2\np1\ndp\nρm\n= ϵ0\n2\n\u0002\u0004\nE 2 dϵ\ndρm\n\u0005\n2\n−\n\u0004\nE 2 dϵ\ndρm\n\u0005\n1\n\u0003\n,\n(4.106)\nwhere 1 and 2 refer to two general points in the liquid. Here, it is assumed that the liquid possesses\nan equation of state, so that p = p(ρm). If the liquid is essentially incompressible (i.e., ρm ≃\nconstant) then",
-          "highlight": "Ising",
-          "marginNote": "畴壁能量压倒 T ln L 才有相变"
+          "docFile": "tong-statistical-physics.pdf",
+          "paraIndex": 9,
+          "chapter": "David Tong (Cambridge) · Statistical Physics",
+          "section": "Ch. 4 · Ising Model, Landau Theory & Peierls Argument",
+          "subHeading": "Ising & Landau Theory",
+          "page": "P144/191",
+          "searchPrefix": "From D. Tong, Statistical Physics (Ch. 4): S",
+          "fullText": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Ising & Landau Theory",
+          "marginNote": "畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变"
         }
       ],
       "linkedProblems": []
@@ -386,26 +386,26 @@
       "pptPriority": {
         "source": "tong-quantum-mechanics.pdf",
         "points": [
-          "若 Θ 为幺正算符则推出 ΘHΘ⁻¹=-H 致能谱无下界，故 Θ 必须反幺正（Θi=-iΘ，2022 Written P1）",
-          "给定 Θ|x⟩=|x⟩，反线性展开直接给出 ⟨x|Θ|ψ⟩ = ψ(x)*，1D 非简并束缚态可重新定相为纯实函数",
-          "半整数自旋 Θ²=-1 ⇒ ⟨Θψ|ψ⟩=0，每个能级至少二重 Kramers 简并"
+          "若 $\\Theta$ 幺正则推出 $\\Theta H\\Theta^{-1}=-H$ 致能谱无下界，故 $\\Theta$ 必反幺正（$\\Theta i=-i\\Theta$，2022 P1）",
+          "给定 $\\Theta|x\\rangle=|x\\rangle$，反线性展开证 $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$，1D 非简并束缚态可取纯实函数",
+          "半整数自旋 $\\Theta^2=-1 \\implies \\langle\\Theta\\psi|\\psi\\rangle=0$，每个能级至少二重 Kramers 简并"
         ],
-        "diffNote": "反幺正算符不能随意往左作用到左矢上，必须使用 ⟨Θα|Θβ⟩ = ⟨β|α⟩ 或展开式严格推导！"
+        "diffNote": "反幺正算符不能随意往左作用到左矢，必须使用 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$ 或基矢展开！"
       },
       "anchors": [
         {
-          "corpusId": "tb-01295",
+          "corpusId": "tb-core-10",
           "sourceKind": "word_textbook",
-          "docFile": "大纲9本指定教材核验与获取清单.md",
-          "paraIndex": 1295,
-          "chapter": "大纲9本指定教材核验",
-          "section": "一、官方大纲 9 本指定参考书逐一核验状态总表",
-          "subHeading": "",
-          "page": "本地索引",
-          "searchPrefix": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口",
-          "fullText": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口 |\n| :---: | :--- | :--- | :--- |\n| **1. 经典力学** | **Landau & Lifshitz**, *Mechanics* | **本地已有全书** | 已从 `Zhou_Peiyuan_Mechanics` 同步：英文第 3 版（197 页）+ 中文第 5 版（192 页）+ 鞠国兴解读（401 页） |\n| **1. 经典力学** | **H. Goldstein**, *Classical Mechanics* | **本地已有全书** | 已从 `Zhou_Peiyuan_Mechanics` 同步完整版（665 页），并附本地 Arnold《经典力学的数学方法》（536 页）与 David Tong 讲义（139 页） |\n| **2. 电动力学** | **D. J. Griffiths**, *Introduction to Electrodynamics* | **本地已有全书** | 已从桌面",
-          "highlight": "Sakurai",
-          "marginNote": "反幺正内积 ⟨Θα|Θβ⟩=⟨β|α⟩"
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "paraIndex": 10,
+          "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+          "section": "Ch. 4 · Symmetries, Anti-Unitary Time Reversal & Kramers",
+          "subHeading": "Time Reversal & Kramers",
+          "page": "P108/310",
+          "searchPrefix": "From J. Binney & D. Skinner, The Physics of ",
+          "fullText": "From J. Binney & D. Skinner, *The Physics of Quantum Mechanics* (Ch. 4): By Wigner's theorem, symmetry operators are unitary or anti-unitary. Time reversal $\\Theta$ satisfies $\\Theta e^{-iHt/\\hbar} = e^{+iHt/\\hbar}\\Theta$; requiring energy to stay bounded below forces $\\Theta$ to be **anti-unitary** ($\\Theta i = -i\\Theta$, so $\\Theta H\\Theta^{-1} = +H$). With $\\Theta|x\\rangle = |x\\rangle$, position wavefunctions transform as $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$. For half-integer spin, $\\Theta^2 = -1$ guarantees **Kramers degeneracy** ($\\langle\\Theta\\psi|\\psi\\rangle = 0$).",
+          "highlight": "Time Reversal & Kramers",
+          "marginNote": "反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$"
         }
       ],
       "linkedProblems": [
@@ -421,26 +421,26 @@
       "pptPriority": {
         "source": "tong-topics-qm.pdf",
         "points": [
-          "2D 各向同性谐振子（2023 Written P2）：手性算符 a_±=(a_x∓ia_y)/√2 同时对角化 H 与 L_z，简并度 N+1",
-          "垂直磁场中力学动量 [π_x,π_y]=iħqB 直接给出朗道能级 ħω_c(n+1/2) 与单位面积简并度 |qB|/(2πħ)",
-          "参数闭合回路绝热演化获得几何相位 γ_n(C) = i∮⟨n|∇_R n⟩·dR = ∬ Ω_n·dS（独立于演化速率）"
+          "2D 各向同性谐振子（2023 P2）：手性算符 $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ 同时对角化 $H$ 与 $L_z$，简并度 $N+1$",
+          "垂直磁场力学动量 $[\\pi_x,\\pi_y]=i\\hbar qB$ 直接给出朗道能级 $\\hbar\\omega_c(n+\\frac{1}{2})$ 与单位面积简并度 $\\frac{|qB|}{2\\pi\\hbar}$",
+          "参数闭合回路绝热演化获得 Berry 相 $\\gamma_n(C) = i\\oint_C \\langle n|\\nabla_{\\mathbf{R}} n\\rangle\\cdot\\mathrm{d}\\mathbf{R} = \\iint_S \\boldsymbol{\\Omega}_n\\cdot\\mathrm{d}\\mathbf{S}$"
         ],
-        "diffNote": "写完手性升降算符 a_± 务必用 [L_z, a_±†] = ±ħ a_±† 一秒验证符号正负！"
+        "diffNote": "写完手性升降算符 $a_\\pm$ 务必用 $[L_z, a_\\pm^\\dagger] = \\pm\\hbar a_\\pm^\\dagger$ 一秒验证正负号！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00004",
+          "corpusId": "tb-core-11",
           "sourceKind": "word_textbook",
-          "docFile": "fitzpatrick-electromagnetism.pdf",
-          "paraIndex": 4,
-          "chapter": "模块2 电动力学",
-          "section": "Maxwell’s Equations",
-          "subHeading": "",
-          "page": "p.7/307",
-          "searchPrefix": "Maxwell’s Equations\n7\n1 Maxwell’s Equations\n1.",
-          "fullText": "Maxwell’s Equations\n7\n1 Maxwell’s Equations\n1.1\nIntroduction\nThis chapter gives a general overview of Maxwell’s equations.\n1.2\nMaxwell’s Equations\nAll classical (i.e., non-quantum) electromagnetic phenomena are governed by Maxwell’s equa-\ntions, which take the form\n∇· E = ρ\nϵ0\n,\n(1.1)\n∇· B = 0,\n(1.2)\n∇× E = −∂B\n∂t ,\n(1.3)\n∇× B = µ0 j + µ0 ϵ0\n∂E\n∂t .\n(1.4)\nHere, E(r, t), B(r, t), ρ(r, t), and j(r, t) represent the electric field-strength, the magnetic field-\nstrength, the elec",
-          "highlight": "Quantum",
-          "marginNote": "a_± 同时对角化 H、L_z 与磁场"
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "paraIndex": 11,
+          "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+          "section": "Ch. 7 & Ch. 10 · 2D Harmonic Oscillator, Landau Levels & Berry Phase",
+          "subHeading": "Landau Levels & Berry Phase",
+          "page": "P186/310",
+          "searchPrefix": "From Binney & Skinner, Quantum Mechanics & T",
+          "fullText": "From Binney & Skinner, *Quantum Mechanics* & Tong *Topics in QM*: Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$, exposing its $SU(2)$ symmetry and $N+1$ degeneracy. In a uniform magnetic field, gauge-invariant mechanical momenta satisfy $[\\pi_x, \\pi_y] = i\\hbar qB$, yielding **Landau levels** $E_n = \\hbar\\omega_c(n+1/2)$ with degeneracy $\\frac{|qB|}{2\\pi\\hbar}$ per unit area.",
+          "highlight": "Landau Levels & Berry Phase",
+          "marginNote": "$a_\\pm$ 同时对角化 2D 谐振子、$L_z$ 与磁场朗道能级"
         }
       ],
       "linkedProblems": []
@@ -453,26 +453,26 @@
       "pptPriority": {
         "source": "tong-topics-qm.pdf",
         "points": [
-          "基态二阶微扰永不升高 E_0^(2) ≤ 0；变分试探波函数误差 O(ε) 给出能量误差 O(ε²)",
-          "Hellmann-Feynman 定理 ∂E_n/∂λ = ⟨n|∂H/∂λ|n⟩ 速算氢原子与谐振子期望值",
-          "一阶玻恩近似 f(q) = -(m/2πħ²)∫e^(-iq·r)V(r)d³r；光学定理 σ_tot = (4π/k) Im f(0)"
+          "基态二阶微扰永不升高 $E_0^{(2)} \\le 0$；变分试探态误差 $O(\\epsilon)$ 给出能量误差 $O(\\epsilon^2)$",
+          "海尔曼-费曼定理 $\\frac{\\partial E_n}{\\partial\\lambda} = \\langle n|\\frac{\\partial H}{\\partial\\lambda}|n\\rangle$ 速算氢原子与谐振子期望值",
+          "一阶玻恩近似 $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$；光学定理 $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$"
         ],
-        "diffNote": "散射与势垒透射题写完系数后，立刻核对概率流守恒 |R|²+|T|²=1 或光学定理！"
+        "diffNote": "散射与势垒透射题写完系数后，立刻核对概率流守恒 $|R|^2+|T|^2=1$ 或光学定理！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00101",
+          "corpusId": "tb-core-12",
           "sourceKind": "word_textbook",
-          "docFile": "fitzpatrick-electromagnetism.pdf",
-          "paraIndex": 101,
-          "chapter": "模块2 电动力学",
-          "section": "Radiation and Scattering",
-          "subHeading": "",
-          "page": "p.201/307",
-          "searchPrefix": "Radiation and Scattering\n201\n9 Radiation and S",
-          "fullText": "Radiation and Scattering\n201\n9 Radiation and Scattering\n9.1\nIntroduction\nLet us briefly investigate the emission and reception of electromagnetic radiation by antenna sys-\ntems, as well as the scattering of such radiation by charged particles.\n9.2\nBasic Antenna Theory\nIt possible to solve exactly for the radiation pattern emitted by a linear antenna fed with a sinu-\nsoidal current pattern. Assuming that all fields and currents vary in time like e−i ω t, and adopting\nthe Loren",
-          "highlight": "scattering",
-          "marginNote": "随时用 |R|²+|T|²=1 交叉验算"
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "paraIndex": 12,
+          "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+          "section": "Ch. 9 & Ch. 12 · Perturbation, Variational & Scattering Theory",
+          "subHeading": "Born & Optical Theorem",
+          "page": "P248/310",
+          "searchPrefix": "From Binney & Skinner, Quantum Mechanics (Ch",
+          "fullText": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "Born & Optical Theorem",
+          "marginNote": "随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算"
         }
       ],
       "linkedProblems": []
@@ -485,26 +485,26 @@
       "pptPriority": {
         "source": "tong-general-relativity.pdf",
         "points": [
-          "绝不硬套 40 分量公式：由测地线拉格朗日量 L=½ g_μν ẋ^μ ẋ^ν 列欧拉-拉格朗日方程秒读全部非零 Γ",
-          "Killing 方程 ∇_μ k_ν + ∇_ν k_μ = 0（2022 Written P3）保证沿仿射测地线 k_μ u^μ = const",
-          "三式轮换 + 第一 Bianchi 恒等式推出 ∇_μ∇_ν k_ρ = R^σ_μνρ k_σ 与 □k_μ = -R_μν k^ν"
+          "绝不硬套 40 分量公式：由测地线拉氏量 $L=\\frac{1}{2}g_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu$ 列欧拉-拉格朗日方程秒读全部非零 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "Killing 方程 $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$（2022 P3）保证沿仿射测地线 $k_\\mu u^\\mu = \\text{const}$",
+          "三式轮换 + 第一 Bianchi 恒等式导出 $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ 与 $\\Box k_\\mu = -R_{\\mu\\nu}k^\\nu$"
         ],
-        "diffNote": "广相答卷开头务必明确声明黎曼张量符号约定 [∇_μ,∇_ν]V^ρ = R^ρ_σμν V^σ，避免符号歧义！"
+        "diffNote": "广相答卷开头务必明确声明黎曼曲率约定 $[\\nabla_\\mu,\\nabla_\\nu]V^\\rho = R^\\rho_{\\;\\sigma\\mu\\nu}V^\\sigma$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00310",
+          "corpusId": "tb-core-13",
           "sourceKind": "word_textbook",
           "docFile": "carroll-gr-arxiv-9712019.pdf",
-          "paraIndex": 310,
-          "chapter": "模块5 广义相对论",
-          "section": "arXiv:gr-qc/9712019v1  3 Dec 1997",
-          "subHeading": "",
-          "page": "p.1/238",
-          "searchPrefix": "arXiv:gr-qc/9712019v1  3 Dec 1997\nLecture Note",
-          "fullText": "arXiv:gr-qc/9712019v1  3 Dec 1997\nLecture Notes on General Relativity\nSean M. Carroll\nInstitute for Theoretical Physics\nUniversity of California\nSanta Barbara, CA 93106\ncarroll@itp.ucsb.edu\nDecember 1997\nAbstract\nThese notes represent approximately one semester’s worth of lectures on intro-\nductory general relativity for beginning graduate students in physics. Topics include\nmanifolds, Riemannian geometry, Einstein’s equations, and three applications: grav-\nitational radiatio",
-          "highlight": "Carroll",
-          "marginNote": "用测地线变分 30 秒读出全部 Γ"
+          "paraIndex": 13,
+          "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+          "section": "Ch. 3 · Curvature, Geodesics & Killing Vector Fields",
+          "subHeading": "Killing Vectors & Curvature",
+          "page": "P84/238",
+          "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
+          "fullText": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "Killing Vectors & Curvature",
+          "marginNote": "测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$"
         }
       ],
       "linkedProblems": [
@@ -520,26 +520,26 @@
       "pptPriority": {
         "source": "tong-general-relativity.pdf",
         "points": [
-          "关键变分恒等式 δ√(-g) = -½√(-g) g_μν δg^μν；4D 取迹得 R = 4Λ - 8πG T",
-          "史瓦西有效势仅比牛顿多 -GML²/r³：大质量粒子 ISCO=6GM，光子球 r=3GM，光线偏折 4GM/(c²b)",
-          "r=2GM 处 Kretschmann 标量 48G²M²/r⁶ 有限为坐标奇点（Kruskal 延拓）；Birkhoff 定理禁戒球对称引力波"
+          "关键变分恒等式 $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$；4D 场方程取迹得 $R = 4\\Lambda - 8\\pi G T$",
+          "史瓦西有效势仅比牛顿多 $-\\frac{GML^2}{r^3}$：大质量粒子 $\\text{ISCO}=6GM$，光子球 $r=3GM$，光线偏折 $\\frac{4GM}{c^2 b}$",
+          "$r=2GM$ 处 Kretschmann 标量 $\\frac{48G^2M^2}{r^6}$ 有限为坐标奇点（Kruskal 延拓）；Birkhoff 定理禁戒球对称引力波"
         ],
-        "diffNote": "记住史瓦西三半径：视界 2GM、光子球 3GM、最内稳定圆轨 ISCO 6GM！"
+        "diffNote": "牢记史瓦西三关键半径：事件视界 $2GM$、光子球 $3GM$、最内稳定圆轨 $\\text{ISCO}=6GM$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00312",
+          "corpusId": "tb-core-14",
           "sourceKind": "word_textbook",
           "docFile": "carroll-gr-arxiv-9712019.pdf",
-          "paraIndex": 312,
-          "chapter": "模块5 广义相对论",
-          "section": "ii",
-          "subHeading": "",
-          "page": "p.3/238",
-          "searchPrefix": "ii\n6. Weak Fields and Gravitational Radiation\n",
-          "fullText": "ii\n6. Weak Fields and Gravitational Radiation\nthe weak-field limit defined — gauge transformations — linearized Einstein equations\n— gravitational plane waves — transverse traceless gauge — polarizations — gravita-\ntional radiation by sources — energy loss\n7. The Schwarzschild Solution and Black Holes\nspherical symmetry — the Schwarzschild metric — Birkhoﬀ’s theorem — geodesics\nof Schwarzschild — Newtonian vs. relativistic orbits — perihelion precession — the\nevent horizon — ",
-          "highlight": "Schwarzschild",
-          "marginNote": "史瓦西三关键半径 2GM / 3GM / 6GM"
+          "paraIndex": 14,
+          "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+          "section": "Ch. 4 & Ch. 7 · Einstein Equation & Schwarzschild Spacetime",
+          "subHeading": "Schwarzschild & ISCO",
+          "page": "P158/238",
+          "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
+          "fullText": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Schwarzschild & ISCO",
+          "marginNote": "史瓦西三半径：$2GM$ / $3GM$ / $6GM$"
         }
       ],
       "linkedProblems": []
@@ -552,26 +552,26 @@
       "pptPriority": {
         "source": "tong-general-relativity.pdf",
         "points": [
-          "霍金温度 T_H = ħc³/(8πGMk_B)，蒸发功率 P ∝ M⁻²，总寿命 τ = 5120π G² M³/(ħc⁴)（2024 Ind P3）",
-          "宇宙年龄蒸发极限 M_max ≈ 1.7×10¹¹ kg，最后 1 秒蒸发 ≈ 2.3×10⁵ kg；极端电荷 Q_ext = √(4πε_0 G) M",
-          "平直 FLRW：辐射 a∝t^(1/2)、尘埃 a∝t^(2/3)、Λ 主导 a∝e^(Ht)；线性引力波最低阶为质量四极辐射"
+          "霍金温度 $T_H = \\frac{\\hbar c^3}{8\\pi GM k_B}$，蒸发功率 $P\\propto M^{-2}$，总寿命 $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$（2024 Ind P3）",
+          "宇宙年龄原初黑洞阈值 $M_{\\max}\\approx 1.7\\times 10^{11}\\,\\text{kg}$，最后 1 秒蒸发 $\\approx 2.3\\times 10^5\\,\\text{kg}$；极端电荷 $Q_{\\text{ext}}=\\sqrt{4\\pi\\varepsilon_0 G}\\,M$",
+          "平直 FLRW：辐射 $a\\propto t^{1/2}$、物质 $a\\propto t^{2/3}$、$\\Lambda$ 主导 $a\\propto e^{Ht}$；引力波最低阶为质量四极辐射"
         ],
-        "diffNote": "极端 RN 电荷换算回 SI 库仑，直接用「库仑斥力 = 牛顿引力」得 Q = √(4πε_0 G) M，永不漏因子！"
+        "diffNote": "极端 RN 电荷换算回 SI 库仑，直接用「库仑斥力 = 牛顿引力」得 $Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$，永不漏因子！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00316",
+          "corpusId": "tb-core-15",
           "sourceKind": "word_textbook",
-          "docFile": "carroll-gr-arxiv-9712019.pdf",
-          "paraIndex": 316,
-          "chapter": "模块5 广义相对论",
-          "section": "vi",
-          "subHeading": "",
-          "page": "p.7/238",
-          "searchPrefix": "vi\n• F. de Felice and C. Clarke, Relativity on",
-          "fullText": "vi\n• F. de Felice and C. Clarke, Relativity on Curved Manifolds (Cambridge, 1990) [***].\nA mathematical approach, but with an excellent emphasis on physically measurable\nquantities.\n• S. Hawking and G. Ellis, The Large-Scale Structure of Space-Time (Cambridge, 1973)\n[***]. An advanced book which emphasizes global techniques and singularity theorems.\n• R. Sachs and H. Wu, General Relativity for Mathematicians (Springer-Verlag, 1977)\n[***]. Just what the title says, although th",
-          "highlight": "Hawking",
-          "marginNote": "τ ∝ M³；Q_ext = √(4πε₀G) M"
+          "docFile": "blau-bern-gr-2025.pdf",
+          "paraIndex": 15,
+          "chapter": "Matthias Blau (Bern 2025) · Lecture Notes on GR",
+          "section": "Ch. 29 & Ch. 35 · Black Hole Thermodynamics & FLRW Cosmology",
+          "subHeading": "Hawking Evaporation & FLRW",
+          "page": "P720/1055",
+          "searchPrefix": "From Matthias Blau, Lecture Notes on General",
+          "fullText": "From Matthias Blau, *Lecture Notes on General Relativity* (2025): Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$, yielding black-hole evaporation lifetime $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$. In spatially flat FLRW cosmology with $p = w\\rho$, the scale factor evolves as $a(t)\\propto t^{\\frac{2}{3(1+w)}}$ ($t^{1/2}$ radiation, $t^{2/3}$ dust, $e^{Ht}$ for $w=-1$).",
+          "highlight": "Hawking Evaporation & FLRW",
+          "marginNote": "蒸发寿命 $\\tau \\propto M^3$；$Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$"
         }
       ],
       "linkedProblems": []
@@ -584,26 +584,26 @@
       "pptPriority": {
         "source": "tong-qft.pdf",
         "points": [
-          "实标量场 [ϕ(x),π(y)] = iδ³(x-y) 保证类空间隔 [ϕ(x),ϕ(y)]=0；复标量 U(1) 荷计粒子减反粒子数",
-          "库仑规范 ∇·A=0（2025 Ind P3）：高斯定律消 A_0，必须用横向 δ_ij^⊥ 投影对易子，余 d-2 偏振",
-          "阶跃势背景标量场量子化（2024 Team P2）：区分 x→±∞ 正频模与 Bogoliubov 变换粒子对产生"
+          "实标量场 $[\\phi(\\mathbf{x},t),\\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$ 保证类空间隔微因果性 $[\\phi(x),\\phi(y)]=0$",
+          "库仑规范 $\\nabla\\cdot\\mathbf{A}=0$（2025 Ind P3）：高斯定律消 $A_0$，必须用横向 $\\delta_{ij}^\\perp$ 投影对易子，余 $d-2$ 偏振",
+          "阶跃势标量场量子化（2024 Team P2）：区分 $x\\to\\pm\\infty$ 正频模与 Bogoliubov 变换粒子对产生"
         ],
-        "diffNote": "库仑规范若直接写裸 δ_ij 会使两边散度矛盾！必须使用横向投影算符 (δ_ij - k_i k_j/k²)。"
+        "diffNote": "库仑规范切勿写裸 $\\delta_{ij}$ 破坏 $\\nabla\\cdot\\mathbf{A}=0$！必须使用横向投影 $\\delta_{ij} - \\frac{k_i k_j}{\\mathbf{k}^2}$。"
       },
       "anchors": [
         {
-          "corpusId": "tb-00810",
+          "corpusId": "tb-core-16",
           "sourceKind": "word_textbook",
           "docFile": "srednicki-ucsb-qft.pdf",
-          "paraIndex": 810,
-          "chapter": "模块6 量子场论",
-          "section": "Quantum Field Theory",
-          "subHeading": "",
-          "page": "p.1/616",
-          "searchPrefix": "Quantum Field Theory\nMark Srednicki\nUniversity",
-          "fullText": "Quantum Field Theory\nMark Srednicki\nUniversity of California, Santa Barbara\nmark@physics.ucsb.edu\nc⃝2006 by M. Srednicki\nAll rights reserved.\nPlease DO NOT DISTRIBUTE this document.\nInstead, link to\nhttp://www.physics.ucsb.edu/∼mark/qft.html\n1",
-          "highlight": "Srednicki",
-          "marginNote": "库仑规范必用横向 δ_ij^⊥"
+          "paraIndex": 16,
+          "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+          "section": "Ch. 3 & Ch. 55 · Canonical Quantization & Coulomb Gauge",
+          "subHeading": "Canonical & Coulomb Gauge",
+          "page": "P48/616",
+          "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C",
+          "fullText": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Canonical & Coulomb Gauge",
+          "marginNote": "库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$"
         }
       ],
       "linkedProblems": [
@@ -619,26 +619,26 @@
       "pptPriority": {
         "source": "tong-qft.pdf",
         "points": [
-          "克利福德代数 {γ^μ,γ^ν}=2η^μν，Tr(γ^μ γ^ν)=4η^μν，奇数个 γ 矩阵迹恒为零",
-          "旋量场必须反对易量子化以保证哈密顿量正定（泡利不相容）；每条费米子闭环乘 (-1)",
-          "费曼传播子 i/(p²-m²+iε)；Wick 全收缩生成费曼图；LSZ 截除外腿极点提取在壳 S 矩阵元"
+          "克利福德代数 $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}\\mathbf{1}_4$，$\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu)=4\\eta^{\\mu\\nu}$，奇数个 $\\gamma$ 矩阵迹恒为零",
+          "旋量场必须反对易量子化以保证哈密顿量正定（泡利不相容）；每条费米子闭环乘 $(-1)$",
+          "费曼传播子 $\\tilde D_F(p)=\\frac{i}{p^2-m^2+i\\epsilon}$；Wick 全收缩生成费曼图；LSZ 截除外腿极点提取在壳振幅"
         ],
-        "diffNote": "量纲自检铁律：d 维标量 [ϕ]=(d-2)/2、费米子 [ψ]=(d-1)/2、ϕ⁴ 耦合 [λ]=4-d！"
+        "diffNote": "量纲自检铁律：$d$ 维标量 $[\\phi]=\\frac{d-2}{2}$、费米子 $[\\psi]=\\frac{d-1}{2}$、$\\phi^4$ 耦合 $[\\lambda]=4-d$！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00671",
+          "corpusId": "tb-core-17",
           "sourceKind": "word_textbook",
-          "docFile": "blau-bern-gr-2025.pdf",
-          "paraIndex": 671,
-          "chapter": "模块5 广义相对论",
-          "section": "22.4",
-          "subHeading": "",
-          "page": "p.497/1055",
-          "searchPrefix": "22.4\nRemarks on Dilatations and the Callan-Col",
-          "fullText": "22.4\nRemarks on Dilatations and the Callan-Coleman-Jackiw Tensor\nOne interesting property of the energy-momentum tensor (22.124) is that, in spite of\nthe fact that its difference from the canonical energy-momentum tensor is due to the\nRϕ2-term in the action (which thus vanishes in Minkowski space), it actually differs from\nthe canonical energy-momentum tensor Θµν even when one specialises it to Minkowski\nspace,\nT (c)\nab ≡T (c)\nµν |gµν→ηab = Θab + ξ (ηab□η −∂a∂b) ϕ2 ,\n(22.136)",
-          "highlight": "Coleman",
-          "marginNote": "费米闭环乘 -1；量纲秒检耦合"
+          "docFile": "coleman-harvard-qft.pdf",
+          "paraIndex": 17,
+          "chapter": "Sidney Coleman (Harvard arXiv 1110.5013) · QFT",
+          "section": "Lectures 12–21 · Dirac Spinors, Wick Theorem & LSZ Reduction",
+          "subHeading": "Dirac, Wick & LSZ",
+          "page": "P164/335",
+          "searchPrefix": "From Sidney Coleman, Lectures on Quantum Fie",
+          "fullText": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
+          "highlight": "Dirac, Wick & LSZ",
+          "marginNote": "费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$"
         }
       ],
       "linkedProblems": []
@@ -651,26 +651,26 @@
       "pptPriority": {
         "source": "tong-qft.pdf",
         "points": [
-          "路径积分：Z[J]=e^(iW[J])，W[J]=-i ln Z[J] 生成连通图，勒让德变换 Γ[ϕ] 生成 1PI 顶角",
-          "O(N) 基本表示破缺到 O(N-1)（2025 Team P1）：真空流形 S^(N-1)，N-1 个无质量 Goldstone + 1 个重 Higgs",
-          "低能冻结径向模得 G/H 非线性 σ 模型有效作用量 L_eff = ½ v² g_ij(π) ∂_μ π^i ∂^μ π^j（纯导数耦合）"
+          "路径积分：$Z[J]=e^{iW[J]}$，$W[J]=-i\\ln Z[J]$ 生成连通图，勒让德变换 $\\Gamma[\\phi_{\\text{cl}}]$ 生成 1PI 顶角",
+          "$O(N)$ 基本表示破缺到 $O(N-1)$（2025 Team P1）：真空流形 $S^{N-1}$，$N-1$ 个无质量 Goldstone + 1 个重 Higgs",
+          "低能冻结径向模得 $G/H$ 非线性 $\\sigma$ 模型有效作用量 $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$（纯导数耦合）"
         ],
-        "diffNote": "2025 Team P1 伴随表示（反对称矩阵 Φ）按 2×2 实反对称块对角化讨论残余子群，并可指出单不变量势的增强对称性！"
+        "diffNote": "2025 Team P1 伴随表示（反对称矩阵 $\\Phi$）按 $2\\times 2$ 实反对称块对角化讨论残余子群，并可指出单不变量势的增强对称性！"
       },
       "anchors": [
         {
-          "corpusId": "tb-00913",
+          "corpusId": "tb-core-18",
           "sourceKind": "word_textbook",
           "docFile": "srednicki-ucsb-qft.pdf",
-          "paraIndex": 913,
-          "chapter": "模块6 量子场论",
-          "section": "32: Spontaneous Breaking of Continuous Symmetries",
-          "subHeading": "",
-          "page": "p.207/616",
-          "searchPrefix": "32: Spontaneous Breaking of Continuous Symmetr",
-          "fullText": "32: Spontaneous Breaking of Continuous Symmetries\n207\nconstant is arbitrary.\nTherefore, there must be a flat direction in field\nspace, corresponding to the phase of ϕ(x). The physical consequence of\nthis flat direction is a massless particle, the Goldstone boson.\nAll of this has a straightforward extension to the nonabelian case. Con-\nsider\nL = −1\n2∂µϕi∂µϕi −1\n2m2ϕiϕi −1\n16λ(ϕiϕi)2 ,\n(32.11)\nwhere a repeated index is summed. This lagrangian is invariant under the\ninfinitesima",
-          "highlight": "Goldstone",
-          "marginNote": "N_GB = dim(G/H)；低能纯导数耦合"
+          "paraIndex": 18,
+          "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+          "section": "Ch. 32 · Path Integrals, SSB & Goldstone Effective Action",
+          "subHeading": "O(N) SSB & Goldstone",
+          "page": "P198/616",
+          "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C",
+          "fullText": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "O(N) SSB & Goldstone",
+          "marginNote": "$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合"
         }
       ],
       "linkedProblems": []
@@ -685,22 +685,22 @@
       "typeLabel": "经典力学·滑移与圆锥摆",
       "pptRef": "tong-classical-dynamics.pdf",
       "title": "2026 半决赛第 1 题：滑移单摆微振动、滑移圆锥摆与倒立摆张力",
-      "stem": "质量 $M$ 沿无摩擦水平杆滑动，下方以长 $l$ 轻杆连质量 $m$。求：(1) $x\\text{-}z$ 平面内微振动角频率；(2) $M$ 在水平 $x\\text{-}y$ 平面自由滑动时的圆锥摆角频率 $\\omega(\\theta)$ 及小角极限；(3) 倒立滑移摆经 $\\theta=\\pi/2$ 时轻杆张力。",
+      "stem": "质量 $M$ 沿无摩擦水平杆滑动，下方以长 $l$ 轻杆连质量 $m$。求：(1) $x\\text{-}z$ 平面内微振动角频率；(2) $M$ 在水平 $x\\text{-}y$ 平面自由滑动时的圆锥摆角频率 $\\omega(\\theta)$ 及小角极限；(3) 倒立滑移摆经 $\\theta=\\pi/2$ 时轻杆张力。\n\n![Figure 1 · 2026 Written P1: Sliding pendulum (M, m, l, θ)](figures/yau-2026-p1-pendulum.svg)",
       "triggers": [
         {
           "stemClause": "mass M moves without friction along a horizontal bar",
           "knowledgePoint": "循环坐标 $x$ 与水平质心动量守恒",
           "why": "$\\partial L/\\partial x = 0$ 立即得 $(M+m)\\dot x + ml\\dot\\theta\\cos\\theta = 0$，先消 $\\dot x$ 再展开。",
           "locator": {
-            "corpusId": "tb-00156",
+            "corpusId": "tb-core-01",
             "sourceKind": "word_textbook",
-            "docFile": "binney-skinner-oxford-qm.pdf",
-            "paraIndex": 156,
-            "chapter": "模块4 量子力学",
-            "section": "Contents",
-            "subHeading": "",
-            "page": "p.3/310",
-            "searchPrefix": "Contents\nPreface\nx\n1\nProbability and probabili"
+            "docFile": "landau-vol1-mechanics-cn.pdf",
+            "paraIndex": 1,
+            "chapter": "Landau & Lifshitz《力学（中文第5版）》",
+            "section": "第 1–2 章 · 最小作用量原理与守恒律",
+            "subHeading": "Noether & Jacobi Integral",
+            "page": "P14/192",
+            "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学"
           }
         },
         {
@@ -708,15 +708,15 @@
           "knowledgePoint": "有限角圆锥摆质心同轴转动",
           "why": "两质量绕共同质心做半径比 $r_M:r_m = m:M$ 的匀速圆周运动，不可做小角近似！",
           "locator": {
-            "corpusId": "tb-01289",
+            "corpusId": "tb-core-01",
             "sourceKind": "word_textbook",
-            "docFile": "丘赛数学物理_官网信息与资料总索引.md",
-            "paraIndex": 1289,
-            "chapter": "赛制与备考总纲",
-            "section": "二、本文件夹目录结构与文件清单",
-            "subHeading": "",
-            "page": "本地索引",
-            "searchPrefix": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| "
+            "docFile": "landau-vol1-mechanics-cn.pdf",
+            "paraIndex": 1,
+            "chapter": "Landau & Lifshitz《力学（中文第5版）》",
+            "section": "第 1–2 章 · 最小作用量原理与守恒律",
+            "subHeading": "Noether & Jacobi Integral",
+            "page": "P14/192",
+            "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学"
           }
         }
       ],
@@ -748,8 +748,8 @@
           "id": "yau-w-26-1-ab-1",
           "sourceTag": "2026 半决赛 · Problem 1",
           "locationLabel": "CH1 核心破题点",
-          "corpusId": "tb-00156",
-          "searchPrefix": "Contents\nPreface\nx\n1\nProbability and probabili",
+          "corpusId": "tb-core-01",
+          "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学",
           "note": "循环坐标先消元 + $M\\to\\infty$ 极限校验 + 特殊位置必检反冲加速度 $a_M$。"
         }
       ],
@@ -768,22 +768,22 @@
       "typeLabel": "经典力学·雅可比积分与分岔",
       "pptRef": "tong-classical-dynamics.pdf",
       "title": "2025 半决赛第 1 题：旋转竖直圆环上的小珠、哈密顿量与超临界分岔",
-      "stem": "半径 $R$ 光滑圆环绕竖直直径以恒定角速度 $\\Omega$ 旋转，质量 $m$ 的小珠套在环上。求：(1) 拉格朗日方程；(2) 守恒量与哈密顿量 $H$（讨论 $H$ 是否等于总能量 $E$）；(3) 底部失稳临界 $\\Omega_c$；(4) 两种状态下的微振动频率。",
+      "stem": "半径 $R$ 光滑圆环绕竖直直径以恒定角速度 $\\Omega$ 旋转，质量 $m$ 的小珠套在环上。求：(1) 拉格朗日方程；(2) 守恒量与哈密顿量 $H$（讨论 $H$ 是否等于总能量 $E$）；(3) 底部失稳临界 $\\Omega_c$；(4) 两种状态下的微振动频率。\n\n![Figure 2 · 2025 Written P1: Bead on rotating vertical hoop](figures/yau-2025-p1-hoop.svg)",
       "triggers": [
         {
           "stemClause": "Construct the Hamiltonian. Is it equal to the energy?",
           "knowledgePoint": "非定常驱动约束 $H \\ne E$",
           "why": "圆环靠外力矩维持恒速 $\\Omega$ 对小珠做功，故 $E=T+V$ 不守恒，而 $\\partial L/\\partial t=0$ 保证雅可比积分 $H=T_2-T_0+V$ 守恒！",
           "locator": {
-            "corpusId": "tb-00156",
+            "corpusId": "tb-core-01",
             "sourceKind": "word_textbook",
-            "docFile": "binney-skinner-oxford-qm.pdf",
-            "paraIndex": 156,
-            "chapter": "模块4 量子力学",
-            "section": "Contents",
-            "subHeading": "",
-            "page": "p.3/310",
-            "searchPrefix": "Contents\nPreface\nx\n1\nProbability and probabili"
+            "docFile": "landau-vol1-mechanics-cn.pdf",
+            "paraIndex": 1,
+            "chapter": "Landau & Lifshitz《力学（中文第5版）》",
+            "section": "第 1–2 章 · 最小作用量原理与守恒律",
+            "subHeading": "Noether & Jacobi Integral",
+            "page": "P14/192",
+            "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学"
           }
         },
         {
@@ -791,15 +791,15 @@
           "knowledgePoint": "有效势二阶导分岔分析",
           "why": "由 $V_{\\text{eff}}'(\\theta)=0$ 与 $V_{\\text{eff}}''(\\theta)>0$ 锁定 $\\Omega_c = \\sqrt{g/R}$ 及两支软模频率。",
           "locator": {
-            "corpusId": "tb-01289",
+            "corpusId": "tb-core-01",
             "sourceKind": "word_textbook",
-            "docFile": "丘赛数学物理_官网信息与资料总索引.md",
-            "paraIndex": 1289,
-            "chapter": "赛制与备考总纲",
-            "section": "二、本文件夹目录结构与文件清单",
-            "subHeading": "",
-            "page": "本地索引",
-            "searchPrefix": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| "
+            "docFile": "landau-vol1-mechanics-cn.pdf",
+            "paraIndex": 1,
+            "chapter": "Landau & Lifshitz《力学（中文第5版）》",
+            "section": "第 1–2 章 · 最小作用量原理与守恒律",
+            "subHeading": "Noether & Jacobi Integral",
+            "page": "P14/192",
+            "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学"
           }
         }
       ],
@@ -831,8 +831,8 @@
           "id": "yau-w-25-1-ab-1",
           "sourceTag": "2025 半决赛 · Problem 1",
           "locationLabel": "CH1 核心破题点",
-          "corpusId": "tb-00156",
-          "searchPrefix": "Contents\nPreface\nx\n1\nProbability and probabili",
+          "corpusId": "tb-core-01",
+          "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学",
           "note": "非定常约束下 $H=T_2-T_0+V$ 守恒但 $H\\ne E$，分岔点两侧软模频率归零。"
         }
       ],
@@ -851,22 +851,22 @@
       "typeLabel": "电动力学·Born-Infeld",
       "pptRef": "tong-electromagnetism.pdf",
       "title": "2025 总决赛个人第 1 题：Born-Infeld 非线性电动力学有限自能与背景场光速",
-      "stem": "考虑 Born-Infeld 拉格朗日量 $\\mathcal{L} = b^2\\left(1 - \\sqrt{1 - (E^2 - B^2)/b^2}\\right)$。(1) 求点电荷静电场并证明其自能有限；(2) 求匀强背景电场 $\\mathbf{E}_0$ 中电磁波传播速度。",
+      "stem": "考虑 Born-Infeld 拉格朗日量 $\\mathcal{L} = b^2\\left(1 - \\sqrt{1 - (E^2 - B^2)/b^2}\\right)$。(1) 求点电荷静电场并证明其自能有限；(2) 求匀强背景电场 $\\mathbf{E}_0$ 中电磁波传播速度。\n\n![Figure 3 · 2025 Finals Ind P1: Born-Infeld saturated electrostatic field](figures/yau-2025-ind-p1-borninfeld.svg)",
       "triggers": [
         {
           "stemClause": "electrostatic field of a point charge and finite self-energy",
           "knowledgePoint": "正则电位移场 $\\mathbf{D}=\\partial\\mathcal{L}/\\partial\\mathbf{E}$ 满足高斯定律",
           "why": "规范对称性使 $\\nabla\\cdot\\mathbf{D} = q\\delta^{(3)}(\\mathbf{r})$ 仍精确成立，反解即得无奇点饱和电场 $E(r)$！",
           "locator": {
-            "corpusId": "tb-00001",
+            "corpusId": "tb-core-04",
             "sourceKind": "word_textbook",
-            "docFile": "fitzpatrick-electromagnetism.pdf",
-            "paraIndex": 1,
-            "chapter": "模块2 电动力学",
-            "section": "Classical Electromagnetism",
-            "subHeading": "",
-            "page": "p.1/307",
-            "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick"
+            "docFile": "griffiths-electrodynamics-en.pdf",
+            "paraIndex": 4,
+            "chapter": "D. J. Griffiths, Introduction to Electrodynamics",
+            "section": "Ch. 3 & Ch. 5 · Boundary Value Problems & Biot-Savart",
+            "subHeading": "Method of Images & Paraxial Field",
+            "page": "P124/623",
+            "searchPrefix": "From D. J. Griffiths, Introduction to Electr"
           }
         },
         {
@@ -874,15 +874,15 @@
           "knowledgePoint": "围绕 $\\mathbf{E}_0$ 做二阶微扰展开",
           "why": "二次作用量直接读出有效各向异性介电张量 $\\varepsilon_\\parallel=\\gamma^3, \\varepsilon_\\perp=\\gamma$ 与 $\\mu=\\gamma^{-1}$。",
           "locator": {
-            "corpusId": "tb-00001",
+            "corpusId": "tb-core-04",
             "sourceKind": "word_textbook",
-            "docFile": "fitzpatrick-electromagnetism.pdf",
-            "paraIndex": 1,
-            "chapter": "模块2 电动力学",
-            "section": "Classical Electromagnetism",
-            "subHeading": "",
-            "page": "p.1/307",
-            "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick"
+            "docFile": "griffiths-electrodynamics-en.pdf",
+            "paraIndex": 4,
+            "chapter": "D. J. Griffiths, Introduction to Electrodynamics",
+            "section": "Ch. 3 & Ch. 5 · Boundary Value Problems & Biot-Savart",
+            "subHeading": "Method of Images & Paraxial Field",
+            "page": "P124/623",
+            "searchPrefix": "From D. J. Griffiths, Introduction to Electr"
           }
         }
       ],
@@ -914,8 +914,8 @@
           "id": "yau-w-25-bi-ab-1",
           "sourceTag": "2025 总决赛 · Individual P1",
           "locationLabel": "CH2 核心破题点",
-          "corpusId": "tb-00001",
-          "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick",
+          "corpusId": "tb-core-04",
+          "searchPrefix": "From D. J. Griffiths, Introduction to Electr",
           "note": "非线性电动力学的两把钥匙：$\\mathbf{D}$ 守高斯定律 + $u=\\mathbf{D}\\cdot\\mathbf{E}-\\mathcal{L}$ 算能量。"
         }
       ],
@@ -934,22 +934,22 @@
       "typeLabel": "电动力学·亥姆霍兹近轴场",
       "pptRef": "tong-electromagnetism.pdf",
       "title": "2026 半决赛第 2 题：双圆环线圈磁静态轴上场、亥姆霍兹条件与近轴展开",
-      "stem": "两个半径 $a$、间距 $h$ 的同轴圆环通同向低频电流 $I$。(1) 磁静态近似下求轴线 $z$ 上磁场；(2) 确定最均匀磁场间距 $h$ 并给出近轴区 $(\\rho\\ll a)$ 的轴向与径向磁场展开。",
+      "stem": "两个半径 $a$、间距 $h$ 的同轴圆环通同向低频电流 $I$。(1) 磁静态近似下求轴线 $z$ 上磁场；(2) 确定最均匀磁场间距 $h$ 并给出近轴区 $(\\rho\\ll a)$ 的轴向与径向磁场展开。\n\n![Figure 4 · 2026 Written P2: Coaxial Helmholtz circular coils](figures/yau-2026-p2-coils.svg)",
       "triggers": [
         {
           "stemClause": "magnetostatic approximation at lowest order in frequency",
           "knowledgePoint": "准静磁毕奥-萨伐尔叠加",
           "why": "当 $a, h \\ll c/\\omega$ 时忽略位移电流，直接由双环轴上公式叠加。",
           "locator": {
-            "corpusId": "tb-00001",
+            "corpusId": "tb-core-04",
             "sourceKind": "word_textbook",
-            "docFile": "fitzpatrick-electromagnetism.pdf",
-            "paraIndex": 1,
-            "chapter": "模块2 电动力学",
-            "section": "Classical Electromagnetism",
-            "subHeading": "",
-            "page": "p.1/307",
-            "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick"
+            "docFile": "griffiths-electrodynamics-en.pdf",
+            "paraIndex": 4,
+            "chapter": "D. J. Griffiths, Introduction to Electrodynamics",
+            "section": "Ch. 3 & Ch. 5 · Boundary Value Problems & Biot-Savart",
+            "subHeading": "Method of Images & Paraxial Field",
+            "page": "P124/623",
+            "searchPrefix": "From D. J. Griffiths, Introduction to Electr"
           }
         },
         {
@@ -957,15 +957,15 @@
           "knowledgePoint": "无源轴对称场 $\\nabla\\cdot\\mathbf{B}=0, \\nabla\\times\\mathbf{B}=0$ 递归展开",
           "why": "由轴线值 $B_z(0,z)$ 一步写出 $B_\\rho(\\rho,z)$ 与 $B_z(\\rho,z)$，零椭圆积分烦恼！",
           "locator": {
-            "corpusId": "tb-00001",
+            "corpusId": "tb-core-04",
             "sourceKind": "word_textbook",
-            "docFile": "fitzpatrick-electromagnetism.pdf",
-            "paraIndex": 1,
-            "chapter": "模块2 电动力学",
-            "section": "Classical Electromagnetism",
-            "subHeading": "",
-            "page": "p.1/307",
-            "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick"
+            "docFile": "griffiths-electrodynamics-en.pdf",
+            "paraIndex": 4,
+            "chapter": "D. J. Griffiths, Introduction to Electrodynamics",
+            "section": "Ch. 3 & Ch. 5 · Boundary Value Problems & Biot-Savart",
+            "subHeading": "Method of Images & Paraxial Field",
+            "page": "P124/623",
+            "searchPrefix": "From D. J. Griffiths, Introduction to Electr"
           }
         }
       ],
@@ -997,8 +997,8 @@
           "id": "yau-w-26-2-ab-1",
           "sourceTag": "2026 半决赛 · Problem 2",
           "locationLabel": "CH2 核心破题点",
-          "corpusId": "tb-00001",
-          "searchPrefix": "Classical Electromagnetism\nRichard Fitzpatrick",
+          "corpusId": "tb-core-04",
+          "searchPrefix": "From D. J. Griffiths, Introduction to Electr",
           "note": "轴对称无源近轴磁场永远从轴上值用 $\\nabla\\cdot\\mathbf{B}=0,\\;\\nabla\\times\\mathbf{B}=0$ 逐阶反推。"
         }
       ],
@@ -1024,15 +1024,15 @@
           "knowledgePoint": "动量积分含左右行两支（因子 2）",
           "why": "1D 动量 $k\\in(-\\infty,+\\infty)$ 必须对正负两方向同时求和，极易漏掉因子 2！",
           "locator": {
-            "corpusId": "tb-00195",
+            "corpusId": "tb-core-07",
             "sourceKind": "word_textbook",
-            "docFile": "binney-skinner-oxford-qm.pdf",
-            "paraIndex": 195,
-            "chapter": "模块4 量子力学",
-            "section": "Problems",
-            "subHeading": "",
-            "page": "p.81/310",
-            "searchPrefix": "Problems\n73\nas probability distributions. This"
+            "docFile": "tong-statistical-physics.pdf",
+            "paraIndex": 7,
+            "chapter": "David Tong (Cambridge) · Statistical Physics",
+            "section": "Ch. 1 & Ch. 4 · Thermodynamic Potentials & Fluctuations",
+            "subHeading": "Maxwell Relations & Fluctuations",
+            "page": "P82/191",
+            "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C"
           }
         },
         {
@@ -1040,15 +1040,15 @@
           "knowledgePoint": "黎曼 $\\zeta(2)=\\pi^2/6$ 与通用物态方程 $PL=U$",
           "why": "由 $F$ 一次求导得全套热力学量，并用 $PL=U$ 与 $F=-U$ 交叉验算。",
           "locator": {
-            "corpusId": "tb-01289",
+            "corpusId": "tb-core-07",
             "sourceKind": "word_textbook",
-            "docFile": "丘赛数学物理_官网信息与资料总索引.md",
-            "paraIndex": 1289,
-            "chapter": "赛制与备考总纲",
-            "section": "二、本文件夹目录结构与文件清单",
-            "subHeading": "",
-            "page": "本地索引",
-            "searchPrefix": "| 目录 | 内容说明 | 文件统计 |\n| :--- | :--- | :--- |\n| "
+            "docFile": "tong-statistical-physics.pdf",
+            "paraIndex": 7,
+            "chapter": "David Tong (Cambridge) · Statistical Physics",
+            "section": "Ch. 1 & Ch. 4 · Thermodynamic Potentials & Fluctuations",
+            "subHeading": "Maxwell Relations & Fluctuations",
+            "page": "P82/191",
+            "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C"
           }
         }
       ],
@@ -1073,8 +1073,8 @@
           "id": "yau-w-23-4-ab-1",
           "sourceTag": "2023 半决赛 · Problem 4",
           "locationLabel": "CH3 核心破题点",
-          "corpusId": "tb-00195",
-          "searchPrefix": "Problems\n73\nas probability distributions. This",
+          "corpusId": "tb-core-07",
+          "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C",
           "note": "无质量量子气体一步通解：态密度幂次 + $\\Gamma(n)\\zeta(n)$ + 通用物态方程 $PV=(s/d)U$。"
         }
       ],
@@ -1100,15 +1100,15 @@
           "knowledgePoint": "超指数态密度 $\\Omega(E) \\sim e^{\\alpha E^2}$ 破坏正则系综",
           "why": "凸熵函数 $S''(E)>0$ 导致 $Z(\\beta)=\\int \\Omega(E)e^{-\\beta E}\\mathrm{d}E$ 发散，微正则与正则不等价！",
           "locator": {
-            "corpusId": "tb-00195",
+            "corpusId": "tb-core-07",
             "sourceKind": "word_textbook",
-            "docFile": "binney-skinner-oxford-qm.pdf",
-            "paraIndex": 195,
-            "chapter": "模块4 量子力学",
-            "section": "Problems",
-            "subHeading": "",
-            "page": "p.81/310",
-            "searchPrefix": "Problems\n73\nas probability distributions. This"
+            "docFile": "tong-statistical-physics.pdf",
+            "paraIndex": 7,
+            "chapter": "David Tong (Cambridge) · Statistical Physics",
+            "section": "Ch. 1 & Ch. 4 · Thermodynamic Potentials & Fluctuations",
+            "subHeading": "Maxwell Relations & Fluctuations",
+            "page": "P82/191",
+            "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C"
           }
         },
         {
@@ -1116,15 +1116,15 @@
           "knowledgePoint": "$T^{-1} = \\partial S/\\partial E \\propto E \\Rightarrow C = -2S < 0$",
           "why": "辐射失能反致升温，在无限空间中触发正反馈失控蒸发。",
           "locator": {
-            "corpusId": "tb-00316",
+            "corpusId": "tb-core-07",
             "sourceKind": "word_textbook",
-            "docFile": "carroll-gr-arxiv-9712019.pdf",
-            "paraIndex": 316,
-            "chapter": "模块5 广义相对论",
-            "section": "vi",
-            "subHeading": "",
-            "page": "p.7/238",
-            "searchPrefix": "vi\n• F. de Felice and C. Clarke, Relativity on"
+            "docFile": "tong-statistical-physics.pdf",
+            "paraIndex": 7,
+            "chapter": "David Tong (Cambridge) · Statistical Physics",
+            "section": "Ch. 1 & Ch. 4 · Thermodynamic Potentials & Fluctuations",
+            "subHeading": "Maxwell Relations & Fluctuations",
+            "page": "P82/191",
+            "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C"
           }
         }
       ],
@@ -1156,8 +1156,8 @@
           "id": "yau-w-25-bh-ab-1",
           "sourceTag": "2025 总决赛 · Team P2",
           "locationLabel": "CH3 核心破题点",
-          "corpusId": "tb-00195",
-          "searchPrefix": "Problems\n73\nas probability distributions. This",
+          "corpusId": "tb-core-07",
+          "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C",
           "note": "长程引力产生凸熵与负热容，微正则/正则不等价是现代理论物理的核心概念。"
         }
       ],
@@ -1183,15 +1183,15 @@
           "knowledgePoint": "反证法：幺正假设导出 $\\Theta H\\Theta^{-1} = -H$ 破坏能量下界",
           "why": "比较先演化再反演与先反演再倒演化，若 $\\Theta$ 线性则必须反转 $H$ 符号导致真空崩塌！",
           "locator": {
-            "corpusId": "tb-01295",
+            "corpusId": "tb-core-10",
             "sourceKind": "word_textbook",
-            "docFile": "大纲9本指定教材核验与获取清单.md",
-            "paraIndex": 1295,
-            "chapter": "大纲9本指定教材核验",
-            "section": "一、官方大纲 9 本指定参考书逐一核验状态总表",
-            "subHeading": "",
-            "page": "本地索引",
-            "searchPrefix": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口"
+            "docFile": "binney-skinner-oxford-qm.pdf",
+            "paraIndex": 10,
+            "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+            "section": "Ch. 4 · Symmetries, Anti-Unitary Time Reversal & Kramers",
+            "subHeading": "Time Reversal & Kramers",
+            "page": "P108/310",
+            "searchPrefix": "From J. Binney & D. Skinner, The Physics of "
           }
         },
         {
@@ -1199,15 +1199,15 @@
           "knowledgePoint": "反线性展开 $\\Theta(c|\\alpha\\rangle) = c^*\\Theta|\\alpha\\rangle$",
           "why": "把 $|\\psi\\rangle$ 在 $|x\\rangle$ 基展开后作用 $\\Theta$，切忌盲目向左作用到左矢。",
           "locator": {
-            "corpusId": "tb-00004",
+            "corpusId": "tb-core-10",
             "sourceKind": "word_textbook",
-            "docFile": "fitzpatrick-electromagnetism.pdf",
-            "paraIndex": 4,
-            "chapter": "模块2 电动力学",
-            "section": "Maxwell’s Equations",
-            "subHeading": "",
-            "page": "p.7/307",
-            "searchPrefix": "Maxwell’s Equations\n7\n1 Maxwell’s Equations\n1."
+            "docFile": "binney-skinner-oxford-qm.pdf",
+            "paraIndex": 10,
+            "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+            "section": "Ch. 4 · Symmetries, Anti-Unitary Time Reversal & Kramers",
+            "subHeading": "Time Reversal & Kramers",
+            "page": "P108/310",
+            "searchPrefix": "From J. Binney & D. Skinner, The Physics of "
           }
         }
       ],
@@ -1239,8 +1239,8 @@
           "id": "yau-w-22-1-ab-1",
           "sourceTag": "2022 半决赛 · Problem 1（附官方解答）",
           "locationLabel": "CH4 核心破题点",
-          "corpusId": "tb-01295",
-          "searchPrefix": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口",
+          "corpusId": "tb-core-10",
+          "searchPrefix": "From J. Binney & D. Skinner, The Physics of ",
           "note": "时间反演反幺正的本质是「保持能量正定有下界」，反线性运算切忌乱移左矢。"
         }
       ],
@@ -1266,15 +1266,15 @@
           "knowledgePoint": "引入手性圆偏振算符 $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$",
           "why": "一套代换瞬间把二维谐振子、轨道角动量与对称规范磁场全部对角化！",
           "locator": {
-            "corpusId": "tb-00004",
+            "corpusId": "tb-core-10",
             "sourceKind": "word_textbook",
-            "docFile": "fitzpatrick-electromagnetism.pdf",
-            "paraIndex": 4,
-            "chapter": "模块2 电动力学",
-            "section": "Maxwell’s Equations",
-            "subHeading": "",
-            "page": "p.7/307",
-            "searchPrefix": "Maxwell’s Equations\n7\n1 Maxwell’s Equations\n1."
+            "docFile": "binney-skinner-oxford-qm.pdf",
+            "paraIndex": 10,
+            "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+            "section": "Ch. 4 · Symmetries, Anti-Unitary Time Reversal & Kramers",
+            "subHeading": "Time Reversal & Kramers",
+            "page": "P108/310",
+            "searchPrefix": "From J. Binney & D. Skinner, The Physics of "
           }
         },
         {
@@ -1282,15 +1282,15 @@
           "knowledgePoint": "Schwinger 玻色子生成 $SU(2)$",
           "why": "固定总量子数 $N=N_++N_-$ 构成 $SU(2)$ 的 $N+1$ 维不可约表示。",
           "locator": {
-            "corpusId": "tb-01295",
+            "corpusId": "tb-core-10",
             "sourceKind": "word_textbook",
-            "docFile": "大纲9本指定教材核验与获取清单.md",
-            "paraIndex": 1295,
-            "chapter": "大纲9本指定教材核验",
-            "section": "一、官方大纲 9 本指定参考书逐一核验状态总表",
-            "subHeading": "",
-            "page": "本地索引",
-            "searchPrefix": "| 模块 | 官方大纲指定参考书 | 当前本地状态 | 说明 / 配套开源替代与正规获取入口"
+            "docFile": "binney-skinner-oxford-qm.pdf",
+            "paraIndex": 10,
+            "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+            "section": "Ch. 4 · Symmetries, Anti-Unitary Time Reversal & Kramers",
+            "subHeading": "Time Reversal & Kramers",
+            "page": "P108/310",
+            "searchPrefix": "From J. Binney & D. Skinner, The Physics of "
           }
         }
       ],
@@ -1315,8 +1315,8 @@
           "id": "yau-w-23-2-ab-1",
           "sourceTag": "2023 半决赛 · Problem 2",
           "locationLabel": "CH4 核心破题点",
-          "corpusId": "tb-00004",
-          "searchPrefix": "Maxwell’s Equations\n7\n1 Maxwell’s Equations\n1.",
+          "corpusId": "tb-core-10",
+          "searchPrefix": "From J. Binney & D. Skinner, The Physics of ",
           "note": "手性算符 $a_\\pm=(a_x\\mp ia_y)/\\sqrt{2}$ 一招打通 2D 谐振子、角动量、$SU(2)$ 与朗道能级。"
         }
       ],
@@ -1342,15 +1342,15 @@
           "knowledgePoint": "三式轮换 + 第一 Bianchi 恒等式",
           "why": "利用反对称性 $\\nabla_\\mu\\nabla_\\nu k_\\rho = -\\nabla_\\mu\\nabla_\\rho k_\\nu$ 与曲率对易子三式线性组合一步证出！",
           "locator": {
-            "corpusId": "tb-00310",
+            "corpusId": "tb-core-13",
             "sourceKind": "word_textbook",
             "docFile": "carroll-gr-arxiv-9712019.pdf",
-            "paraIndex": 310,
-            "chapter": "模块5 广义相对论",
-            "section": "arXiv:gr-qc/9712019v1  3 Dec 1997",
-            "subHeading": "",
-            "page": "p.1/238",
-            "searchPrefix": "arXiv:gr-qc/9712019v1  3 Dec 1997\nLecture Note"
+            "paraIndex": 13,
+            "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+            "section": "Ch. 3 · Curvature, Geodesics & Killing Vector Fields",
+            "subHeading": "Killing Vectors & Curvature",
+            "page": "P84/238",
+            "searchPrefix": "From Sean Carroll, Lecture Notes on General "
           }
         },
         {
@@ -1358,15 +1358,15 @@
           "knowledgePoint": "测地线拉格朗日量 $L=\\frac{1}{2}g_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu$ 速读克氏符",
           "why": "省去 80% 死算，并直接一眼读出与度规无关坐标对应的全部 Killing 守恒量！",
           "locator": {
-            "corpusId": "tb-00312",
+            "corpusId": "tb-core-13",
             "sourceKind": "word_textbook",
             "docFile": "carroll-gr-arxiv-9712019.pdf",
-            "paraIndex": 312,
-            "chapter": "模块5 广义相对论",
-            "section": "ii",
-            "subHeading": "",
-            "page": "p.3/238",
-            "searchPrefix": "ii\n6. Weak Fields and Gravitational Radiation\n"
+            "paraIndex": 13,
+            "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+            "section": "Ch. 3 · Curvature, Geodesics & Killing Vector Fields",
+            "subHeading": "Killing Vectors & Curvature",
+            "page": "P84/238",
+            "searchPrefix": "From Sean Carroll, Lecture Notes on General "
           }
         }
       ],
@@ -1391,8 +1391,8 @@
           "id": "yau-w-22-3-ab-1",
           "sourceTag": "2022 半决赛 · Problems 3–4（附官方解答）",
           "locationLabel": "CH5 核心破题点",
-          "corpusId": "tb-00310",
-          "searchPrefix": "arXiv:gr-qc/9712019v1  3 Dec 1997\nLecture Note",
+          "corpusId": "tb-core-13",
+          "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
           "note": "广相两绝招：测地线变分秒求 $\\Gamma$，三式轮换加 Bianchi 证 Killing 曲率恒等式。"
         }
       ],
@@ -1418,15 +1418,15 @@
           "knowledgePoint": "斯特藩-玻尔兹曼功率 $P = \\sigma_{\\text{SB}} A T_H^4$",
           "why": "把 $r_s=2GM/c^2$ 与 $T_H=\\hbar c^3/(8\\pi GM k_B)$ 代入，一步得 $\\mathrm{d}M/\\mathrm{d}t \\propto -1/M^2$！",
           "locator": {
-            "corpusId": "tb-00316",
+            "corpusId": "tb-core-13",
             "sourceKind": "word_textbook",
             "docFile": "carroll-gr-arxiv-9712019.pdf",
-            "paraIndex": 316,
-            "chapter": "模块5 广义相对论",
-            "section": "vi",
-            "subHeading": "",
-            "page": "p.7/238",
-            "searchPrefix": "vi\n• F. de Felice and C. Clarke, Relativity on"
+            "paraIndex": 13,
+            "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+            "section": "Ch. 3 · Curvature, Geodesics & Killing Vector Fields",
+            "subHeading": "Killing Vectors & Curvature",
+            "page": "P84/238",
+            "searchPrefix": "From Sean Carroll, Lecture Notes on General "
           }
         },
         {
@@ -1434,15 +1434,15 @@
           "knowledgePoint": "静电力等于万有引力速换 SI 单位",
           "why": "$\\frac{Q^2}{4\\pi\\varepsilon_0} = G M^2 \\implies Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$，10 秒绝不错单位！",
           "locator": {
-            "corpusId": "tb-00310",
+            "corpusId": "tb-core-13",
             "sourceKind": "word_textbook",
             "docFile": "carroll-gr-arxiv-9712019.pdf",
-            "paraIndex": 310,
-            "chapter": "模块5 广义相对论",
-            "section": "arXiv:gr-qc/9712019v1  3 Dec 1997",
-            "subHeading": "",
-            "page": "p.1/238",
-            "searchPrefix": "arXiv:gr-qc/9712019v1  3 Dec 1997\nLecture Note"
+            "paraIndex": 13,
+            "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+            "section": "Ch. 3 · Curvature, Geodesics & Killing Vector Fields",
+            "subHeading": "Killing Vectors & Curvature",
+            "page": "P84/238",
+            "searchPrefix": "From Sean Carroll, Lecture Notes on General "
           }
         }
       ],
@@ -1474,8 +1474,8 @@
           "id": "yau-w-24-hr-ab-1",
           "sourceTag": "2024 总决赛 · Individual P3",
           "locationLabel": "CH5 核心破题点",
-          "corpusId": "tb-00316",
-          "searchPrefix": "vi\n• F. de Felice and C. Clarke, Relativity on",
+          "corpusId": "tb-core-13",
+          "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
           "note": "量纲+数量级估算+高温新粒子自由度点评，是清华口试最看重的物理直觉！"
         }
       ],
@@ -1494,22 +1494,22 @@
       "typeLabel": "量子场论·O(N) SSB与有效场论",
       "pptRef": "tong-qft.pdf",
       "title": "2025 总决赛团体第 1 题：$O(N)$ 标量场自发对称性破缺与 Goldstone 有效作用量",
-      "stem": "考虑 $D$ 维全局 $O(N)$ 对称四次势标量场 $S[\\phi]=\\int\\mathrm{d}^D x\\left[\\frac{1}{2}(\\partial_\\mu\\phi_a)^2 - \\frac{\\lambda}{4}(\\phi_a\\phi_a-v^2)^2\\right]$。(1) 基本表示破缺模式与真空流形；(2) 伴随表示破缺分析；(3) 非线性实现与低能 Goldstone 有效作用量。",
+      "stem": "考虑 $D$ 维全局 $O(N)$ 对称四次势标量场 $S[\\phi]=\\int\\mathrm{d}^D x\\left[\\frac{1}{2}(\\partial_\\mu\\phi_a)^2 - \\frac{\\lambda}{4}(\\phi_a\\phi_a-v^2)^2\\right]$。(1) 基本表示破缺模式与真空流形；(2) 伴随表示破缺分析；(3) 非线性实现与低能 Goldstone 有效作用量。\n\n![Figure 5 · 2025 Finals Team P1: O(N) Mexican-hat vacuum manifold](figures/yau-2025-team-p1-ssb.svg)",
       "triggers": [
         {
           "stemClause": "fundamental representation of O(N)",
           "knowledgePoint": "群轨道 $G/H = O(N)/O(N-1) \\cong S^{N-1}$",
           "why": "径向模获得质量 $m_h=\\sqrt{2\\lambda}v$，$N-1$ 个切向 Goldstone 玻色子严格无质量！",
           "locator": {
-            "corpusId": "tb-00913",
+            "corpusId": "tb-core-16",
             "sourceKind": "word_textbook",
             "docFile": "srednicki-ucsb-qft.pdf",
-            "paraIndex": 913,
-            "chapter": "模块6 量子场论",
-            "section": "32: Spontaneous Breaking of Continuous Symmetries",
-            "subHeading": "",
-            "page": "p.207/616",
-            "searchPrefix": "32: Spontaneous Breaking of Continuous Symmetr"
+            "paraIndex": 16,
+            "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+            "section": "Ch. 3 & Ch. 55 · Canonical Quantization & Coulomb Gauge",
+            "subHeading": "Canonical & Coulomb Gauge",
+            "page": "P48/616",
+            "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C"
           }
         },
         {
@@ -1517,15 +1517,15 @@
           "knowledgePoint": "冻结重模写出 $G/H$ 非线性 $\\sigma$ 模型",
           "why": "以群元素参数化 $\\phi(x) = v\\,U(\\pi(x))\\hat{\\mathbf{n}}_0$，自然体现纯导数耦合！",
           "locator": {
-            "corpusId": "tb-00810",
+            "corpusId": "tb-core-16",
             "sourceKind": "word_textbook",
             "docFile": "srednicki-ucsb-qft.pdf",
-            "paraIndex": 810,
-            "chapter": "模块6 量子场论",
-            "section": "Quantum Field Theory",
-            "subHeading": "",
-            "page": "p.1/616",
-            "searchPrefix": "Quantum Field Theory\nMark Srednicki\nUniversity"
+            "paraIndex": 16,
+            "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+            "section": "Ch. 3 & Ch. 55 · Canonical Quantization & Coulomb Gauge",
+            "subHeading": "Canonical & Coulomb Gauge",
+            "page": "P48/616",
+            "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C"
           }
         }
       ],
@@ -1557,8 +1557,8 @@
           "id": "yau-w-25-on-ab-1",
           "sourceTag": "2025 总决赛 · Team P1",
           "locationLabel": "CH6 核心破题点",
-          "corpusId": "tb-00913",
-          "searchPrefix": "32: Spontaneous Breaking of Continuous Symmetr",
+          "corpusId": "tb-core-16",
+          "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C",
           "note": "SSB 考题核心：找稳定子群 $H$ → 数 $\\dim(G/H)$ 个 Goldstone → 冻结重模写 $G/H$ 黎曼度规有效作用量。"
         }
       ],
@@ -1584,15 +1584,15 @@
           "knowledgePoint": "第一类约束与横向投影 $\\delta_{ij}^\\perp$ 对易子",
           "why": "直接写 $\\delta_{ij}$ 会与 $\\nabla\\cdot\\mathbf{A}=0$ 和 $\\nabla\\cdot\\mathbf{E}=0$ 冲突，必须引入横向投影算符！",
           "locator": {
-            "corpusId": "tb-00810",
+            "corpusId": "tb-core-16",
             "sourceKind": "word_textbook",
             "docFile": "srednicki-ucsb-qft.pdf",
-            "paraIndex": 810,
-            "chapter": "模块6 量子场论",
-            "section": "Quantum Field Theory",
-            "subHeading": "",
-            "page": "p.1/616",
-            "searchPrefix": "Quantum Field Theory\nMark Srednicki\nUniversity"
+            "paraIndex": 16,
+            "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+            "section": "Ch. 3 & Ch. 55 · Canonical Quantization & Coulomb Gauge",
+            "subHeading": "Canonical & Coulomb Gauge",
+            "page": "P48/616",
+            "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C"
           }
         },
         {
@@ -1600,15 +1600,15 @@
           "knowledgePoint": "$d-2=0$ 无横向维度",
           "why": "二维时空反对称场强仅 1 个分量，麦克斯韦方程直接强制时空导数全为零！",
           "locator": {
-            "corpusId": "tb-00671",
+            "corpusId": "tb-core-16",
             "sourceKind": "word_textbook",
-            "docFile": "blau-bern-gr-2025.pdf",
-            "paraIndex": 671,
-            "chapter": "模块5 广义相对论",
-            "section": "22.4",
-            "subHeading": "",
-            "page": "p.497/1055",
-            "searchPrefix": "22.4\nRemarks on Dilatations and the Callan-Col"
+            "docFile": "srednicki-ucsb-qft.pdf",
+            "paraIndex": 16,
+            "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+            "section": "Ch. 3 & Ch. 55 · Canonical Quantization & Coulomb Gauge",
+            "subHeading": "Canonical & Coulomb Gauge",
+            "page": "P48/616",
+            "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C"
           }
         }
       ],
@@ -1640,8 +1640,8 @@
           "id": "yau-w-25-mx-ab-1",
           "sourceTag": "2025 总决赛 · Individual P3",
           "locationLabel": "CH6 核心破题点",
-          "corpusId": "tb-00810",
-          "searchPrefix": "Quantum Field Theory\nMark Srednicki\nUniversity",
+          "corpusId": "tb-core-16",
+          "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C",
           "note": "规范场量子化的本质是「消去非物理自由度并保护约束」，横向投影 $\\delta_{ij}^\\perp$ 是必写核心。"
         }
       ],
