@@ -1382,14 +1382,15 @@ export default function App() {
           >
             <span className="brand__mark" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                <rect x="3" y="3" width="7" height="7" fill="currentColor" />
-                <rect x="14" y="3" width="7" height="7" stroke="currentColor" strokeWidth="2" />
-                <rect x="3" y="14" width="7" height="7" stroke="currentColor" strokeWidth="2" />
+                <line x1="3.5" y1="3.5" x2="20.5" y2="3.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="square" />
+                <line x1="3.5" y1="20.5" x2="20.5" y2="20.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="square" />
                 <path
-                  d="M10 6.5h4M6.5 10v4M17.5 10v7.5H10"
+                  d="M4 4l5 5M20 4l-5 5M4 20l5-5M20 20l-5-5"
                   stroke="currentColor"
-                  strokeWidth="2"
+                  strokeWidth="1.8"
+                  strokeLinecap="square"
                 />
+                <rect x="9" y="9" width="6" height="6" stroke="currentColor" strokeWidth="2.2" />
               </svg>
             </span>
             <span className="brand__name">{SITE_CONFIG.brandTitle}</span>
