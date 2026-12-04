@@ -1,0 +1,98 @@
+[
+  {
+    "chapterId": "ch1",
+    "layerTag": "Module 1 · Classical Mechanics",
+    "sections": [
+      "拉格朗日体系：最小作用量 $\\delta S=0$、欧拉-拉格朗日方程、广义诺特定理与开普勒 LRL 矢量",
+      "微振动简正模、非定常旋转约束分岔（2025 P1）、滑移/圆锥摆（2026 P1）与刚体欧拉方程",
+      "哈密顿正则体系：泊松括号代数、刘维尔定理、正则变换生成函数与 Hamilton-Jacobi 方程"
+    ],
+    "formulas": [
+      "诺特荷 $Q = \\sum p_i\\delta q_i - F$；非定常约束 $H = T_2 - T_0 + V \\ne E$",
+      "刚体中间主轴不稳定（$I_1<I_2<I_3$）；作用量变量 $I = \\frac{1}{2\\pi}\\oint p\\,\\mathrm{d}q$"
+    ],
+    "examTraps": "旋转/移动约束下机械能 $E=T+V$ 通常不守恒，但只要 $\\partial L/\\partial t=0$，勒让德变换出的哈密顿量 $H$ 严格守恒！",
+    "pptFile": "tong-classical-dynamics.pdf",
+    "textbookDoc": "丘赛数学物理_官网信息与资料总索引.md"
+  },
+  {
+    "chapterId": "ch2",
+    "layerTag": "Module 2 · Electrodynamics",
+    "sections": [
+      "静电磁边值问题、球/柱谐函数、镜像法、多极展开与同轴亥姆霍兹线圈近轴磁场（2026 P2）",
+      "麦克斯韦方程组、规范对称、坡印廷守恒、电磁波包衍射纵向分量修正（2025 P2）与拉莫尔辐射",
+      "协变电动力学 $F_{\\mu\\nu}$、高维 $d$ 自由度（$d-2$）、Born-Infeld 有限自能与高斯环绕数"
+    ],
+    "formulas": [
+      "近轴径向场 $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$；亥姆霍兹间距 $h=a$",
+      "协变拉氏量 $\\mathcal{L}=-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$；拉莫尔功率 $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$"
+    ],
+    "examTraps": "非线性电动力学（如 Born-Infeld）高斯定律对位移场 $\\mathbf{D}=\\partial\\mathcal{L}/\\partial\\mathbf{E}$ 成立，能量密度必须用勒让德变换 $u=\\mathbf{D}\\cdot\\mathbf{E}-\\mathcal{L}$！",
+    "pptFile": "tong-electromagnetism.pdf",
+    "textbookDoc": "fitzpatrick-electromagnetism.pdf"
+  },
+  {
+    "chapterId": "ch3",
+    "layerTag": "Module 3 · Thermodynamics & Stat Phys",
+    "sections": [
+      "热力学四大势、勒让德变换、麦克斯韦关系与正则能量涨落 $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V$",
+      "微正则/正则/巨正则系综、费米-狄拉克与玻色-爱因斯坦气体（BEC 维数 $d>2$）、1D 无质量玻色子（2023 P4）",
+      "伊辛模型传递矩阵与对偶、朗道相变临界指数 $(0,1/2,1,3)$、1D 长程伊辛与黑洞负热容（2025 Finals）"
+    ],
+    "formulas": [
+      "通用物态方程（$\\varepsilon\\propto k^s$）：$PV = \\frac{s}{d}U$；1D 无质量玻色子 $U = \\frac{\\pi L(k_B T)^2}{6\\hbar c}$",
+      "二维正方伊辛临界点 $\\sinh(2J/k_B T_c)=1$；史瓦西黑洞热容 $C = -2S_{\\text{BH}} < 0$"
+    ],
+    "examTraps": "自引力/黑洞系统的凸熵 $S\\propto E^2$ 导致正则配分函数 $Z(\\beta)$ 发散，微正则与正则系综不等价，切忌套用 $C_V\\ge 0$！",
+    "pptFile": "tong-statistical-physics.pdf",
+    "textbookDoc": "大纲9本指定教材核验与获取清单.md"
+  },
+  {
+    "chapterId": "ch4",
+    "layerTag": "Module 4 · Quantum Mechanics",
+    "sections": [
+      "狄拉克符号、Wigner 对称定理、反幺正时间反演 $\\Theta$、1D 实波函数与 Kramers 简并（2022 P1）",
+      "2D/3D 谐振子与 $SU(2)$ 手性对角化（2023 P2）、角动量耦合、朗道能级与 Berry 几何相位",
+      "简并/非简并微扰、海尔曼-费曼与变分法、WKB、Lippmann-Schwinger 玻恩散射与光学定理"
+    ],
+    "formulas": [
+      "反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$；朗道简并度 $\\frac{|qB|}{2\\pi\\hbar}$",
+      "光学定理 $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$；Berry 曲率通量 $\\gamma_n = \\iint \\boldsymbol{\\Omega}_n\\cdot\\mathrm{d}\\mathbf{S}$"
+    ],
+    "examTraps": "反幺正算符作用在系数上必须取复共轭且不可随意向左作用到左矢；含磁场动量对易子 $[\\pi_x,\\pi_y]=i\\hbar qB$ 才是规范不变核心！",
+    "pptFile": "tong-quantum-mechanics.pdf",
+    "textbookDoc": "binney-skinner-oxford-qm.pdf"
+  },
+  {
+    "chapterId": "ch5",
+    "layerTag": "Module 5 · General Relativity",
+    "sections": [
+      "黎曼流形、克氏符拉格朗日速求法、黎曼/里奇曲率、Bianchi 恒等式与 Killing 矢量（2022 P3/P4）",
+      "爱因斯坦-希尔伯特变分、史瓦西度规有效势、ISCO ($6GM$)、光子球 ($3GM$) 与 Kruskal 最大延拓",
+      "黑洞热力学与霍金辐射蒸发寿命 $\\tau\\propto M^3$（2024 Finals Ind P3）、线性引力波四极辐射与 FLRW 宇宙学"
+    ],
+    "formulas": [
+      "Killing 恒等式 $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$；霍金温度 $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$",
+      "蒸发寿命 $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$；平直 FLRW $a(t)\\propto t^{\\frac{2}{3(1+w)}}$"
+    ],
+    "examTraps": "算克氏符永远用测地线拉格朗日量 $L=\\frac{1}{2}g_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu$ 变分直读；黑洞量级题务必把几何单位转回 SI（$Q_{\\text{ext}}=\\sqrt{4\\pi\\varepsilon_0 G}M$）！",
+    "pptFile": "tong-general-relativity.pdf",
+    "textbookDoc": "carroll-gr-arxiv-9712019.pdf"
+  },
+  {
+    "chapterId": "ch6",
+    "layerTag": "Module 6 · Quantum Field Theory",
+    "sections": [
+      "经典场诺特流、标量/电磁场库仑规范正则量子化（横向 $\\delta_{ij}^\\perp$，2025 Finals Ind P3）与微因果性",
+      "狄拉克旋量反对易量子化、$\\gamma$ 矩阵迹恒等式、路径积分 $W[J]=-i\\ln Z[J]$、Wick 定理与 LSZ 约化",
+      "全局 $O(N)$ 自发对称性破缺（基本/伴随表示）、Goldstone 定理与低能非线性 $\\sigma$ 模型有效作用量（2025 Team P1）"
+    ],
+    "formulas": [
+      "费曼传播子 $\\tilde D_F(p)=\\frac{i}{p^2-m^2+i\\epsilon}$；$d$ 维标量量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$",
+      "Goldstone 计数 $=\\dim(G/H)$；$O(N)\\to O(N-1)$ 产生 $N-1$ 个无质量模式"
+    ],
+    "examTraps": "库仑规范切勿写裸 $\\delta_{ij}$ 破坏 $\\nabla\\cdot\\mathbf{A}=0$，必须用横向投影 $\\delta_{ij}^\\perp$；费米子闭环别忘乘 $(-1)$！",
+    "pptFile": "tong-qft.pdf",
+    "textbookDoc": "srednicki-ucsb-qft.pdf"
+  }
+]
