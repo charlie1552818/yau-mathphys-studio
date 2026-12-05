@@ -703,7 +703,7 @@
       "typeLabel": "经典力学·滑移与圆锥摆",
       "pptRef": "tong-classical-dynamics.pdf",
       "title": "2026 半决赛第 1 题：滑移单摆微振动、滑移圆锥摆与倒立摆张力",
-      "stem": "质量 $M$ 沿无摩擦水平杆滑动，下方以长 $l$ 轻杆连质量 $m$。求：(1) $x\\text{-}z$ 平面内微振动角频率；(2) $M$ 在水平 $x\\text{-}y$ 平面自由滑动时的圆锥摆角频率 $\\omega(\\theta)$ 及小角极限；(3) 倒立滑移摆经 $\\theta=\\pi/2$ 时轻杆张力。\n\n![Figure 1 · 2026 Written P1: Sliding pendulum (M, m, l, θ)](figures/yau-2026-p1-pendulum.svg)",
+      "stem": "质量 $M$ 沿无摩擦水平杆滑动，下方以长 $l$ 轻杆连质量 $m$。求：(1) $x\\text{-}z$ 平面内微振动角频率；(2) $M$ 在水平 $x\\text{-}y$ 平面自由滑动时的圆锥摆角频率 $\\omega(\\theta)$ 及小角极限；(3) 倒立滑移摆经 $\\theta=\\pi/2$ 时轻杆张力。\n\n![](figures/orig-yau-2026-p1.png)",
       "triggers": [
         {
           "stemClause": "mass M moves without friction along a horizontal bar",
@@ -813,7 +813,7 @@
       "typeLabel": "经典力学·雅可比积分与分岔",
       "pptRef": "tong-classical-dynamics.pdf",
       "title": "2025 半决赛第 1 题：旋转竖直圆环上的小珠、哈密顿量与超临界分岔",
-      "stem": "半径 $R$ 光滑圆环绕竖直直径以恒定角速度 $\\Omega$ 旋转，质量 $m$ 的小珠套在环上。求：(1) 拉格朗日方程；(2) 守恒量与哈密顿量 $H$（讨论 $H$ 是否等于总能量 $E$）；(3) 底部失稳临界 $\\Omega_c$；(4) 两种状态下的微振动频率。\n\n![Figure 2 · 2025 Written P1: Bead on rotating vertical hoop](figures/yau-2025-p1-hoop.svg)",
+      "stem": "半径 $R$ 光滑圆环绕竖直直径以恒定角速度 $\\Omega$ 旋转，质量 $m$ 的小珠套在环上。求：(1) 拉格朗日方程；(2) 守恒量与哈密顿量 $H$（讨论 $H$ 是否等于总能量 $E$）；(3) 底部失稳临界 $\\Omega_c$；(4) 两种状态下的微振动频率。",
       "triggers": [
         {
           "stemClause": "Construct the Hamiltonian. Is it equal to the energy?",
@@ -923,7 +923,7 @@
       "typeLabel": "电动力学·Born-Infeld",
       "pptRef": "tong-electromagnetism.pdf",
       "title": "2025 总决赛个人第 1 题：Born-Infeld 非线性电动力学有限自能与背景场光速",
-      "stem": "考虑 Born-Infeld 拉格朗日量 $\\mathcal{L} = b^2\\left(1 - \\sqrt{1 - (E^2 - B^2)/b^2}\\right)$。(1) 求点电荷静电场并证明其自能有限；(2) 求匀强背景电场 $\\mathbf{E}_0$ 中电磁波传播速度。\n\n![Figure 3 · 2025 Finals Ind P1: Born-Infeld saturated electrostatic field](figures/yau-2025-ind-p1-borninfeld.svg)",
+      "stem": "考虑 Born-Infeld 拉格朗日量 $\\mathcal{L} = b^2\\left(1 - \\sqrt{1 - (E^2 - B^2)/b^2}\\right)$。(1) 求点电荷静电场并证明其自能有限；(2) 求匀强背景电场 $\\mathbf{E}_0$ 中电磁波传播速度。",
       "triggers": [
         {
           "stemClause": "electrostatic field of a point charge and finite self-energy",
@@ -1033,7 +1033,7 @@
       "typeLabel": "电动力学·亥姆霍兹近轴场",
       "pptRef": "tong-electromagnetism.pdf",
       "title": "2026 半决赛第 2 题：双圆环线圈磁静态轴上场、亥姆霍兹条件与近轴展开",
-      "stem": "两个半径 $a$、间距 $h$ 的同轴圆环通同向低频电流 $I$。(1) 磁静态近似下求轴线 $z$ 上磁场；(2) 确定最均匀磁场间距 $h$ 并给出近轴区 $(\\rho\\ll a)$ 的轴向与径向磁场展开。\n\n![Figure 4 · 2026 Written P2: Coaxial Helmholtz circular coils](figures/yau-2026-p2-coils.svg)",
+      "stem": "两个半径 $a$、间距 $h$ 的同轴圆环通同向低频电流 $I$。(1) 磁静态近似下求轴线 $z$ 上磁场；(2) 确定最均匀磁场间距 $h$ 并给出近轴区 $(\\rho\\ll a)$ 的轴向与径向磁场展开。\n\n![](figures/orig-yau-2026-p2.png)",
       "triggers": [
         {
           "stemClause": "magnetostatic approximation at lowest order in frequency",
@@ -1774,7 +1774,7 @@
       "typeLabel": "量子场论·O(N) SSB与有效场论",
       "pptRef": "tong-qft.pdf",
       "title": "2025 总决赛团体第 1 题：$O(N)$ 标量场自发对称性破缺与 Goldstone 有效作用量",
-      "stem": "考虑 $D$ 维全局 $O(N)$ 对称四次势标量场 $S[\\phi]=\\int\\mathrm{d}^D x\\left[\\frac{1}{2}(\\partial_\\mu\\phi_a)^2 - \\frac{\\lambda}{4}(\\phi_a\\phi_a-v^2)^2\\right]$。(1) 基本表示破缺模式与真空流形；(2) 伴随表示破缺分析；(3) 非线性实现与低能 Goldstone 有效作用量。\n\n![Figure 5 · 2025 Finals Team P1: O(N) Mexican-hat vacuum manifold](figures/yau-2025-team-p1-ssb.svg)",
+      "stem": "考虑 $D$ 维全局 $O(N)$ 对称四次势标量场 $S[\\phi]=\\int\\mathrm{d}^D x\\left[\\frac{1}{2}(\\partial_\\mu\\phi_a)^2 - \\frac{\\lambda}{4}(\\phi_a\\phi_a-v^2)^2\\right]$。(1) 基本表示破缺模式与真空流形；(2) 伴随表示破缺分析；(3) 非线性实现与低能 Goldstone 有效作用量。",
       "triggers": [
         {
           "stemClause": "fundamental representation of O(N)",
