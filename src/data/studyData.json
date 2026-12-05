@@ -13,7 +13,7 @@
       },
       {
         "name": "赫尔曼·外尔奖",
-        "detail": "个人单项金奖 1 人（$10,000）/ 银奖 3 人 / 铜奖 6 人"
+        "detail": "个人单项金奖 1 人（USD 10,000）/ 银奖 3 人 / 铜奖 6 人"
       },
       {
         "name": "全能赛 & 团体赛",
@@ -758,7 +758,33 @@
         "oneSentenceCore": "循环坐标先消元 + $M\\to\\infty$ 极限校验 + 特殊位置必检反冲加速度 $a_M$。",
         "keyConditions": "2026 最新笔试首题，与周培源高度互通",
         "whyTriggered": "循环坐标 $x$ 与水平质心动量守恒"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Landau《力学（中文5版）》",
+          "topic": "第1章 运动方程与拉格朗日量",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "totalPages": 192
+        },
+        {
+          "bookTitle": "Landau《力学（中文5版）》",
+          "topic": "第5章 微振动与稳定分岔",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 73,
+          "totalPages": 192
+        },
+        {
+          "bookTitle": "David Tong《Classical Dynamics》",
+          "topic": "Ch.2 The Lagrangian Formalism",
+          "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
+          "docFile": "tong-classical-dynamics.pdf",
+          "pageNum": 16,
+          "totalPages": 139
+        }
+      ]
     },
     {
       "id": "yau-w-25-1",
@@ -841,7 +867,33 @@
         "oneSentenceCore": "非定常约束下 $H=T_2-T_0+V$ 守恒但 $H\\ne E$，分岔点两侧软模频率归零。",
         "keyConditions": "2025 半决赛必拿满分母题",
         "whyTriggered": "非定常驱动约束 $H \\ne E$"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Landau《力学（中文5版）》",
+          "topic": "第1章 运动方程与拉格朗日量",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "totalPages": 192
+        },
+        {
+          "bookTitle": "Landau《力学（中文5版）》",
+          "topic": "第5章 微振动与稳定分岔",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 73,
+          "totalPages": 192
+        },
+        {
+          "bookTitle": "David Tong《Classical Dynamics》",
+          "topic": "Ch.4 The Hamiltonian Formalism",
+          "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
+          "docFile": "tong-classical-dynamics.pdf",
+          "pageNum": 86,
+          "totalPages": 139
+        }
+      ]
     },
     {
       "id": "yau-w-25-bi",
@@ -924,7 +976,33 @@
         "oneSentenceCore": "非线性电动力学的两把钥匙：$\\mathbf{D}$ 守高斯定律 + $u=\\mathbf{D}\\cdot\\mathbf{E}-\\mathcal{L}$ 算能量。",
         "keyConditions": "清华总决赛高频研究型面试题",
         "whyTriggered": "正则电位移场 $\\mathbf{D}=\\partial\\mathcal{L}/\\partial\\mathbf{E}$ 满足高斯定律"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Griffiths《电动力学导论》",
+          "topic": "第12章 相对论电动力学与场张量",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 320,
+          "totalPages": 378
+        },
+        {
+          "bookTitle": "David Tong《Electromagnetism》",
+          "topic": "Ch.5 Electromagnetism & Relativity",
+          "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
+          "docFile": "tong-electromagnetism.pdf",
+          "pageNum": 103,
+          "totalPages": 236
+        },
+        {
+          "bookTitle": "Griffiths《电动力学导论》",
+          "topic": "第2章 静电学与静电能",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 54,
+          "totalPages": 378
+        }
+      ]
     },
     {
       "id": "yau-w-26-2",
@@ -1007,7 +1085,33 @@
         "oneSentenceCore": "轴对称无源近轴磁场永远从轴上值用 $\\nabla\\cdot\\mathbf{B}=0,\\;\\nabla\\times\\mathbf{B}=0$ 逐阶反推。",
         "keyConditions": "2026 最新笔试电磁高频题",
         "whyTriggered": "准静磁毕奥-萨伐尔叠加"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Griffiths《电动力学导论》",
+          "topic": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 144,
+          "totalPages": 378
+        },
+        {
+          "bookTitle": "David Tong《Electromagnetism》",
+          "topic": "Ch.3 Magnetostatics & Linking/Biot-Savart",
+          "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
+          "docFile": "tong-electromagnetism.pdf",
+          "pageNum": 49,
+          "totalPages": 236
+        },
+        {
+          "bookTitle": "Griffiths《电动力学导论》",
+          "topic": "第7章 电磁感应与麦克斯韦方程",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 197,
+          "totalPages": 378
+        }
+      ]
     },
     {
       "id": "yau-w-23-4",
@@ -1083,7 +1187,25 @@
         "oneSentenceCore": "无质量量子气体一步通解：态密度幂次 + $\\Gamma(n)\\zeta(n)$ + 通用物态方程 $PV=(s/d)U$。",
         "keyConditions": "2023 半决赛统计物理核心题",
         "whyTriggered": "动量积分含左右行两支（因子 2）"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong《Statistical Physics》",
+          "topic": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "totalPages": 191
+        },
+        {
+          "bookTitle": "David Tong《Statistical Physics》",
+          "topic": "Ch.1 Microcanonical & Canonical Ensembles",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 7,
+          "totalPages": 191
+        }
+      ]
     },
     {
       "id": "yau-w-25-bh",
@@ -1166,7 +1288,33 @@
         "oneSentenceCore": "长程引力产生凸熵与负热容，微正则/正则不等价是现代理论物理的核心概念。",
         "keyConditions": "2025 清华总决赛团体压轴",
         "whyTriggered": "超指数态密度 $\\Omega(E) \\sim e^{\\alpha E^2}$ 破坏正则系综"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong《Statistical Physics》",
+          "topic": "Ch.1 Microcanonical & Canonical Ensembles",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 7,
+          "totalPages": 191
+        },
+        {
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "topic": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "totalPages": 238
+        },
+        {
+          "bookTitle": "David Tong《General Relativity》",
+          "topic": "Ch.6 Black Holes & Hawking Radiation",
+          "pdfUrl": "materials/open-books/tong-general-relativity.pdf",
+          "docFile": "tong-general-relativity.pdf",
+          "pageNum": 240,
+          "totalPages": 290
+        }
+      ]
     },
     {
       "id": "yau-w-22-1",
@@ -1249,7 +1397,33 @@
         "oneSentenceCore": "时间反演反幺正的本质是「保持能量正定有下界」，反线性运算切忌乱移左矢。",
         "keyConditions": "2022 首届数学物理标志性母题",
         "whyTriggered": "反证法：幺正假设导出 $\\Theta H\\Theta^{-1} = -H$ 破坏能量下界"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong《Topics in QM》",
+          "topic": "Ch.1 Discrete Symmetries (Parity & Time Reversal)",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 10,
+          "totalPages": 251
+        },
+        {
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "topic": "Ch.4 Symmetries, Transformations & Observables",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 68,
+          "totalPages": 310
+        },
+        {
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "topic": "Ch.3 Formalism of Quantum Mechanics",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 66,
+          "totalPages": 133
+        }
+      ]
     },
     {
       "id": "yau-w-23-2",
@@ -1325,7 +1499,33 @@
         "oneSentenceCore": "手性算符 $a_\\pm=(a_x\\mp ia_y)/\\sqrt{2}$ 一招打通 2D 谐振子、角动量、$SU(2)$ 与朗道能级。",
         "keyConditions": "2023 半决赛量子力学高分题",
         "whyTriggered": "引入手性圆偏振算符 $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "topic": "Ch.3 Harmonic Oscillators & Magnetic Fields",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 46,
+          "totalPages": 310
+        },
+        {
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "topic": "Ch.7 Angular Momentum & SU(2) Algebra",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 148,
+          "totalPages": 310
+        },
+        {
+          "bookTitle": "David Tong《Topics in QM》",
+          "topic": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 113,
+          "totalPages": 251
+        }
+      ]
     },
     {
       "id": "yau-w-22-3",
@@ -1401,7 +1601,33 @@
         "oneSentenceCore": "广相两绝招：测地线变分秒求 $\\Gamma$，三式轮换加 Bianchi 证 Killing 曲率恒等式。",
         "keyConditions": "2022 官方标准解答核心范式",
         "whyTriggered": "三式轮换 + 第一 Bianchi 恒等式"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "topic": "Ch.5 Lie Derivatives & Killing Vectors",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 136,
+          "totalPages": 238
+        },
+        {
+          "bookTitle": "Matthias Blau《GR Notes (2025)》",
+          "topic": "Killing Vectors, Symmetries & Conserved Charges",
+          "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
+          "docFile": "blau-bern-gr-2025.pdf",
+          "pageNum": 247,
+          "totalPages": 1055
+        },
+        {
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "topic": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "totalPages": 238
+        }
+      ]
     },
     {
       "id": "yau-w-24-hr",
@@ -1484,7 +1710,33 @@
         "oneSentenceCore": "量纲+数量级估算+高温新粒子自由度点评，是清华口试最看重的物理直觉！",
         "keyConditions": "2024 清华总决赛经典估算题",
         "whyTriggered": "斯特藩-玻尔兹曼功率 $P = \\sigma_{\\text{SB}} A T_H^4$"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "topic": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "totalPages": 238
+        },
+        {
+          "bookTitle": "David Tong《General Relativity》",
+          "topic": "Ch.6 Black Holes & Hawking Radiation",
+          "pdfUrl": "materials/open-books/tong-general-relativity.pdf",
+          "docFile": "tong-general-relativity.pdf",
+          "pageNum": 240,
+          "totalPages": 290
+        },
+        {
+          "bookTitle": "David Tong《Statistical Physics》",
+          "topic": "Ch.4 Thermodynamics & Clausius–Clapeyron",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 114,
+          "totalPages": 191
+        }
+      ]
     },
     {
       "id": "yau-w-25-on",
@@ -1567,7 +1819,33 @@
         "oneSentenceCore": "SSB 考题核心：找稳定子群 $H$ → 数 $\\dim(G/H)$ 个 Goldstone → 冻结重模写 $G/H$ 黎曼度规有效作用量。",
         "keyConditions": "2025 清华总决赛场论旗舰题",
         "whyTriggered": "群轨道 $G/H = O(N)/O(N-1) \\cong S^{N-1}$"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Mark Srednicki《QFT》",
+          "topic": "Ch.32 Spontaneous Breaking & Goldstone Bosons",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 205,
+          "totalPages": 616
+        },
+        {
+          "bookTitle": "Sidney Coleman《Harvard QFT》",
+          "topic": "Lectures 25–28 Spontaneous Symmetry Breaking",
+          "pdfUrl": "materials/textbooks/coleman-harvard-qft.pdf",
+          "docFile": "coleman-harvard-qft.pdf",
+          "pageNum": 289,
+          "totalPages": 335
+        },
+        {
+          "bookTitle": "Mark Srednicki《QFT》",
+          "topic": "Ch.22 Continuous Symmetries & Currents",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 144,
+          "totalPages": 616
+        }
+      ]
     },
     {
       "id": "yau-w-25-mx",
@@ -1580,7 +1858,7 @@
       "stem": "对任意维数 $d\\ge 2$ 的无质量矢量场 $\\mathcal{L}=-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$：(1) 证明规范不变性；(2) 在库仑规范 $\\nabla\\cdot\\mathbf{A}=0$ 下正则量子化并定偏振数；(3) 证明 $d=2$ 时无传播光子、经典解仅为常场强 $F_{12}=\\text{const}$。",
       "triggers": [
         {
-          "stemClause": "quantize in the Coulomb gauge ∇·A = 0",
+          "stemClause": "quantize in the Coulomb gauge $\\nabla\\cdot\\mathbf{A} = 0$",
           "knowledgePoint": "第一类约束与横向投影 $\\delta_{ij}^\\perp$ 对易子",
           "why": "直接写 $\\delta_{ij}$ 会与 $\\nabla\\cdot\\mathbf{A}=0$ 和 $\\nabla\\cdot\\mathbf{E}=0$ 冲突，必须引入横向投影算符！",
           "locator": {
@@ -1650,7 +1928,33 @@
         "oneSentenceCore": "规范场量子化的本质是「消去非物理自由度并保护约束」，横向投影 $\\delta_{ij}^\\perp$ 是必写核心。",
         "keyConditions": "2025 清华总决赛场论经典题",
         "whyTriggered": "第一类约束与横向投影 $\\delta_{ij}^\\perp$ 对易子"
-      }
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Mark Srednicki《QFT》",
+          "topic": "Ch.55 Electrodynamics in Coulomb Gauge",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 335,
+          "totalPages": 616
+        },
+        {
+          "bookTitle": "David Tong《QFT》",
+          "topic": "Ch.6 Quantum Electrodynamics & Gauge Fixing",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 130,
+          "totalPages": 155
+        },
+        {
+          "bookTitle": "David Tong《Electromagnetism》",
+          "topic": "Ch.5 Electromagnetism & Relativity",
+          "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
+          "docFile": "tong-electromagnetism.pdf",
+          "pageNum": 103,
+          "totalPages": 236
+        }
+      ]
     }
   ]
 }

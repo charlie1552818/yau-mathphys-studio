@@ -41,7 +41,7 @@ export const STUDY_INDEX: StudyIndex = {
       },
       {
         "name": "赫尔曼·外尔奖",
-        "detail": "个人单项金奖 1 人（$10,000）/ 银奖 3 人 / 铜奖 6 人"
+        "detail": "个人单项金奖 1 人（USD 10,000）/ 银奖 3 人 / 铜奖 6 人"
       },
       {
         "name": "全能赛 & 团体赛",

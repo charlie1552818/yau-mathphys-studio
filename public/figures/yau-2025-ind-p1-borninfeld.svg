@@ -12,7 +12,11 @@
   <line x1="195.3" y1="224" x2="195.3" y2="148.9" stroke="#6B655B" stroke-width="1.3" stroke-dasharray="4,4"/>
   <text x="189.3" y="244.0" fill="#6B655B" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" text-anchor="start">r</text>
   <text x="199.3" y="248.0" fill="#6B655B" font-family="Georgia, 'Times New Roman', serif" font-size="11" text-anchor="start">0</text>
-    <text x="195.3" y="262.0" fill="#6B655B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="11.5" text-anchor="middle">r₀ = √(q / b)</text>
+  <g fill="#6B655B">
+    <text x="165.0" y="262.5" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12" text-anchor="start">r<tspan dy="2.5" font-size="8.5" font-style="normal">0</tspan><tspan dy="-2.5" font-style="normal"> =</tspan></text>
+    <path d="M 191.5 258.5 L 193.8 258.5 L 196.2 263.5 L 199.6 251.5 L 226.5 251.5" fill="none" stroke="#6B655B" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="213.0" y="262.5" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12" text-anchor="middle">q / b</text>
+  </g>
 
   <!-- Axes -->
   <line x1="76.0" y1="224.0" x2="448.1" y2="224.0" stroke="#1C1B18" stroke-width="1.9"/>
@@ -30,7 +34,11 @@
   <!-- Born-Infeld regularized curve -->
   <polyline points="76.0,117.8 82.0,117.8 87.9,117.8 93.9,117.8 99.9,117.8 105.8,118.0 111.8,118.2 117.8,118.5 123.7,119.1 129.7,119.9 135.7,120.9 141.6,122.3 147.6,124.0 153.6,126.1 159.5,128.6 165.5,131.4 171.5,134.5 177.4,137.9 183.4,141.4 189.4,145.1 195.3,148.9 201.3,152.6 207.3,156.3 213.2,159.9 219.2,163.4 225.2,166.7 231.1,169.9 237.1,172.9 243.1,175.7 249.0,178.4 255.0,180.8 261.0,183.2 266.9,185.3 272.9,187.4 278.9,189.3 284.8,191.0 290.8,192.7 296.8,194.2 302.7,195.6 308.7,197.0 314.7,198.2 320.6,199.4 326.6,200.5 332.6,201.5 338.5,202.5 344.5,203.4 350.5,204.3 356.4,205.1 362.4,205.8 368.4,206.5 374.3,207.2 380.3,207.8 386.3,208.5 392.2,209.0 398.2,209.6 404.2,210.1 410.1,210.6 416.1,211.0 422.1,211.5 428.0,211.9 434.0,212.3" fill="none" stroke="#265C8F" stroke-width="2.7"/>
   <circle cx="76" cy="117.8" r="4.5" fill="#265C8F"/>
-    <text x="250.0" y="138.0" fill="#265C8F" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="bold" font-size="12.5" text-anchor="start">Born–Infeld: E = q / √(r⁴ + r₀⁴)</text>
+  <g fill="#265C8F">
+    <text x="244.0" y="138.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="bold" font-size="12.2" text-anchor="start">Born–Infeld: E = q /</text>
+    <path d="M 365.0 134.0 L 367.5 134.0 L 370.0 139.5 L 373.8 125.5 L 427.0 125.5" fill="none" stroke="#265C8F" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="400.5" y="138.5" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="12.2" text-anchor="middle">r<tspan dy="-3.5" font-size="8.5" font-style="normal">4</tspan><tspan dy="3.5" font-style="normal"> + </tspan>r<tspan dy="2.5" font-size="8.5" font-style="normal">0</tspan><tspan dy="-6" font-size="8.5" font-style="normal">4</tspan></text>
+  </g>
     <text x="250.0" y="158.0" fill="#6B655B" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="normal" font-size="12" text-anchor="start">Finite self-energy U &lt; ∞</text>
 
 </svg>
