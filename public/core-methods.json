@@ -80,7 +80,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 25
         },
         {
           "id": "yau-m1-ju-s5",
@@ -106,7 +107,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 401
+          "totalPages": 401,
+          "endPageNum": 39
         },
         {
           "id": "yau-m1-landau-en-s41",
@@ -132,7 +134,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 197
+          "totalPages": 197,
+          "endPageNum": 161
         },
         {
           "id": "yau-m1-goldstein-s26",
@@ -158,7 +161,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 665
+          "totalPages": 665,
+          "endPageNum": 80
         },
         {
           "id": "yau-m1-tong-s24",
@@ -184,7 +188,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 139
+          "totalPages": 139,
+          "endPageNum": 37
         },
         {
           "id": "yau-m1-arnold-s20",
@@ -210,7 +215,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 536
+          "totalPages": 536,
+          "endPageNum": 107
         }
       ],
       "exercises": [
@@ -469,7 +475,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 31
         },
         {
           "id": "yau-m2-ju-s8-13",
@@ -495,7 +502,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 401
+          "totalPages": 401,
+          "endPageNum": 82
         },
         {
           "id": "yau-m2-goldstein-s31",
@@ -521,7 +529,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 665
+          "totalPages": 665,
+          "endPageNum": 90
         },
         {
           "id": "yau-m2-tong-s13",
@@ -547,7 +556,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 139
+          "totalPages": 139,
+          "endPageNum": 38
         },
         {
           "id": "yau-m2-feynman-ch19",
@@ -573,7 +583,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 968
+          "totalPages": 968,
+          "endPageNum": 361
         },
         {
           "id": "yau-m2-arnold-s10",
@@ -599,7 +610,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 536
+          "totalPages": 536,
+          "endPageNum": 67
         }
       ],
       "exercises": [
@@ -869,7 +881,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 665
+          "totalPages": 665,
+          "endPageNum": 70
         },
         {
           "id": "yau-m3-tong-s12-23",
@@ -895,7 +908,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 139
+          "totalPages": 139,
+          "endPageNum": 28
         },
         {
           "id": "yau-m3-arnold-s17-21",
@@ -921,7 +935,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 536
+          "totalPages": 536,
+          "endPageNum": 114
         },
         {
           "id": "yau-m3-landau-cn-s38",
@@ -947,7 +962,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 143
         },
         {
           "id": "yau-m3-feynman-ch9",
@@ -973,7 +989,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 968
+          "totalPages": 968,
+          "endPageNum": 194
         }
       ],
       "exercises": [
@@ -1167,7 +1184,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 86
         },
         {
           "id": "yau-m4-ju-s23",
@@ -1193,7 +1211,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 401
+          "totalPages": 401,
+          "endPageNum": 177
         },
         {
           "id": "yau-m4-goldstein-ch6",
@@ -1219,7 +1238,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 665
+          "totalPages": 665,
+          "endPageNum": 276
         },
         {
           "id": "yau-m4-goldstein-ch8",
@@ -1245,7 +1265,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 665
+          "totalPages": 665,
+          "endPageNum": 365
         },
         {
           "id": "yau-m4-tong-s26-41",
@@ -1271,7 +1292,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 139
+          "totalPages": 139,
+          "endPageNum": 50
         },
         {
           "id": "yau-m4-arnold-s23",
@@ -1297,7 +1319,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 536
+          "totalPages": 536,
+          "endPageNum": 130
         },
         {
           "id": "yau-m4-feynman-ch49",
@@ -1323,7 +1346,8 @@
               "x1": 0.96
             }
           ],
-          "totalPages": 968
+          "totalPages": 968,
+          "endPageNum": 881
         }
       ],
       "exercises": [

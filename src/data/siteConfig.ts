@@ -68,9 +68,9 @@ const RAW = {
   },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立演草，总决赛阶段按「40 分钟演草 + 30 分钟英文黑板口述」演练物理图像、对称性与极限检验。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 数学物理方向（赫尔曼·外尔奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地全部 24 部指定教材与开源名著（Landau / Goldstein / Arnold / Griffiths / Feynman 讲义全 3 卷 / David Tong 全 7 册 / Kardar MIT 8.333 / Carroll / Blau / Srednicki / Coleman）以及 2022–2026 全部 16 套 LaTeX 精排真题与纯矢量物理图。",
-  "heroDetails": "一站汇聚本地 87 份官方真题与权威专业教材（272.18 MB）：含全部 24 部专业教材全本（新增 Feynman Lectures on Physics 全 3 卷新千年矢量原版，全部支持站内 PDF.js 高清翻页与正文检索）、2022–2026 全部 5 套半决赛与 11 套清华总决赛原卷（均已完成规范 LaTeX 重排 + 原版矢量配图，附 2022 官方 8 页解答精排版）以及 MIT 8.333 Kardar 40 份热统课程文件。",
-  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 87 份可在线阅读资料；按 Ctrl/⌘ K 可秒搜全部 2,919 条教材与真题正文。",
+  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地 160 份权威教材、剑桥/MIT/Caltech/ETH/伯克利高阶研究生讲义与官方习题卷（Landau / Goldstein / Arnold / Griffiths / Feynman 全 3 卷 / David Tong 全 7 册+19 份习题卷 / Harvey Reall 黑洞 / Caltech Golwala / ETH Beisert QFT / UC Berkeley Littlejohn / MIT 8.333+8.334+8.07+8.06+8.962）以及 2022–2026 全部 16 套真题。",
+  "heroDetails": "一站汇聚本地 160 份官方真题与全球顶尖高校深水教材讲义（301.24 MB）：含经典教材全本与 73 份剑桥 DAMTP、加州理工、ETH Zürich、UC Berkeley 与 MIT 高阶研究生讲义及深度习题/详答（全部支持站内 PDF.js 高清翻页、精确起止页精读提示与全文检索）、2022–2026 全部 5 套半决赛与 11 套清华总决赛 LaTeX 精排原卷。",
+  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 160 份可在线阅读资料；按 Ctrl/⌘ K 可秒搜全部 3,153 条教材、名校深水讲义与真题正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 数学物理 6 大模块核心公式速查纸（A4 双栏打印版）",
   "printHeaderSub": "Classical Mechanics · Electrodynamics · Stat Phys · QM · General Relativity · QFT · 丘赛数学物理工作台",
   "kpiQuizVal": "122",
@@ -79,33 +79,33 @@ const RAW = {
     "knowledge": "18 卡 · 6 模块",
     "problems": "12 道真题精讲",
     "mockbank": "22 卷 · 122 题",
-    "reader": "2,919 单元"
+    "reader": "3,153 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、David Tong / Carroll 页码锚点与旁批注",
     "problems": "2022–2026 半决赛与总决赛经典大题分步推导 + 英文口试答辩模板",
-    "mockbank": "2022–2026 全部 16 套官方真题原卷拆题 + 1,432 道经典教材课后习题库",
-    "reader": "秒搜官方真题与解答、Feynman 全 3 卷、剑桥 Tong 全 7 册、MIT 8.333 与经典专著"
+    "mockbank": "2022–2026 全部 16 套真题 + 9 部名著/名校深水习题共 1,485 题",
+    "reader": "秒搜真题、Feynman 全 3 卷、剑桥 Tong+Reall、Caltech/ETH/伯克利/MIT 深水讲义"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块蓝图与 87 份专业教材/真题资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图与 160 份顶尖高校教材/讲义/真题资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
     "problems": "12 道 2022–2026 丘赛代表性真题与口试精讲",
-    "mockbank": "22 套卷共 122 题 + 7 部经典教材 1,432 道课后习题",
-    "reader": "跨 2,919 条专业教材、Feynman 全 3 卷、Tong 全 7 册、MIT 8.333 与真题全文智能检索"
+    "mockbank": "22 套卷共 122 题 + 9 部经典教材与剑桥/ETH/MIT 习题共 1,485 题",
+    "reader": "跨 3,153 条专业教材、剑桥/MIT/Caltech/ETH/伯克利深水讲义与真题全文检索"
   },
   "problemsPageSub": "精选 2022–2026 丘赛数学物理半决赛与清华总决赛代表性题目共 12 道（每模块 2 道），含双语审题触发器、KaTeX 严谨推导与 30 分钟英文口试答辩要点。",
-  "readerPageSub": "跨 17 部核心经典教材与开源专著正文（1063 节，含 Feynman 全 3 卷）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方大纲与 2022–2026 真题（267 页）智能检索。",
+  "readerPageSub": "跨核心经典教材与名校深度讲义正文（1175 节）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方真题与剑桥/MIT/ETH 高难度习题卷（389 页）智能检索。",
   "readerUsageTip": "支持中英双语物理术语与常见缩写互搜（qft→量子场论/feynman、gr→广义相对论/killing/schwarzschild、ssb→goldstone/symmetry breaking、bec→bose-einstein、ising→伊辛）；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（Born-Infeld、Killing、时间反演、O(N)、霍金辐射、滑移单摆）…",
-  "readerSearchPlaceholder": "输入中英文物理概念或年份（如 Killing vector、Curved Space、Feynman、Goldstone、Hawking、2026）…",
-  "paletteCorpusHint": "跨 2,919 条提取正文（Landau/Goldstein/Griffiths/Feynman 全3卷/Carroll/Srednicki/Coleman · Tong 全7册 · 2022–2026 真题）",
+  "readerSearchPlaceholder": "输入中英文物理概念或高校讲义（如 Killing vector、Black Holes、Time Reversal、Golwala、Beisert、2026）…",
+  "paletteCorpusHint": "跨 3,153 条提取正文（经典教材 · 剑桥 Reall/Tong · Caltech Golwala · ETH Beisert · 伯克利 Littlejohn · MIT 8.333/8.334/8.07/8.06/8.962）",
   "readerTabLabels": {
-    "textbook": "17 部专业经典教材正文",
+    "textbook": "经典教材与名校深度讲义正文",
     "ppt": "剑桥 Tong 全7册 + MIT 8.333",
-    "notesPdf": "官方大纲、真题与 8.333 考卷"
+    "notesPdf": "官方真题与剑桥/MIT/ETH 习题卷"
   },
-  "materialsSub": "本地全部 24 部指定教材与开源名著（Landau/Goldstein/Arnold/Griffiths/Feynman 全3卷/Tong 7册/Carroll/Blau/Srednicki/Coleman）、2022–2026 全部 16 套真题与 MIT 8.333 均已上传并支持站内高清翻页与下载。",
+  "materialsSub": "本地全部 160 份核心教材、全球顶尖高校深度研究生讲义与官方习题卷（Landau/Goldstein/Arnold/Griffiths/Feynman 全3卷/剑桥 Tong+Reall/Caltech Golwala/ETH Beisert/伯克利 Littlejohn/MIT 8.333+8.334+8.07+8.06+8.962）与 2022–2026 全 16 套真题均支持站内翻页与下载。",
   "cheatSheetTitle": "丘赛数学物理 6 大模块核心公式与大纲教材对照表",
   "cheatSheetSub": "汇总官方 9 本指定书目与站内合法开源替代、核心方程与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -792,6 +792,372 @@ const RAW = {
       "pdfUrl": "materials/textbooks/feynman-lectures-vol3.pdf",
       "totalSlides": 688,
       "displayName": "Feynman Lectures on Physics, Vol. III"
+    }
+,
+    "caltech-golwala-ph106ab-cm.pdf": {
+      "pdfUrl": "materials/uni-deep/caltech-golwala-ph106ab-cm.pdf",
+      "totalSlides": 396,
+      "displayName": "Caltech Ph106ab · Prof. Sunil Golwala《Classica"
+    },
+    "cambridge-reall-part3-gr.pdf": {
+      "pdfUrl": "materials/uni-deep/cambridge-reall-part3-gr.pdf",
+      "totalSlides": 125,
+      "displayName": "Cambridge Part III · Prof. Harvey Reall《Genera"
+    },
+    "cambridge-reall-black-holes-2024.pdf": {
+      "pdfUrl": "materials/uni-deep/cambridge-reall-black-holes-2024.pdf",
+      "totalSlides": 149,
+      "displayName": "Cambridge Part III (2024) · Prof. Harvey Reall"
+    },
+    "eth-beisert-qft1-notes.pdf": {
+      "pdfUrl": "materials/uni-deep/eth-beisert-qft1-notes.pdf",
+      "totalSlides": 194,
+      "displayName": "ETH Zürich (2025) · Prof. Niklas Beisert《Quant"
+    },
+    "eth-beisert-qft2-notes.pdf": {
+      "pdfUrl": "materials/uni-deep/eth-beisert-qft2-notes.pdf",
+      "totalSlides": 146,
+      "displayName": "ETH Zürich (2026) · Prof. Niklas Beisert《Quant"
+    },
+    "berkeley-221-timerev.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-timerev.pdf",
+      "totalSlides": 22,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《Time"
+    },
+    "berkeley-221-pathint.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-pathint.pdf",
+      "totalSlides": 32,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《Feyn"
+    },
+    "berkeley-221-wkb.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-wkb.pdf",
+      "totalSlides": 37,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《WKB "
+    },
+    "berkeley-221-dirac.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-dirac.pdf",
+      "totalSlides": 13,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《Dira"
+    },
+    "berkeley-221-spdirac.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-spdirac.pdf",
+      "totalSlides": 32,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《Spin"
+    },
+    "berkeley-221-holedirac.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-holedirac.pdf",
+      "totalSlides": 23,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《Dira"
+    },
+    "berkeley-221-emdirac.pdf": {
+      "pdfUrl": "materials/uni-deep/berkeley-221-emdirac.pdf",
+      "totalSlides": 23,
+      "displayName": "UC Berkeley 221 · Prof. Robert Littlejohn《Dira"
+    },
+    "greensite-qm-notes.pdf": {
+      "pdfUrl": "materials/uni-deep/greensite-qm-notes.pdf",
+      "totalSlides": 391,
+      "displayName": "Prof. Jeff Greensite《Lecture Notes on Quantum "
+    },
+    "cambridge-skinner-greens-ode.pdf": {
+      "pdfUrl": "materials/uni-deep/cambridge-skinner-greens-ode.pdf",
+      "totalSlides": 11,
+      "displayName": "Cambridge DAMTP · Prof. David Skinner《Green's "
+    },
+    "mit-8334-lec01.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec01.pdf",
+      "totalSlides": 10,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec02.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec02.pdf",
+      "totalSlides": 10,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec03.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec03.pdf",
+      "totalSlides": 5,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec04.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec04.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec05.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec05.pdf",
+      "totalSlides": 7,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec06.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec06.pdf",
+      "totalSlides": 7,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec07.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec07.pdf",
+      "totalSlides": 8,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec08.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec08.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec09.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec09.pdf",
+      "totalSlides": 7,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-8334-lec10.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-lec10.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.334 · Prof. Mehran Kardar《Statistical Ph"
+    },
+    "mit-807-quiz1-sol.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-807-quiz1-sol.pdf",
+      "totalSlides": 13,
+      "displayName": "MIT 8.07 Electromagnetism II · Quiz 1 Official"
+    },
+    "mit-807-quiz2-sol.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-807-quiz2-sol.pdf",
+      "totalSlides": 21,
+      "displayName": "MIT 8.07 Electromagnetism II · Quiz 2 Official"
+    },
+    "mit-807-formula-sheet.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-807-formula-sheet.pdf",
+      "totalSlides": 19,
+      "displayName": "MIT 8.07 Electromagnetism II · Comprehensive F"
+    },
+    "mit-8962-pset01-hint.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset01-hint.pdf",
+      "totalSlides": 2,
+      "displayName": "MIT 8.962 General Relativity · Problem Set 1 H"
+    },
+    "mit-8962-pset03-hint.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset03-hint.pdf",
+      "totalSlides": 2,
+      "displayName": "MIT 8.962 General Relativity · Problem Set 3 H"
+    },
+    "mit-8962-pset04-hint.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset04-hint.pdf",
+      "totalSlides": 2,
+      "displayName": "MIT 8.962 General Relativity · Problem Set 4 H"
+    },
+    "tong-dynamics-sheet1.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-dynamics-sheet1.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Classical Dynamics》官方习题卷 "
+    },
+    "tong-dynamics-sheet2.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-dynamics-sheet2.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Classical Dynamics》官方习题卷 "
+    },
+    "tong-dynamics-sheet3.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-dynamics-sheet3.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Classical Dynamics》官方习题卷 "
+    },
+    "tong-dynamics-sheet4.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-dynamics-sheet4.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Classical Dynamics》官方习题卷 "
+    },
+    "tong-em-sheet1.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-em-sheet1.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Electromagnetism》官方习题卷 Sh"
+    },
+    "tong-em-sheet2.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-em-sheet2.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Electromagnetism》官方习题卷 Sh"
+    },
+    "tong-em-sheet3.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-em-sheet3.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Electromagnetism》官方习题卷 Sh"
+    },
+    "tong-statphys-sheet1.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-statphys-sheet1.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Statistical Physics》官方习题卷"
+    },
+    "tong-statphys-sheet2.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-statphys-sheet2.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Statistical Physics》官方习题卷"
+    },
+    "tong-statphys-sheet3.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-statphys-sheet3.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《Statistical Physics》官方习题卷"
+    },
+    "tong-statphys-sheet4.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-statphys-sheet4.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Statistical Physics》官方习题卷"
+    },
+    "tong-gr-sheet1.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-gr-sheet1.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《General Relativity》官方习题卷 "
+    },
+    "tong-gr-sheet2.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-gr-sheet2.pdf",
+      "totalSlides": 3,
+      "displayName": "Cambridge David Tong《General Relativity》官方习题卷 "
+    },
+    "tong-gr-sheet3.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-gr-sheet3.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《General Relativity》官方习题卷 "
+    },
+    "tong-gr-sheet4.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-gr-sheet4.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《General Relativity》官方习题卷 "
+    },
+    "tong-qft-sheet1.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-qft-sheet1.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Part III Quantum Field Th"
+    },
+    "tong-qft-sheet2.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-qft-sheet2.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Part III Quantum Field Th"
+    },
+    "tong-qft-sheet3.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-qft-sheet3.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Part III Quantum Field Th"
+    },
+    "tong-qft-sheet4.pdf": {
+      "pdfUrl": "materials/uni-deep/tong-qft-sheet4.pdf",
+      "totalSlides": 4,
+      "displayName": "Cambridge David Tong《Part III Quantum Field Th"
+    },
+    "eth-beisert-qft1-problems.pdf": {
+      "pdfUrl": "materials/uni-deep/eth-beisert-qft1-problems.pdf",
+      "totalSlides": 30,
+      "displayName": "ETH Zürich · Prof. Niklas Beisert《QFT I 深度习题全集"
+    },
+    "eth-beisert-ed-problems.pdf": {
+      "pdfUrl": "materials/uni-deep/eth-beisert-ed-problems.pdf",
+      "totalSlides": 34,
+      "displayName": "ETH Zürich · Prof. Niklas Beisert《Electrodynam"
+    },
+    "mit-807-quiz1.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-807-quiz1.pdf",
+      "totalSlides": 11,
+      "displayName": "MIT 8.07 Electromagnetism II · Quiz 1（附官方 13 页"
+    },
+    "mit-807-quiz2.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-807-quiz2.pdf",
+      "totalSlides": 15,
+      "displayName": "MIT 8.07 Electromagnetism II · Quiz 2（附官方 21 页"
+    },
+    "mit-807-final.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-807-final.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.07 Electromagnetism II · Final Exam（6页）"
+    },
+    "mit-806-ps1.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps1.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps2.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps2.pdf",
+      "totalSlides": 5,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps3.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps3.pdf",
+      "totalSlides": 5,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps4.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps4.pdf",
+      "totalSlides": 8,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps5.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps5.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps6.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps6.pdf",
+      "totalSlides": 3,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps7.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps7.pdf",
+      "totalSlides": 8,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-806-ps8.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-806-ps8.pdf",
+      "totalSlides": 6,
+      "displayName": "MIT 8.06 Quantum Physics III (Zwiebach) · Prob"
+    },
+    "mit-8334-pset1.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-pset1.pdf",
+      "totalSlides": 5,
+      "displayName": "MIT 8.334 Statistical Physics of Fields (Karda"
+    },
+    "mit-8334-pset2.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-pset2.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.334 Statistical Physics of Fields (Karda"
+    },
+    "mit-8334-pset3.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-pset3.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.334 Statistical Physics of Fields (Karda"
+    },
+    "mit-8334-pset4.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-pset4.pdf",
+      "totalSlides": 9,
+      "displayName": "MIT 8.334 Statistical Physics of Fields (Karda"
+    },
+    "mit-8334-pset5.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-pset5.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.334 Statistical Physics of Fields (Karda"
+    },
+    "mit-8334-pset6.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8334-pset6.pdf",
+      "totalSlides": 5,
+      "displayName": "MIT 8.334 Statistical Physics of Fields (Karda"
+    },
+    "mit-8962-pset01.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset01.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.962 General Relativity (Scott Hughes) · "
+    },
+    "mit-8962-pset02.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset02.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.962 General Relativity (Scott Hughes) · "
+    },
+    "mit-8962-pset03.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset03.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.962 General Relativity (Scott Hughes) · "
+    },
+    "mit-8962-pset04.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset04.pdf",
+      "totalSlides": 3,
+      "displayName": "MIT 8.962 General Relativity (Scott Hughes) · "
+    },
+    "mit-8962-pset05.pdf": {
+      "pdfUrl": "materials/uni-deep/mit-8962-pset05.pdf",
+      "totalSlides": 4,
+      "displayName": "MIT 8.962 General Relativity (Scott Hughes) · "
     }
   },
   "chapterToDeck": {
