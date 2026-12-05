@@ -68,9 +68,9 @@ const RAW = {
   },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立演草，总决赛阶段按「40 分钟演草 + 30 分钟英文黑板口述」演练物理图像、对称性与极限检验。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 数学物理方向（赫尔曼·外尔奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地全部 21 部指定教材与开源名著（Landau / Goldstein / Arnold / Griffiths / David Tong 全 7 册 / Kardar MIT 8.333 / Carroll / Blau / Srednicki / Coleman）以及 2022–2026 全部 16 套 LaTeX 精排真题与纯矢量物理图。",
-  "heroDetails": "一站汇聚本地 84 份官方真题与权威专业教材（240.58 MB）：含全部 21 部专业教材全本（支持站内 PDF.js 高清翻页与正文检索）、2022–2026 全部 5 套半决赛与 11 套清华总决赛原卷（均已完成规范 LaTeX 重排 + 纯矢量 SVG 配图，附 2022 官方 8 页解答精排版）以及 MIT 8.333 Kardar 40 份热统课程文件。",
-  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 84 份可在线阅读资料；按 Ctrl/⌘ K 可秒搜全部 2,802 条教材与真题正文。",
+  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地全部 24 部指定教材与开源名著（Landau / Goldstein / Arnold / Griffiths / Feynman 讲义全 3 卷 / David Tong 全 7 册 / Kardar MIT 8.333 / Carroll / Blau / Srednicki / Coleman）以及 2022–2026 全部 16 套 LaTeX 精排真题与纯矢量物理图。",
+  "heroDetails": "一站汇聚本地 87 份官方真题与权威专业教材（272.18 MB）：含全部 24 部专业教材全本（新增 Feynman Lectures on Physics 全 3 卷新千年矢量原版，全部支持站内 PDF.js 高清翻页与正文检索）、2022–2026 全部 5 套半决赛与 11 套清华总决赛原卷（均已完成规范 LaTeX 重排 + 原版矢量配图，附 2022 官方 8 页解答精排版）以及 MIT 8.333 Kardar 40 份热统课程文件。",
+  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 87 份可在线阅读资料；按 Ctrl/⌘ K 可秒搜全部 2,919 条教材与真题正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 数学物理 6 大模块核心公式速查纸（A4 双栏打印版）",
   "printHeaderSub": "Classical Mechanics · Electrodynamics · Stat Phys · QM · General Relativity · QFT · 丘赛数学物理工作台",
   "kpiQuizVal": "122",
@@ -79,33 +79,33 @@ const RAW = {
     "knowledge": "18 卡 · 6 模块",
     "problems": "12 道真题精讲",
     "mockbank": "22 卷 · 122 题",
-    "reader": "2,802 单元"
+    "reader": "2,919 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、David Tong / Carroll 页码锚点与旁批注",
     "problems": "2022–2026 半决赛与总决赛经典大题分步推导 + 英文口试答辩模板",
-    "mockbank": "2022–2026 全部 16 套官方真题原卷拆题 + 6 模块自动判分速测",
-    "reader": "秒搜官方真题与解答、剑桥 Tong 全 7 册、MIT 8.333 与六大开源专著"
+    "mockbank": "2022–2026 全部 16 套官方真题原卷拆题 + 1,432 道经典教材课后习题库",
+    "reader": "秒搜官方真题与解答、Feynman 全 3 卷、剑桥 Tong 全 7 册、MIT 8.333 与经典专著"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块蓝图与 84 份专业教材/真题资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图与 87 份专业教材/真题资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
     "problems": "12 道 2022–2026 丘赛代表性真题与口试精讲",
-    "mockbank": "22 套卷共 122 题（16 套 LaTeX 精排真题+矢量图 + 60 题自动判分）",
-    "reader": "跨 2,802 条专业教材、Tong 全 7 册、MIT 8.333 与真题全文智能检索"
+    "mockbank": "22 套卷共 122 题 + 7 部经典教材 1,432 道课后习题",
+    "reader": "跨 2,919 条专业教材、Feynman 全 3 卷、Tong 全 7 册、MIT 8.333 与真题全文智能检索"
   },
   "problemsPageSub": "精选 2022–2026 丘赛数学物理半决赛与清华总决赛代表性题目共 12 道（每模块 2 道），含双语审题触发器、KaTeX 严谨推导与 30 分钟英文口试答辩要点。",
-  "readerPageSub": "跨 14 部核心经典教材与开源专著正文（946 节）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方大纲与 2022–2026 真题（267 页）智能检索。",
+  "readerPageSub": "跨 17 部核心经典教材与开源专著正文（1063 节，含 Feynman 全 3 卷）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方大纲与 2022–2026 真题（267 页）智能检索。",
   "readerUsageTip": "支持中英双语物理术语与常见缩写互搜（qft→量子场论/feynman、gr→广义相对论/killing/schwarzschild、ssb→goldstone/symmetry breaking、bec→bose-einstein、ising→伊辛）；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（Born-Infeld、Killing、时间反演、O(N)、霍金辐射、滑移单摆）…",
-  "readerSearchPlaceholder": "输入中英文物理概念或年份（如 Killing vector、Goldstone、Hawking、Born-Infeld、Noether、2026）…",
-  "paletteCorpusHint": "跨 2,802 条提取正文（Landau/Goldstein/Griffiths/Carroll/Srednicki/Coleman · Tong 全7册 · 2022–2026 真题）",
+  "readerSearchPlaceholder": "输入中英文物理概念或年份（如 Killing vector、Curved Space、Feynman、Goldstone、Hawking、2026）…",
+  "paletteCorpusHint": "跨 2,919 条提取正文（Landau/Goldstein/Griffiths/Feynman 全3卷/Carroll/Srednicki/Coleman · Tong 全7册 · 2022–2026 真题）",
   "readerTabLabels": {
-    "textbook": "14 部专业经典教材正文",
+    "textbook": "17 部专业经典教材正文",
     "ppt": "剑桥 Tong 全7册 + MIT 8.333",
     "notesPdf": "官方大纲、真题与 8.333 考卷"
   },
-  "materialsSub": "本地全部 21 部指定教材与开源名著（Landau/Goldstein/Arnold/Griffiths/Tong 7册/Carroll/Blau/Srednicki/Coleman）、2022–2026 全部 16 套真题与 MIT 8.333 均已上传并支持站内高清翻页与下载。",
+  "materialsSub": "本地全部 24 部指定教材与开源名著（Landau/Goldstein/Arnold/Griffiths/Feynman 全3卷/Tong 7册/Carroll/Blau/Srednicki/Coleman）、2022–2026 全部 16 套真题与 MIT 8.333 均已上传并支持站内高清翻页与下载。",
   "cheatSheetTitle": "丘赛数学物理 6 大模块核心公式与大纲教材对照表",
   "cheatSheetSub": "汇总官方 9 本指定书目与站内合法开源替代、核心方程与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -225,11 +225,29 @@ const RAW = {
       "pages": 8,
       "fileName": "yau-2022-written-sol.pdf",
       "docKey": "wr-2022-sol"
+    },
+    {
+      "label": "Feynman Vol. II (EM & GR)",
+      "pdfUrl": "materials/textbooks/feynman-lectures-vol2.pdf",
+      "title": "Feynman Lectures on Physics, Vol. II",
+      "subtitle": "1096 页 · 电磁场论与第42章弯曲时空",
+      "pages": 1096,
+      "fileName": "feynman-lectures-vol2.pdf",
+      "docKey": "tb-feynman-vol2"
+    },
+    {
+      "label": "Feynman Vol. III (QM)",
+      "pdfUrl": "materials/textbooks/feynman-lectures-vol3.pdf",
+      "title": "Feynman Lectures on Physics, Vol. III",
+      "subtitle": "688 页 · 量子振幅、自旋与对称性",
+      "pages": 688,
+      "fileName": "feynman-lectures-vol3.pdf",
+      "docKey": "tb-feynman-vol3"
     }
   ],
   "compareTables": [
     {
-      "title": "官方大纲 6 大模块与 21 部站内全本上传教材对照",
+      "title": "官方大纲 6 大模块与 24 部站内全本上传教材对照",
       "headers": [
         "官方模块",
         "站内已全本上传的官方指定教材",
@@ -240,25 +258,25 @@ const RAW = {
         [
           "1. Classical Mechanics",
           "Landau Vol.1 (EN/CN/鞠国兴解读) · Goldstein · Arnold",
-          "David Tong Classical Dynamics (139p)",
+          "David Tong Classical Dynamics (139p) · Feynman Vol. I (968p)",
           "Noether、旋转约束雅可比积分、滑移/圆锥摆、正则变换"
         ],
         [
           "2. Electrodynamics",
           "Griffiths Electrodynamics (EN矢量/CN/习题解答)",
-          "David Tong EM (236p) · Fitzpatrick (307p)",
+          "David Tong EM (236p) · Fitzpatrick (307p) · Feynman Vol. II (1096p)",
           "亥姆霍兹近轴场、波包修正、Born-Infeld、$d$ 维 Maxwell、高斯环绕数"
         ],
         [
           "3. Thermodynamics & Stat Phys",
           "Kardar 本人 MIT 8.333 全套 40 份官方 PDF",
-          "David Tong Statistical Physics (191p)",
+          "David Tong Statistical Physics (191p) · Feynman Vol. I (热统章)",
           "1D 无质量玻色子、BEC/费米气体、1D 长程 Ising、黑洞负热容"
         ],
         [
           "4. Quantum Mechanics",
           "Sakurai 风格全对标牛津/剑桥教材",
-          "Binney & Skinner Oxford (310p) · Tong QM + Topics (384p)",
+          "Binney & Skinner Oxford (310p) · Tong QM + Topics (384p) · Feynman Vol. III (688p)",
           "反幺正时间反演与实波函数、2D 谐振子/朗道能级、磁场散射、Berry 相"
         ],
         [
@@ -759,6 +777,21 @@ const RAW = {
       "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
       "totalSlides": 378,
       "displayName": "Griffiths《电动力学导论》（中文全本）"
+    },
+    "feynman-lectures-vol1.pdf": {
+      "pdfUrl": "materials/textbooks/feynman-lectures-vol1.pdf",
+      "totalSlides": 968,
+      "displayName": "Feynman Lectures on Physics, Vol. I"
+    },
+    "feynman-lectures-vol2.pdf": {
+      "pdfUrl": "materials/textbooks/feynman-lectures-vol2.pdf",
+      "totalSlides": 1096,
+      "displayName": "Feynman Lectures on Physics, Vol. II"
+    },
+    "feynman-lectures-vol3.pdf": {
+      "pdfUrl": "materials/textbooks/feynman-lectures-vol3.pdf",
+      "totalSlides": 688,
+      "displayName": "Feynman Lectures on Physics, Vol. III"
     }
   },
   "chapterToDeck": {
