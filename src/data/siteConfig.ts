@@ -6,6 +6,15 @@ export interface SiteConfig {
   brandTitle: string;
   courseName: string;
   defaultExamDate: string;
+  examSchedule: {
+    examDate: string;
+    examTime: string;
+    status: 'projected' | 'official';
+    statusNote: string;
+    sourceLabel: string;
+    sourceUrl: string;
+    lastVerified: string;
+  };
   examSprintTip: string;
   eyebrowBadge: string;
   heroLead: string;
@@ -48,6 +57,15 @@ const RAW = {
   "brandTitle": "丘赛数学物理工作台",
   "courseName": "丘成桐大学生数学竞赛 · 数学物理方向",
   "defaultExamDate": "2027-05-16",
+  "examSchedule": {
+    "examDate": "2027-05-16",
+    "examTime": "20:30–22:30 北京时间（2h 笔试）",
+    "status": "projected",
+    "statusNote": "2027 第十八届官方日期尚未公布（预计 2027 年 3 月发布通知），暂按 2024–2026 届（5 月上中旬周末第 2 天 20:30–22:30 数学物理场）规律推算；总决赛英文口试为 40+30 分钟。",
+    "sourceLabel": "丘成桐大学生数学竞赛官网",
+    "sourceUrl": "https://yau-contest.com/en/show-86-85.html",
+    "lastVerified": "2026-12-05"
+  },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立演草，总决赛阶段按「40 分钟演草 + 30 分钟英文黑板口述」演练物理图像、对称性与极限检验。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 数学物理方向（赫尔曼·外尔奖）备考工作台",
   "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地全部 21 部指定教材与开源名著（Landau / Goldstein / Arnold / Griffiths / David Tong 全 7 册 / Kardar MIT 8.333 / Carroll / Blau / Srednicki / Coleman）以及 2022–2026 全部 16 套 LaTeX 精排真题与纯矢量物理图。",
@@ -755,6 +773,10 @@ const RAW = {
 
 export const SITE_CONFIG: SiteConfig = {
   ...RAW,
+  examSchedule: {
+    ...RAW.examSchedule,
+    status: RAW.examSchedule.status as 'projected' | 'official',
+  },
   classifyPaperGroup(p: MockPaper) {
     if (p.title.includes('专项速测') || p.title.includes('自动判分')) {
       return '6 大模块概念公式速测（自动判分）';

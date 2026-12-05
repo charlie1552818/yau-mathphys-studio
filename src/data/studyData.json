@@ -114,7 +114,8 @@
       "linkedProblems": [
         "yau-w-26-1",
         "yau-w-25-1"
-      ]
+      ],
+      "diagramType": "yau-kepler"
     },
     {
       "id": "kc-ch1-2",
@@ -146,7 +147,8 @@
           "marginNote": "中间主轴 $I_2$ 不稳定；算张力勿漏 $M$ 反冲"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-poinsot"
     },
     {
       "id": "kc-ch1-3",
@@ -178,7 +180,8 @@
           "marginNote": "验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-poincare"
     },
     {
       "id": "kc-ch2-1",
@@ -213,7 +216,8 @@
       "linkedProblems": [
         "yau-w-25-bi",
         "yau-w-26-2"
-      ]
+      ],
+      "diagramType": "yau-images"
     },
     {
       "id": "kc-ch2-2",
@@ -245,7 +249,8 @@
           "marginNote": "波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-radiation"
     },
     {
       "id": "kc-ch2-3",
@@ -277,7 +282,8 @@
           "marginNote": "非线性电动力学能量密度 $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-multipole"
     },
     {
       "id": "kc-ch3-1",
@@ -312,7 +318,8 @@
       "linkedProblems": [
         "yau-w-23-4",
         "yau-w-25-bh"
-      ]
+      ],
+      "diagramType": "yau-partition"
     },
     {
       "id": "kc-ch3-2",
@@ -344,7 +351,8 @@
           "marginNote": "通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-quantum-gas"
     },
     {
       "id": "kc-ch3-3",
@@ -376,7 +384,8 @@
           "marginNote": "畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-ising"
     },
     {
       "id": "kc-ch4-1",
@@ -411,7 +420,8 @@
       "linkedProblems": [
         "yau-w-22-1",
         "yau-w-23-2"
-      ]
+      ],
+      "diagramType": "yau-wavepacket"
     },
     {
       "id": "kc-ch4-2",
@@ -443,7 +453,8 @@
           "marginNote": "$a_\\pm$ 同时对角化 2D 谐振子、$L_z$ 与磁场朗道能级"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-bloch"
     },
     {
       "id": "kc-ch4-3",
@@ -475,7 +486,8 @@
           "marginNote": "随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "kc-ch5-1",
@@ -510,7 +522,8 @@
       "linkedProblems": [
         "yau-w-22-3",
         "yau-w-24-hr"
-      ]
+      ],
+      "diagramType": "yau-killing"
     },
     {
       "id": "kc-ch5-2",
@@ -542,7 +555,8 @@
           "marginNote": "史瓦西三半径：$2GM$ / $3GM$ / $6GM$"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "kc-ch5-3",
@@ -574,7 +588,8 @@
           "marginNote": "蒸发寿命 $\\tau \\propto M^3$；$Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-penrose"
     },
     {
       "id": "kc-ch6-1",
@@ -609,7 +624,8 @@
       "linkedProblems": [
         "yau-w-25-on",
         "yau-w-25-mx"
-      ]
+      ],
+      "diagramType": "yau-feynman"
     },
     {
       "id": "kc-ch6-2",
@@ -641,7 +657,8 @@
           "marginNote": "费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-feynman"
     },
     {
       "id": "kc-ch6-3",
@@ -673,7 +690,8 @@
           "marginNote": "$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合"
         }
       ],
-      "linkedProblems": []
+      "linkedProblems": [],
+      "diagramType": "yau-rgflow"
     }
   ],
   "problems": [
@@ -784,7 +802,8 @@
           "pageNum": 16,
           "totalPages": 139
         }
-      ]
+      ],
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-w-25-1",
@@ -893,7 +912,8 @@
           "pageNum": 86,
           "totalPages": 139
         }
-      ]
+      ],
+      "diagramType": "yau-poincare"
     },
     {
       "id": "yau-w-25-bi",
@@ -1002,7 +1022,8 @@
           "pageNum": 54,
           "totalPages": 378
         }
-      ]
+      ],
+      "diagramType": "yau-radiation"
     },
     {
       "id": "yau-w-26-2",
@@ -1111,7 +1132,8 @@
           "pageNum": 197,
           "totalPages": 378
         }
-      ]
+      ],
+      "diagramType": "yau-multipole"
     },
     {
       "id": "yau-w-23-4",
@@ -1205,7 +1227,8 @@
           "pageNum": 7,
           "totalPages": 191
         }
-      ]
+      ],
+      "diagramType": "yau-quantum-gas"
     },
     {
       "id": "yau-w-25-bh",
@@ -1314,7 +1337,8 @@
           "pageNum": 240,
           "totalPages": 290
         }
-      ]
+      ],
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-w-22-1",
@@ -1423,7 +1447,8 @@
           "pageNum": 66,
           "totalPages": 133
         }
-      ]
+      ],
+      "diagramType": "yau-wavepacket"
     },
     {
       "id": "yau-w-23-2",
@@ -1525,7 +1550,8 @@
           "pageNum": 113,
           "totalPages": 251
         }
-      ]
+      ],
+      "diagramType": "yau-hydrogen"
     },
     {
       "id": "yau-w-22-3",
@@ -1627,7 +1653,8 @@
           "pageNum": 171,
           "totalPages": 238
         }
-      ]
+      ],
+      "diagramType": "yau-killing"
     },
     {
       "id": "yau-w-24-hr",
@@ -1736,7 +1763,8 @@
           "pageNum": 114,
           "totalPages": 191
         }
-      ]
+      ],
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-w-25-on",
@@ -1845,7 +1873,8 @@
           "pageNum": 144,
           "totalPages": 616
         }
-      ]
+      ],
+      "diagramType": "yau-rgflow"
     },
     {
       "id": "yau-w-25-mx",
@@ -1954,7 +1983,8 @@
           "pageNum": 103,
           "totalPages": 236
         }
-      ]
+      ],
+      "diagramType": "yau-feynman"
     }
   ]
 }
