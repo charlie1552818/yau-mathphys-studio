@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1465 950" width="1465" height="950">
+<rect width="1465" height="950" fill="#FAF7F0"/>
+<rect x="16" y="16" width="1433" height="918" rx="12" fill="#FFFDF9" stroke="#E2D9C8" stroke-width="1.2"/>
+<text x="44" y="50" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#1B365D">丘成桐大学生数学竞赛 · 数学物理全景图谱</text>
+<text x="44" y="72" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="12.5" fill="#64748B">严格依据官方《（Ⅵ）Syllabus on Mathematical Physics》6 大模块与 9 本指定书目构建</text>
+<line x1="44" y1="80" x2="1421" y2="80" stroke="#E7DFCE" stroke-width="1"/>
+<path d="M 434.5 514.0 C 478.4 514.0, 482.1 159.0, 526.0 159.0" fill="none" stroke="#1E40AF" stroke-width="2.2" stroke-opacity="0.72"/>
+<path d="M 731.3 159.0 C 775.7 159.0, 785.6 117.0, 830.0 117.0" fill="none" stroke="#1E40AF" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 731.3 159.0 C 775.7 159.0, 785.6 159.0, 830.0 159.0" fill="none" stroke="#1E40AF" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 731.3 159.0 C 775.7 159.0, 785.6 201.0, 830.0 201.0" fill="none" stroke="#1E40AF" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 434.5 514.0 C 478.4 514.0, 482.1 301.0, 526.0 301.0" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-opacity="0.72"/>
+<path d="M 698.5 301.0 C 757.7 301.0, 770.8 259.0, 830.0 259.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 698.5 301.0 C 757.7 301.0, 770.8 301.0, 830.0 301.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 698.5 301.0 C 757.7 301.0, 770.8 343.0, 830.0 343.0" fill="none" stroke="#0F766E" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 434.5 514.0 C 478.4 514.0, 482.1 443.0, 526.0 443.0" fill="none" stroke="#B45309" stroke-width="2.2" stroke-opacity="0.72"/>
+<path d="M 724.8 443.0 C 772.2 443.0, 782.7 401.0, 830.0 401.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 724.8 443.0 C 772.2 443.0, 782.7 443.0, 830.0 443.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 724.8 443.0 C 772.2 443.0, 782.7 485.0, 830.0 485.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 434.5 514.0 C 478.4 514.0, 482.1 585.0, 526.0 585.0" fill="none" stroke="#6D28D9" stroke-width="2.2" stroke-opacity="0.72"/>
+<path d="M 715.6 585.0 C 767.1 585.0, 778.5 543.0, 830.0 543.0" fill="none" stroke="#6D28D9" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 715.6 585.0 C 767.1 585.0, 778.5 585.0, 830.0 585.0" fill="none" stroke="#6D28D9" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 715.6 585.0 C 767.1 585.0, 778.5 627.0, 830.0 627.0" fill="none" stroke="#6D28D9" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 434.5 514.0 C 478.4 514.0, 482.1 727.0, 526.0 727.0" fill="none" stroke="#BE123C" stroke-width="2.2" stroke-opacity="0.72"/>
+<path d="M 723.4 727.0 C 771.4 727.0, 782.0 685.0, 830.0 685.0" fill="none" stroke="#BE123C" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 723.4 727.0 C 771.4 727.0, 782.0 727.0, 830.0 727.0" fill="none" stroke="#BE123C" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 723.4 727.0 C 771.4 727.0, 782.0 769.0, 830.0 769.0" fill="none" stroke="#BE123C" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 434.5 514.0 C 478.4 514.0, 482.1 869.0, 526.0 869.0" fill="none" stroke="#0369A1" stroke-width="2.2" stroke-opacity="0.72"/>
+<path d="M 740.5 869.0 C 780.8 869.0, 789.7 827.0, 830.0 827.0" fill="none" stroke="#0369A1" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 740.5 869.0 C 780.8 869.0, 789.7 869.0, 830.0 869.0" fill="none" stroke="#0369A1" stroke-width="1.4" stroke-opacity="0.48"/>
+<path d="M 740.5 869.0 C 780.8 869.0, 789.7 911.0, 830.0 911.0" fill="none" stroke="#0369A1" stroke-width="1.4" stroke-opacity="0.48"/>
+<rect x="46" y="483.0" width="388.5" height="62" rx="12" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
+<text x="240.2" y="520.0" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">丘成桐大学生数学竞赛 · 数学物理全景图谱</text>
+<rect x="526" y="139.0" width="205.3" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
+<text x="541" y="164.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">1. Classical Mechanics</text>
+<rect x="830" y="100.0" width="464.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="117.0" r="3.2" fill="#1E40AF"/>
+<text x="851" y="121.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Principle of Least Action, Euler-Lagrange &amp; Noether Theorem</text>
+<rect x="830" y="142.0" width="458.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="159.0" r="3.2" fill="#1E40AF"/>
+<text x="851" y="163.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Kepler Problem, Central Force &amp; Rigid Body Euler Equations</text>
+<rect x="830" y="184.0" width="456.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="201.0" r="3.2" fill="#1E40AF"/>
+<text x="851" y="205.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hamiltonian, Poisson Brackets, Liouville &amp; Hamilton-Jacobi</text>
+<rect x="526" y="281.0" width="172.5" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
+<text x="541" y="306.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">2. Electrodynamics</text>
+<rect x="830" y="242.0" width="536.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="259.0" r="3.2" fill="#0F766E"/>
+<text x="851" y="263.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Electrostatics/Magnetostatics, Fields in Matter &amp; Boundary Conditions</text>
+<rect x="830" y="284.0" width="492.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="301.0" r="3.2" fill="#0F766E"/>
+<text x="851" y="305.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Method of Images, Separation of Variables &amp; Multipole Expansion</text>
+<rect x="830" y="326.0" width="458.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="343.0" r="3.2" fill="#0F766E"/>
+<text x="851" y="347.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Maxwell Equations, Conservation Laws, EM Waves &amp; Radiation</text>
+<rect x="526" y="423.0" width="198.8" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7"/>
+<text x="541" y="448.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">3. Thermo &amp; Stat Phys</text>
+<rect x="830" y="384.0" width="573.8" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="401.0" r="3.2" fill="#B45309"/>
+<text x="851" y="405.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Laws of Thermodynamics, Potentials, Phase Transitions &amp; Clausius-Clapeyron</text>
+<rect x="830" y="426.0" width="418.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="443.0" r="3.2" fill="#B45309"/>
+<text x="851" y="447.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Microcanonical, Canonical &amp; Grand-Canonical Ensembles</text>
+<rect x="830" y="468.0" width="401.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="485.0" r="3.2" fill="#B45309"/>
+<text x="851" y="489.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Boltzmann/Bose/Fermi Gases, Photons, Phonons &amp; BEC</text>
+<rect x="526" y="565.0" width="189.6" height="40" rx="9" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.7"/>
+<text x="541" y="590.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#6D28D9">4. Quantum Mechanics</text>
+<rect x="830" y="526.0" width="493.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="543.0" r="3.2" fill="#6D28D9"/>
+<text x="851" y="547.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hilbert Space, Schrodinger/Heisenberg Pictures &amp; Density Matrix</text>
+<rect x="830" y="568.0" width="486.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="585.0" r="3.2" fill="#6D28D9"/>
+<text x="851" y="589.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Harmonic Oscillator, Hydrogen Atom, Potential Wells &amp; Symmetry</text>
+<rect x="830" y="610.0" width="544.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="627.0" r="3.2" fill="#6D28D9"/>
+<text x="851" y="631.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Angular Momentum, Spin, Identical Particles, Perturbation &amp; Scattering</text>
+<rect x="526" y="707.0" width="197.4" height="40" rx="9" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.7"/>
+<text x="541" y="732.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#BE123C">5. General Relativity</text>
+<rect x="830" y="668.0" width="492.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="685.0" r="3.2" fill="#BE123C"/>
+<text x="851" y="689.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Manifolds, Tensors, Differential Forms, Connections &amp; Curvature</text>
+<rect x="830" y="710.0" width="508.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="727.0" r="3.2" fill="#BE123C"/>
+<text x="851" y="731.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Geodesics, Tetrads, Lie Derivatives, Isometries &amp; Killing Vectors</text>
+<rect x="830" y="752.0" width="548.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="769.0" r="3.2" fill="#BE123C"/>
+<text x="851" y="773.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Einstein-Hilbert Action, Schwarzschild/Kerr, dS/AdS &amp; Causal Structure</text>
+<rect x="526" y="849.0" width="214.5" height="40" rx="9" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.7"/>
+<text x="541" y="874.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0369A1">6. Quantum Field Theory</text>
+<rect x="830" y="810.0" width="516.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="827.0" r="3.2" fill="#0369A1"/>
+<text x="851" y="831.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Classical Field Theory, Noether Current, Canonical &amp; Path Integral</text>
+<rect x="830" y="852.0" width="396.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="869.0" r="3.2" fill="#0369A1"/>
+<text x="851" y="873.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Poincare Representations, Spinors &amp; Dirac Equation</text>
+<rect x="830" y="894.0" width="507.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<circle cx="841" cy="911.0" r="3.2" fill="#0369A1"/>
+<text x="851" y="915.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">LSZ Reduction, Wick Theorem, Feynman Rules, Optical Theorem &amp; RG</text>
+</svg>
