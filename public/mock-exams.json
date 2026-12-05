@@ -427,7 +427,7 @@
           "totalPages": 139
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-wr-2026-q2",
@@ -484,7 +484,7 @@
           "totalPages": 378
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-radiation"
     },
     {
       "id": "yau-wr-2026-q3",
@@ -541,7 +541,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-wavepacket"
     },
     {
       "id": "yau-wr-2026-q4",
@@ -704,7 +704,7 @@
           "totalPages": 290
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-killing"
     },
     {
       "id": "yau-wr-2025-q1",
@@ -761,7 +761,7 @@
           "totalPages": 139
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-poincare"
     },
     {
       "id": "yau-wr-2025-q2",
@@ -818,7 +818,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-radiation"
     },
     {
       "id": "yau-wr-2025-q3",
@@ -875,7 +875,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-hydrogen"
     },
     {
       "id": "yau-wr-2025-q4",
@@ -924,7 +924,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-wr-2025-q5",
@@ -981,7 +981,7 @@
           "totalPages": 1055
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-wr-2025-q6",
@@ -1038,7 +1038,7 @@
           "totalPages": 1055
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-wr-2024-q1",
@@ -1095,7 +1095,7 @@
           "totalPages": 139
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-wr-2024-q2",
@@ -1152,7 +1152,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-wr-2024-q3",
@@ -1209,7 +1209,7 @@
           "totalPages": 307
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-images"
     },
     {
       "id": "yau-wr-2024-q4",
@@ -1258,7 +1258,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-wr-2024-q5",
@@ -1315,7 +1315,7 @@
           "totalPages": 290
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-killing"
     },
     {
       "id": "yau-wr-2024-q6",
@@ -1429,7 +1429,7 @@
           "totalPages": 139
         }
       ],
-      "diagramType": "yau-poinsot"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-wr-2023-q2",
@@ -1486,7 +1486,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-wr-2023-q3",
@@ -1543,7 +1543,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-images"
     },
     {
       "id": "yau-wr-2023-q4",
@@ -1592,7 +1592,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-quantum-gas"
     },
     {
       "id": "yau-wr-2023-q5",
@@ -1763,7 +1763,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-wavepacket"
     },
     {
       "id": "yau-wr-2022-q2",
@@ -1820,7 +1820,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-wr-2022-q3",
@@ -2105,7 +2105,7 @@
           "totalPages": 378
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-radiation"
     },
     {
       "id": "yau-fin-ind-2025-q2",
@@ -2154,7 +2154,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-fin-ind-2025-q3",
@@ -2268,7 +2268,7 @@
           "totalPages": 238
         }
       ],
-      "diagramType": "yau-minkowski"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-fin-ind-2024-q1",
@@ -2325,7 +2325,7 @@
           "totalPages": 310
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-fin-ind-2024-q2",
@@ -2374,7 +2374,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-fin-ind-2024-q3",
@@ -2431,7 +2431,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-fin-ind-2024-q4",
@@ -2488,7 +2488,7 @@
           "totalPages": 139
         }
       ],
-      "diagramType": "yau-bloch"
+      "diagramType": "yau-poinsot"
     },
     {
       "id": "yau-fin-ind-2023-q1",
@@ -2602,7 +2602,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-fin-ind-2023-q3",
@@ -2659,7 +2659,7 @@
           "totalPages": 155
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-fin-ind-2023-q4",
@@ -2773,7 +2773,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-fin-ind-2022-q2",
@@ -2887,7 +2887,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-minkowski"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-fin-ov-2025-q1",
@@ -2936,7 +2936,7 @@
           "totalPages": 378
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-images"
     },
     {
       "id": "yau-fin-ov-2025-q2",
@@ -2985,7 +2985,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-fin-ov-2024-q1",
@@ -3034,7 +3034,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-partition"
     },
     {
       "id": "yau-fin-ov-2024-q2",
@@ -3091,7 +3091,7 @@
           "totalPages": 192
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-fin-ov-2023-q1",
@@ -3140,7 +3140,7 @@
           "totalPages": 616
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-fin-ov-2023-q2",
@@ -3254,7 +3254,7 @@
           "totalPages": 290
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-penrose"
     },
     {
       "id": "yau-fin-ov-2022-q2",
@@ -3311,7 +3311,7 @@
           "totalPages": 616
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-fin-team-2025-q1",
@@ -3425,7 +3425,7 @@
           "totalPages": 290
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-partition"
     },
     {
       "id": "yau-fin-team-2025-q3",
@@ -3482,7 +3482,7 @@
           "totalPages": 310
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-fin-team-2024-q1",
@@ -3539,7 +3539,7 @@
           "totalPages": 310
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-hydrogen"
     },
     {
       "id": "yau-fin-team-2024-q2",
@@ -3596,7 +3596,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-fin-team-2024-q3",
@@ -3653,7 +3653,7 @@
           "totalPages": 238
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-penrose"
     },
     {
       "id": "yau-fin-team-2023-q1",
@@ -3710,7 +3710,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-quantum-gas"
     },
     {
       "id": "yau-fin-team-2023-q2",
@@ -3759,7 +3759,7 @@
           "totalPages": 310
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-wavepacket"
     },
     {
       "id": "yau-fin-team-2023-q3",
@@ -3816,7 +3816,7 @@
           "totalPages": 616
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-drill-ch1-q1",
@@ -3960,7 +3960,7 @@
           "totalPages": 665
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-poincare"
     },
     {
       "id": "yau-drill-ch1-q3",
@@ -4024,7 +4024,7 @@
           "totalPages": 665
         }
       ],
-      "diagramType": "yau-hydrogen"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-drill-ch1-q4",
@@ -4312,7 +4312,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-hydrogen"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-drill-ch1-q8",
@@ -4384,7 +4384,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-hydrogen"
+      "diagramType": "yau-kepler"
     },
     {
       "id": "yau-drill-ch1-q9",
@@ -4600,7 +4600,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-minkowski"
+      "diagramType": "yau-images"
     },
     {
       "id": "yau-drill-ch2-q2",
@@ -4744,7 +4744,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-minkowski"
+      "diagramType": "yau-images"
     },
     {
       "id": "yau-drill-ch2-q4",
@@ -4888,7 +4888,7 @@
           "totalPages": 665
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-radiation"
     },
     {
       "id": "yau-drill-ch2-q6",
@@ -5296,7 +5296,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-partition"
     },
     {
       "id": "yau-drill-ch3-q2",
@@ -5360,7 +5360,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-multipole"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-drill-ch3-q3",
@@ -5424,7 +5424,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-quantum-gas"
     },
     {
       "id": "yau-drill-ch3-q4",
@@ -5488,7 +5488,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-wavepacket"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-drill-ch3-q5",
@@ -5552,7 +5552,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-drill-ch3-q6",
@@ -5680,7 +5680,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-ising"
     },
     {
       "id": "yau-drill-ch3-q8",
@@ -5880,7 +5880,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-partition"
     },
     {
       "id": "yau-drill-ch4-q1",
@@ -6136,7 +6136,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-drill-ch4-q5",
@@ -6264,7 +6264,7 @@
           "totalPages": 665
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-drill-ch4-q7",
@@ -6328,7 +6328,7 @@
           "totalPages": 665
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-wavepacket"
     },
     {
       "id": "yau-drill-ch4-q8",
@@ -6456,7 +6456,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-perturbation"
     },
     {
       "id": "yau-drill-ch4-q10",
@@ -6728,7 +6728,7 @@
           "totalPages": 1055
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-drill-ch5-q4",
@@ -6928,7 +6928,7 @@
           "totalPages": 251
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-drill-ch5-q7",
@@ -6992,7 +6992,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-drill-ch5-q8",
@@ -7064,7 +7064,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-hydrogen"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-drill-ch5-q9",
@@ -7136,7 +7136,7 @@
           "totalPages": 236
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-schwarzschild"
     },
     {
       "id": "yau-drill-ch5-q10",
@@ -7264,7 +7264,7 @@
           "totalPages": 191
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-drill-ch6-q2",
@@ -7472,7 +7472,7 @@
           "totalPages": 133
         }
       ],
-      "diagramType": "yau-bloch"
+      "diagramType": "yau-feynman"
     },
     {
       "id": "yau-drill-ch6-q5",
@@ -7880,7 +7880,7 @@
           "totalPages": 139
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-feynman"
     }
   ]
 }
