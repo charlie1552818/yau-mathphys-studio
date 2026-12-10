@@ -105,7 +105,7 @@ export const STUDY_INDEX: StudyIndex = {
       "syllabusScope": "经典场诺特流、标量/电磁场库仑规范正则量子化、Dirac 旋量、路径积分/Wick/LSZ、O(N) SSB 与 Goldstone",
       "pptSource": "tong-qft.pdf",
       "recommendedExercises": "2025 Finals Team P1 + 2025 Ind P3 + 2024 Team P2",
-      "summary": "大纲指定 Peskin & Weinberg；总决赛压轴核心，重点抓 O(N) 基本/伴随表示破缺、低能非线性 σ 模型与横向投影库仑规范量子化。"
+      "summary": "大纲指定 Peskin & Weinberg；总决赛压轴核心，重点抓 $O(N)$ 基本/伴随表示破缺、低能非线性 $\\sigma$ 模型与横向投影库仑规范量子化。"
     }
   ],
   "cardIndex": [
@@ -152,10 +152,10 @@ export const STUDY_INDEX: StudyIndex = {
     {
       "id": "kc-ch2-3",
       "chapterId": "ch2",
-      "title": "协变场强 F_μν、d 维 Maxwell、Born-Infeld 与高斯环绕数",
+      "title": "协变场强 $F_{\\mu\\nu}$、$d$ 维 Maxwell、Born-Infeld 与高斯环绕数",
       "syllabusTag": "Module 2 · 协变与前沿拓展",
       "anchorCount": 1,
-      "searchText": "协变场强 F_μν、d 维 Maxwell、Born-Infeld 与高斯环绕数 Module 2 · 协变与前沿拓展 两项独立洛伦兹不变量：$F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2-E^2/c^2)$ 与 $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$ $d$ 维无质量光子自由偏振数为 $d-2$（$d=2$ 无传播光子，$d=4$ 具电磁对偶与 $T^\\mu_{\\;\\mu}=0$） Born-Infeld（2025"
+      "searchText": "协变场强 $F_{\\mu\\nu}$、$d$ 维 Maxwell、Born-Infeld 与高斯环绕数 Module 2 · 协变与前沿拓展 两项独立洛伦兹不变量：$F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2-E^2/c^2)$ 与 $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$ $d$ 维无质量光子自由偏振数为 $d-2$（$d=2$ 无传播光子，$d=4$ 具电磁对偶与 $T^\\mu_{\\;\\mu}=0$） Born-I"
     },
     {
       "id": "kc-ch3-1",
@@ -184,18 +184,18 @@ export const STUDY_INDEX: StudyIndex = {
     {
       "id": "kc-ch4-1",
       "chapterId": "ch4",
-      "title": "Wigner 对称定理、反幺正时间反演 Θ 与 Kramers 简并",
+      "title": "Wigner 对称定理、反幺正时间反演 $\\Theta$ 与 Kramers 简并",
       "syllabusTag": "Module 4 · 对称与时间反演",
       "anchorCount": 1,
-      "searchText": "Wigner 对称定理、反幺正时间反演 Θ 与 Kramers 简并 Module 4 · 对称与时间反演 若 $\\Theta$ 幺正则推出 $\\Theta H\\Theta^{-1}=-H$ 致能谱无下界，故 $\\Theta$ 必反幺正（$\\Theta i=-i\\Theta$，2022 P1） 给定 $\\Theta|x\\rangle=|x\\rangle$，反线性展开证 $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$，1D 非简并束缚态可取纯实函数 半整数自旋 $\\Theta^2"
+      "searchText": "Wigner 对称定理、反幺正时间反演 $\\Theta$ 与 Kramers 简并 Module 4 · 对称与时间反演 若 $\\Theta$ 幺正则推出 $\\Theta H\\Theta^{-1}=-H$ 致能谱无下界，故 $\\Theta$ 必反幺正（$\\Theta i=-i\\Theta$，2022 P1） 给定 $\\Theta|x\\rangle=|x\\rangle$，反线性展开证 $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$，1D 非简并束缚态可取纯实函数 半整数自旋 $\\"
     },
     {
       "id": "kc-ch4-2",
       "chapterId": "ch4",
-      "title": "2D 谐振子手性对角化、SU(2) 对称、朗道能级与 Berry 相",
+      "title": "2D 谐振子手性对角化、$SU(2)$ 对称、朗道能级与 Berry 相",
       "syllabusTag": "Module 4 · 谐振子与磁场",
       "anchorCount": 1,
-      "searchText": "2D 谐振子手性对角化、SU(2) 对称、朗道能级与 Berry 相 Module 4 · 谐振子与磁场 2D 各向同性谐振子（2023 P2）：手性算符 $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ 同时对角化 $H$ 与 $L_z$，简并度 $N+1$ 垂直磁场力学动量 $[\\pi_x,\\pi_y]=i\\hbar qB$ 直接给出朗道能级 $\\hbar\\omega_c(n+\\frac{1}{2})$ 与单位面积简并度 $\\frac{|qB|}{2\\pi\\hbar}$ 参"
+      "searchText": "2D 谐振子手性对角化、$SU(2)$ 对称、朗道能级与 Berry 相 Module 4 · 谐振子与磁场 2D 各向同性谐振子（2023 P2）：手性算符 $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ 同时对角化 $H$ 与 $L_z$，简并度 $N+1$ 垂直磁场力学动量 $[\\pi_x,\\pi_y]=i\\hbar qB$ 直接给出朗道能级 $\\hbar\\omega_c(n+\\frac{1}{2})$ 与单位面积简并度 $\\frac{|qB|}{2\\pi\\hbar}$"
     },
     {
       "id": "kc-ch4-3",
@@ -232,26 +232,26 @@ export const STUDY_INDEX: StudyIndex = {
     {
       "id": "kc-ch6-1",
       "chapterId": "ch6",
-      "title": "诺特流、标量场微因果性、库仑规范横向 δ^⊥ 与 Klein 佯谬",
+      "title": "诺特流、标量场微因果性、库仑规范横向 $\\delta^\\perp$ 与 Klein 佯谬",
       "syllabusTag": "Module 6 · 自由场与规范量子化",
       "anchorCount": 1,
-      "searchText": "诺特流、标量场微因果性、库仑规范横向 δ^⊥ 与 Klein 佯谬 Module 6 · 自由场与规范量子化 实标量场 $[\\phi(\\mathbf{x},t),\\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$ 保证类空间隔微因果性 $[\\phi(x),\\phi(y)]=0$ 库仑规范 $\\nabla\\cdot\\mathbf{A}=0$（2025 Ind P3）：高斯定律消 $A_0$，必须用横向 $\\delta_{ij}^\\perp$ "
+      "searchText": "诺特流、标量场微因果性、库仑规范横向 $\\delta^\\perp$ 与 Klein 佯谬 Module 6 · 自由场与规范量子化 实标量场 $[\\phi(\\mathbf{x},t),\\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$ 保证类空间隔微因果性 $[\\phi(x),\\phi(y)]=0$ 库仑规范 $\\nabla\\cdot\\mathbf{A}=0$（2025 Ind P3）：高斯定律消 $A_0$，必须用横向 $\\delta_{"
     },
     {
       "id": "kc-ch6-2",
       "chapterId": "ch6",
-      "title": "狄拉克反对易量子化、γ 矩阵迹、Wick 定理与 LSZ 约化",
+      "title": "狄拉克反对易量子化、$\\gamma$ 矩阵迹、Wick 定理与 LSZ 约化",
       "syllabusTag": "Module 6 · 旋量与费曼图",
       "anchorCount": 1,
-      "searchText": "狄拉克反对易量子化、γ 矩阵迹、Wick 定理与 LSZ 约化 Module 6 · 旋量与费曼图 克利福德代数 $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}\\mathbf{1}_4$，$\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu)=4\\eta^{\\mu\\nu}$，奇数个 $\\gamma$ 矩阵迹恒为零 旋量场必须反对易量子化以保证哈密顿量正定（泡利不相容）；每条费米子闭环乘 $(-1)$ 费曼传播子 $\\tilde D_F(p)=\\frac{"
+      "searchText": "狄拉克反对易量子化、$\\gamma$ 矩阵迹、Wick 定理与 LSZ 约化 Module 6 · 旋量与费曼图 克利福德代数 $\\{\\gamma^\\mu,\\gamma^\\nu\\}=2\\eta^{\\mu\\nu}\\mathbf{1}_4$，$\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu)=4\\eta^{\\mu\\nu}$，奇数个 $\\gamma$ 矩阵迹恒为零 旋量场必须反对易量子化以保证哈密顿量正定（泡利不相容）；每条费米子闭环乘 $(-1)$ 费曼传播子 $\\tilde D_F(p)"
     },
     {
       "id": "kc-ch6-3",
       "chapterId": "ch6",
-      "title": "连通泛函 W[J]、O(N) 基本/伴随自发破缺与非线性 σ 模型",
+      "title": "连通泛函 W[J]、$O(N)$ 基本/伴随自发破缺与非线性 $\\sigma$ 模型",
       "syllabusTag": "Module 6 · 路径积分与 SSB",
       "anchorCount": 1,
-      "searchText": "连通泛函 W[J]、O(N) 基本/伴随自发破缺与非线性 σ 模型 Module 6 · 路径积分与 SSB 路径积分：$Z[J]=e^{iW[J]}$，$W[J]=-i\\ln Z[J]$ 生成连通图，勒让德变换 $\\Gamma[\\phi_{\\text{cl}}]$ 生成 1PI 顶角 $O(N)$ 基本表示破缺到 $O(N-1)$（2025 Team P1）：真空流形 $S^{N-1}$，$N-1$ 个无质量 Goldstone + 1 个重 Higgs 低能冻结径向模得 $G/H$ 非线性 $\\sigma$ 模"
+      "searchText": "连通泛函 W[J]、$O(N)$ 基本/伴随自发破缺与非线性 $\\sigma$ 模型 Module 6 · 路径积分与 SSB 路径积分：$Z[J]=e^{iW[J]}$，$W[J]=-i\\ln Z[J]$ 生成连通图，勒让德变换 $\\Gamma[\\phi_{\\text{cl}}]$ 生成 1PI 顶角 $O(N)$ 基本表示破缺到 $O(N-1)$（2025 Team P1）：真空流形 $S^{N-1}$，$N-1$ 个无质量 Goldstone + 1 个重 Higgs 低能冻结径向模得 $G/H$ 非线性 $"
     }
   ],
   "problemIndex": [

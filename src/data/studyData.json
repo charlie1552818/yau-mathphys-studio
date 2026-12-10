@@ -77,7 +77,7 @@
       "syllabusScope": "经典场诺特流、标量/电磁场库仑规范正则量子化、Dirac 旋量、路径积分/Wick/LSZ、O(N) SSB 与 Goldstone",
       "pptSource": "tong-qft.pdf",
       "recommendedExercises": "2025 Finals Team P1 + 2025 Ind P3 + 2024 Team P2",
-      "summary": "大纲指定 Peskin & Weinberg；总决赛压轴核心，重点抓 O(N) 基本/伴随表示破缺、低能非线性 σ 模型与横向投影库仑规范量子化。"
+      "summary": "大纲指定 Peskin & Weinberg；总决赛压轴核心，重点抓 $O(N)$ 基本/伴随表示破缺、低能非线性 $\\sigma$ 模型与横向投影库仑规范量子化。"
     }
   ],
   "knowledgeCards": [
@@ -107,7 +107,7 @@
           "page": "P14/192",
           "searchPrefix": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学",
           "fullText": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
-          "highlight": "Noether & Jacobi Integral",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
           "marginNote": "非定常约束 $H = T_2 - T_0 + V \\ne E$"
         }
       ],
@@ -143,7 +143,7 @@
           "page": "P102/665",
           "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. ",
           "fullText": "From H. Goldstein, *Classical Mechanics* (Ch. 3 & Ch. 5): In the Kepler problem $V(r) = -k/r$, besides energy $E$ and angular momentum $\\mathbf{L}$, the **Laplace-Runge-Lenz vector** $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$ is strictly conserved, generating the hidden $SO(4)$ symmetry of bound orbits. For a force-free rigid body in principal axes ($I_1 < I_2 < I_3$), **Euler's equations** $I_1\\dot\\omega_1 - (I_2-I_3)\\omega_2\\omega_3 = 0$ (and cyclic permutations) imply that rotation about the intermediate axis $I_2$ is linearly unstable.",
-          "highlight": "LRL Vector & Euler Equations",
+          "highlight": "In the Kepler problem $V(r) = -k/r$,",
           "marginNote": "中间主轴 $I_2$ 不稳定；算张力勿漏 $M$ 反冲"
         }
       ],
@@ -176,7 +176,7 @@
           "page": "P388/665",
           "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. ",
           "fullText": "From H. Goldstein, *Classical Mechanics* (Ch. 9–10): A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$, which automatically preserves phase-space volume (Liouville's theorem). Choosing a Type-2 generating function $S(q,P,t)$ that yields $K \\equiv 0$ reduces the dynamics to the **Hamilton-Jacobi equation** $\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$.",
-          "highlight": "Poisson Brackets & HJ",
+          "highlight": "A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$,",
           "marginNote": "验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$"
         }
       ],
@@ -209,7 +209,7 @@
           "page": "P124/623",
           "searchPrefix": "From D. J. Griffiths, Introduction to Electr",
           "fullText": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
-          "highlight": "Method of Images & Paraxial Field",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
           "marginNote": "近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$"
         }
       ],
@@ -245,7 +245,7 @@
           "page": "P356/623",
           "searchPrefix": "From D. J. Griffiths, Introduction to Electr",
           "fullText": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
-          "highlight": "Gauge & Larmor Radiation",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
           "marginNote": "波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$"
         }
       ],
@@ -256,7 +256,7 @@
       "id": "kc-ch2-3",
       "chapterId": "ch2",
       "syllabusTag": "Module 2 · 协变与前沿拓展",
-      "title": "协变场强 F_μν、d 维 Maxwell、Born-Infeld 与高斯环绕数",
+      "title": "协变场强 $F_{\\mu\\nu}$、$d$ 维 Maxwell、Born-Infeld 与高斯环绕数",
       "pptPriority": {
         "source": "tong-electromagnetism.pdf",
         "points": [
@@ -278,7 +278,7 @@
           "page": "P228/307",
           "searchPrefix": "From R. Fitzpatrick, Classical Electromagnet",
           "fullText": "From R. Fitzpatrick, *Classical Electromagnetism* (Ch. 10): The antisymmetric field strength tensor $F_{\\mu\\nu} = \\partial_\\mu A_\\nu - \\partial_\\nu A_\\mu$ gives the free-field Lagrangian $\\mathcal{L} = -\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ and two Lorentz invariants $F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2 - E^2/c^2)$ and $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$. In $d$ spacetime dimensions, Gauss's law and gauge invariance leave $d-2$ physical transverse photon polarizations. In nonlinear electrodynamics (Born-Infeld), energy density follows the Legendre transform $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$.",
-          "highlight": "Field Tensor F_munu",
+          "highlight": "In $d$ spacetime dimensions, Gauss's law and gauge invariance leave $d-2$ physical transverse photon polarizations.",
           "marginNote": "非线性电动力学能量密度 $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$"
         }
       ],
@@ -311,7 +311,7 @@
           "page": "P82/191",
           "searchPrefix": "From D. Tong, Statistical Physics (Ch. 1 & C",
           "fullText": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
-          "highlight": "Maxwell Relations & Fluctuations",
+          "highlight": "From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$,",
           "marginNote": "广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$"
         }
       ],
@@ -347,7 +347,7 @@
           "page": "P98/191",
           "searchPrefix": "From D. Tong, Statistical Physics (Ch. 3): F",
           "fullText": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
-          "highlight": "Quantum Gases & BEC",
+          "highlight": "Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$.",
           "marginNote": "通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2"
         }
       ],
@@ -380,7 +380,7 @@
           "page": "P144/191",
           "searchPrefix": "From D. Tong, Statistical Physics (Ch. 4): S",
           "fullText": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
-          "highlight": "Ising & Landau Theory",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
           "marginNote": "畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变"
         }
       ],
@@ -391,7 +391,7 @@
       "id": "kc-ch4-1",
       "chapterId": "ch4",
       "syllabusTag": "Module 4 · 对称与时间反演",
-      "title": "Wigner 对称定理、反幺正时间反演 Θ 与 Kramers 简并",
+      "title": "Wigner 对称定理、反幺正时间反演 $\\Theta$ 与 Kramers 简并",
       "pptPriority": {
         "source": "tong-quantum-mechanics.pdf",
         "points": [
@@ -413,7 +413,7 @@
           "page": "P108/310",
           "searchPrefix": "From J. Binney & D. Skinner, The Physics of ",
           "fullText": "From J. Binney & D. Skinner, *The Physics of Quantum Mechanics* (Ch. 4): By Wigner's theorem, symmetry operators are unitary or anti-unitary. Time reversal $\\Theta$ satisfies $\\Theta e^{-iHt/\\hbar} = e^{+iHt/\\hbar}\\Theta$; requiring energy to stay bounded below forces $\\Theta$ to be **anti-unitary** ($\\Theta i = -i\\Theta$, so $\\Theta H\\Theta^{-1} = +H$). With $\\Theta|x\\rangle = |x\\rangle$, position wavefunctions transform as $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$. For half-integer spin, $\\Theta^2 = -1$ guarantees **Kramers degeneracy** ($\\langle\\Theta\\psi|\\psi\\rangle = 0$).",
-          "highlight": "Time Reversal & Kramers",
+          "highlight": "By Wigner's theorem, symmetry operators are unitary or anti-unitary.",
           "marginNote": "反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$"
         }
       ],
@@ -427,7 +427,7 @@
       "id": "kc-ch4-2",
       "chapterId": "ch4",
       "syllabusTag": "Module 4 · 谐振子与磁场",
-      "title": "2D 谐振子手性对角化、SU(2) 对称、朗道能级与 Berry 相",
+      "title": "2D 谐振子手性对角化、$SU(2)$ 对称、朗道能级与 Berry 相",
       "pptPriority": {
         "source": "tong-topics-qm.pdf",
         "points": [
@@ -449,7 +449,7 @@
           "page": "P186/310",
           "searchPrefix": "From Binney & Skinner, Quantum Mechanics & T",
           "fullText": "From Binney & Skinner, *Quantum Mechanics* & Tong *Topics in QM*: Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$, exposing its $SU(2)$ symmetry and $N+1$ degeneracy. In a uniform magnetic field, gauge-invariant mechanical momenta satisfy $[\\pi_x, \\pi_y] = i\\hbar qB$, yielding **Landau levels** $E_n = \\hbar\\omega_c(n+1/2)$ with degeneracy $\\frac{|qB|}{2\\pi\\hbar}$ per unit area.",
-          "highlight": "Landau Levels & Berry Phase",
+          "highlight": "Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$,",
           "marginNote": "$a_\\pm$ 同时对角化 2D 谐振子、$L_z$ 与磁场朗道能级"
         }
       ],
@@ -482,7 +482,7 @@
           "page": "P248/310",
           "searchPrefix": "From Binney & Skinner, Quantum Mechanics (Ch",
           "fullText": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
-          "highlight": "Born & Optical Theorem",
+          "highlight": "In time-independent perturbation theory,",
           "marginNote": "随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算"
         }
       ],
@@ -515,7 +515,7 @@
           "page": "P84/238",
           "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
           "fullText": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
-          "highlight": "Killing Vectors & Curvature",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
           "marginNote": "测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$"
         }
       ],
@@ -551,7 +551,7 @@
           "page": "P158/238",
           "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
           "fullText": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
-          "highlight": "Schwarzschild & ISCO",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
           "marginNote": "史瓦西三半径：$2GM$ / $3GM$ / $6GM$"
         }
       ],
@@ -584,7 +584,7 @@
           "page": "P720/1055",
           "searchPrefix": "From Matthias Blau, Lecture Notes on General",
           "fullText": "From Matthias Blau, *Lecture Notes on General Relativity* (2025): Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$, yielding black-hole evaporation lifetime $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$. In spatially flat FLRW cosmology with $p = w\\rho$, the scale factor evolves as $a(t)\\propto t^{\\frac{2}{3(1+w)}}$ ($t^{1/2}$ radiation, $t^{2/3}$ dust, $e^{Ht}$ for $w=-1$).",
-          "highlight": "Hawking Evaporation & FLRW",
+          "highlight": "Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$,",
           "marginNote": "蒸发寿命 $\\tau \\propto M^3$；$Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$"
         }
       ],
@@ -595,7 +595,7 @@
       "id": "kc-ch6-1",
       "chapterId": "ch6",
       "syllabusTag": "Module 6 · 自由场与规范量子化",
-      "title": "诺特流、标量场微因果性、库仑规范横向 δ^⊥ 与 Klein 佯谬",
+      "title": "诺特流、标量场微因果性、库仑规范横向 $\\delta^\\perp$ 与 Klein 佯谬",
       "pptPriority": {
         "source": "tong-qft.pdf",
         "points": [
@@ -617,7 +617,7 @@
           "page": "P48/616",
           "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C",
           "fullText": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
-          "highlight": "Canonical & Coulomb Gauge",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
           "marginNote": "库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$"
         }
       ],
@@ -631,7 +631,7 @@
       "id": "kc-ch6-2",
       "chapterId": "ch6",
       "syllabusTag": "Module 6 · 旋量与费曼图",
-      "title": "狄拉克反对易量子化、γ 矩阵迹、Wick 定理与 LSZ 约化",
+      "title": "狄拉克反对易量子化、$\\gamma$ 矩阵迹、Wick 定理与 LSZ 约化",
       "pptPriority": {
         "source": "tong-qft.pdf",
         "points": [
@@ -653,7 +653,7 @@
           "page": "P164/335",
           "searchPrefix": "From Sidney Coleman, Lectures on Quantum Fie",
           "fullText": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
-          "highlight": "Dirac, Wick & LSZ",
+          "highlight": "Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion.",
           "marginNote": "费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$"
         }
       ],
@@ -664,7 +664,7 @@
       "id": "kc-ch6-3",
       "chapterId": "ch6",
       "syllabusTag": "Module 6 · 路径积分与 SSB",
-      "title": "连通泛函 W[J]、O(N) 基本/伴随自发破缺与非线性 σ 模型",
+      "title": "连通泛函 W[J]、$O(N)$ 基本/伴随自发破缺与非线性 $\\sigma$ 模型",
       "pptPriority": {
         "source": "tong-qft.pdf",
         "points": [
@@ -686,7 +686,7 @@
           "page": "P198/616",
           "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C",
           "fullText": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
-          "highlight": "O(N) SSB & Goldstone",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
           "marginNote": "$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合"
         }
       ],
