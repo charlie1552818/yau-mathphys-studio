@@ -2,8 +2,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1591 620" width="1591" height="620">
 <rect width="1591" height="620" fill="#FAF7F0"/>
 <rect x="16" y="16" width="1559" height="588" rx="12" fill="#FFFDF9" stroke="#E2D9C8" stroke-width="1.2"/>
-<text x="44" y="50" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#1B365D">Module 3 · Thermodynamics &amp; Statistical Physics</text>
-<text x="44" y="72" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="12.5" fill="#64748B">Official Ref: Mehran Kardar (MIT 8.333 OCW Full Pack) | Open Ref: David Tong (Stat Phys)</text>
+<text x="44" y="50" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#1B365D">Module 3 · Thermodynamics &amp; Statistical Physics</text>
+<text x="44" y="72" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.5" fill="#64748B">Official Ref: Mehran Kardar (MIT 8.333 OCW Full Pack) | Open Ref: David Tong (Stat Phys)</text>
 <line x1="44" y1="80" x2="1547" y2="80" stroke="#E7DFCE" stroke-width="1"/>
 <path d="M 548.1 301.0 C 592.2 301.0, 595.9 159.0, 640.0 159.0" fill="none" stroke="#1E40AF" stroke-width="2.2" stroke-opacity="0.72"/>
 <path d="M 853.1 159.0 C 893.6 159.0, 902.6 117.0, 943.0 117.0" fill="none" stroke="#1E40AF" stroke-width="1.4" stroke-opacity="0.48"/>
@@ -18,38 +18,38 @@
 <path d="M 826.0 443.0 C 878.6 443.0, 890.3 443.0, 943.0 443.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
 <path d="M 826.0 443.0 C 878.6 443.0, 890.3 485.0, 943.0 485.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
 <rect x="46" y="270.0" width="502.1" height="62" rx="12" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
-<text x="297.0" y="307.0" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">Module 3 · Thermodynamics &amp; Statistical Physics</text>
+<text x="297.0" y="307.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">Module 3 · Thermodynamics &amp; Statistical Physics</text>
 <rect x="640" y="139.0" width="213.1" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
-<text x="655" y="164.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Thermodynamics &amp; Phases</text>
+<text x="655" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Thermodynamics &amp; Phases</text>
 <rect x="943" y="100.0" width="509.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="117.0" r="3.2" fill="#1E40AF"/>
-<text x="964" y="121.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">First/Second/Third Laws, Carnot Efficiency &amp; Entropy Maximization</text>
+<text x="964" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">First/Second/Third Laws, Carnot Efficiency &amp; Entropy Maximization</text>
 <rect x="943" y="142.0" width="586.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="159.0" r="3.2" fill="#1E40AF"/>
-<text x="964" y="163.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Potentials (U, F, H, G), Maxwell Relations &amp; Response Functions (C_V, κ_T)</text>
+<text x="964" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Potentials $(U,F,H,G)$, Maxwell Relations &amp; Response Functions $(C_V, \kappa_T)$">Potentials (U, F, H, G), Maxwell Relations &amp; Response Functions (C_V, κ_T)</text>
 <rect x="943" y="184.0" width="531.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="201.0" r="3.2" fill="#1E40AF"/>
-<text x="964" y="205.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Phase Equilibrium, Clausius-Clapeyron, Van der Waals &amp; Landau Theory</text>
+<text x="964" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Phase Equilibrium, Clausius-Clapeyron, Van der Waals &amp; Landau Theory</text>
 <rect x="640" y="281.0" width="197.4" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
-<text x="655" y="306.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Statistical Ensembles</text>
+<text x="655" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Statistical Ensembles</text>
 <rect x="943" y="242.0" width="562.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="259.0" r="3.2" fill="#0F766E"/>
-<text x="964" y="263.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Microcanonical (S = k_B ln Ω), Canonical (Z = ∑e^{-βE}) &amp; Fluctuations</text>
+<text x="964" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Microcanonical ($S = k_B \ln\Omega$), Canonical ($Z = \sum e^{-\beta E}$) &amp; Fluctuations">Microcanonical (S = k_B ln Ω), Canonical (Z = ∑e^{-βE}) &amp; Fluctuations</text>
 <rect x="943" y="284.0" width="485.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="301.0" r="3.2" fill="#0F766E"/>
-<text x="964" y="305.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Grand-Canonical (Ξ = ∑e^{-β(E-μN)}) &amp; Chemical Potential μ</text>
+<text x="964" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Grand-Canonical ($\Xi = \sum e^{-\beta(E-\mu N)}$) &amp; Chemical Potential $\mu$">Grand-Canonical (Ξ = ∑e^{-β(E-μN)}) &amp; Chemical Potential μ</text>
 <rect x="943" y="326.0" width="502.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="343.0" r="3.2" fill="#0F766E"/>
-<text x="964" y="347.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Equipartition, Virial Theorem, Paramagnetism &amp; 1D/2D Ising Model</text>
+<text x="964" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Equipartition, Virial Theorem, Paramagnetism &amp; 1D/2D Ising Model</text>
 <rect x="640" y="423.0" width="186.0" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7"/>
-<text x="655" y="448.0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">Quantum Gases &amp; BEC</text>
+<text x="655" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">Quantum Gases &amp; BEC</text>
 <rect x="943" y="384.0" width="486.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="401.0" r="3.2" fill="#B45309"/>
-<text x="964" y="405.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Maxwell-Boltzmann vs Bose-Einstein &amp; Fermi-Dirac Distributions</text>
+<text x="964" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Maxwell-Boltzmann vs Bose-Einstein &amp; Fermi-Dirac Distributions</text>
 <rect x="943" y="426.0" width="540.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="443.0" r="3.2" fill="#B45309"/>
-<text x="964" y="447.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Degenerate Fermi Gas (E_F, Sommerfeld Expansion, Pauli Paramagnetism)</text>
+<text x="964" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Degenerate Fermi Gas ($E_F$, Sommerfeld Expansion, Pauli Paramagnetism)">Degenerate Fermi Gas (E_F, Sommerfeld Expansion, Pauli Paramagnetism)</text>
 <rect x="943" y="468.0" width="524.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
 <circle cx="954" cy="485.0" r="3.2" fill="#B45309"/>
-<text x="964" y="489.5" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Blackbody Photons, Debye Phonons &amp; Bose-Einstein Condensation (T_c)</text>
+<text x="964" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Blackbody Photons, Debye Phonons &amp; Bose-Einstein Condensation ($T_c$)">Blackbody Photons, Debye Phonons &amp; Bose-Einstein Condensation (T_c)</text>
 </svg>

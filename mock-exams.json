@@ -430,7 +430,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2026-q1-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-wr-2026-q2",
@@ -490,7 +508,25 @@
           "endPageNum": 233
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-radiation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2026-q2-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
+          "pageLabel": "P.144–177",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "marginNote": "【书旁必记 · 第5章 静磁学、毕奥-萨伐尔与磁矢势】波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 144,
+          "endPageNum": 177,
+          "totalPages": 378,
+          "corpusId": "tb-core-05"
+        }
+      ]
     },
     {
       "id": "yau-wr-2026-q3",
@@ -550,7 +586,25 @@
           "endPageNum": 251
         }
       ],
-      "diagramType": "yau-wavepacket"
+      "diagramType": "yau-wavepacket",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2026-q3-0",
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "section": "Ch.2.3–2.4 1D Bound States & Scattering",
+          "pageLabel": "P.44–65",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From J. Binney & D. Skinner, *The Physics of Quantum Mechanics* (Ch. 4): By Wigner's theorem, symmetry operators are unitary or anti-unitary. Time reversal $\\Theta$ satisfies $\\Theta e^{-iHt/\\hbar} = e^{+iHt/\\hbar}\\Theta$; requiring energy to stay bounded below forces $\\Theta$ to be **anti-unitary** ($\\Theta i = -i\\Theta$, so $\\Theta H\\Theta^{-1} = +H$). With $\\Theta|x\\rangle = |x\\rangle$, position wavefunctions transform as $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$. For half-integer spin, $\\Theta^2 = -1$ guarantees **Kramers degeneracy** ($\\langle\\Theta\\psi|\\psi\\rangle = 0$).",
+          "highlight": "By Wigner's theorem, symmetry operators are unitary or anti-unitary.",
+          "marginNote": "【书旁必记 · Ch.2.3–2.4 1D Bound States & Scattering】反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 44,
+          "endPageNum": 65,
+          "totalPages": 133,
+          "corpusId": "tb-core-10"
+        }
+      ]
     },
     {
       "id": "yau-wr-2026-q4",
@@ -601,7 +655,25 @@
           "endPageNum": 191
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2026-q4-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
+          "pageLabel": "P.114–140",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.4 Thermodynamics & Clausius–Clapeyron】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 114,
+          "endPageNum": 140,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-wr-2026-q5",
@@ -661,7 +733,25 @@
           "endPageNum": 178
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2026-q5-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.28 The Renormalization Group & Beta Function",
+          "pageLabel": "P.178–184",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.28 The Renormalization Group & Beta Function】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 178,
+          "endPageNum": 184,
+          "totalPages": 616,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-wr-2026-q6",
@@ -721,7 +811,25 @@
           "endPageNum": 147
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2026-q6-0",
+          "bookTitle": "Matthias Blau《GR Notes (2025)》",
+          "section": "Curvature & Constant Curvature (dS / Hyperbolic)",
+          "pageLabel": "P.338–340",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Curvature & Constant Curvature (dS / Hyperbolic)】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
+          "docFile": "blau-bern-gr-2025.pdf",
+          "pageNum": 338,
+          "endPageNum": 340,
+          "totalPages": 1055,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-wr-2025-q1",
@@ -781,7 +889,25 @@
           "endPageNum": 139
         }
       ],
-      "diagramType": "yau-poincare"
+      "diagramType": "yau-poincare",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2025-q1-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 9–10): A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$, which automatically preserves phase-space volume (Liouville's theorem). Choosing a Type-2 generating function $S(q,P,t)$ that yields $K \\equiv 0$ reduces the dynamics to the **Hamilton-Jacobi equation** $\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$.",
+          "highlight": "A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$,",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-03"
+        }
+      ]
     },
     {
       "id": "yau-wr-2025-q2",
@@ -841,7 +967,25 @@
           "endPageNum": 102
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-radiation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2025-q2-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第8章 电磁动量、角动量与守恒律",
+          "pageLabel": "P.234–246",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "marginNote": "【书旁必记 · 第8章 电磁动量、角动量与守恒律】波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 234,
+          "endPageNum": 246,
+          "totalPages": 378,
+          "corpusId": "tb-core-05"
+        }
+      ]
     },
     {
       "id": "yau-wr-2025-q3",
@@ -901,7 +1045,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-hydrogen"
+      "diagramType": "yau-hydrogen",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2025-q3-0",
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "section": "Ch.2.2–2.3 Harmonic Oscillator & Bound States",
+          "pageLabel": "P.37–55",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* & Tong *Topics in QM*: Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$, exposing its $SU(2)$ symmetry and $N+1$ degeneracy. In a uniform magnetic field, gauge-invariant mechanical momenta satisfy $[\\pi_x, \\pi_y] = i\\hbar qB$, yielding **Landau levels** $E_n = \\hbar\\omega_c(n+1/2)$ with degeneracy $\\frac{|qB|}{2\\pi\\hbar}$ per unit area.",
+          "highlight": "Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$,",
+          "marginNote": "【书旁必记 · Ch.2.2–2.3 Harmonic Oscillator & Bound States】$a_\\pm$ 同时对角化 2D 谐振子、$L_z$ 与磁场朗道能级",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 37,
+          "endPageNum": 55,
+          "totalPages": 133,
+          "corpusId": "tb-core-11"
+        }
+      ]
     },
     {
       "id": "yau-wr-2025-q4",
@@ -952,7 +1114,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2025-q4-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-wr-2025-q5",
@@ -1012,7 +1192,25 @@
           "endPageNum": 518
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2025-q5-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.6 Weak Fields & Gravitational Waves",
+          "pageLabel": "P.149–170",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.6 Weak Fields & Gravitational Waves】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 149,
+          "endPageNum": 170,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-wr-2025-q6",
@@ -1072,7 +1270,25 @@
           "endPageNum": 416
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2025-q6-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.4 Einstein Equations & Hilbert Action",
+          "pageLabel": "P.104–135",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.4 Einstein Equations & Hilbert Action】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 104,
+          "endPageNum": 135,
+          "totalPages": 238,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-wr-2024-q1",
@@ -1132,7 +1348,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2024-q1-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第3章 运动方程积分与有心力",
+          "pageLabel": "P.38–54",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第3章 运动方程积分与有心力】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 38,
+          "endPageNum": 54,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-wr-2024-q2",
@@ -1192,7 +1426,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2024-q2-0",
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "section": "Ch.2.2–2.3 Harmonic Oscillator & Bound States",
+          "pageLabel": "P.37–55",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.2.2–2.3 Harmonic Oscillator & Bound States】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 37,
+          "endPageNum": 55,
+          "totalPages": 133,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-wr-2024-q3",
@@ -1252,7 +1504,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2024-q3-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第9章 电磁波与导体中趋肤效应",
+          "pageLabel": "P.247–280",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · 第9章 电磁波与导体中趋肤效应】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 247,
+          "endPageNum": 280,
+          "totalPages": 378,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-wr-2024-q4",
@@ -1303,7 +1573,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2024-q4-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-wr-2024-q5",
@@ -1363,7 +1651,25 @@
           "endPageNum": 211
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2024-q5-0",
+          "bookTitle": "Matthias Blau《GR Notes (2025)》",
+          "section": "Curvature & Constant Curvature (dS / Hyperbolic)",
+          "pageLabel": "P.338–340",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Curvature & Constant Curvature (dS / Hyperbolic)】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
+          "docFile": "blau-bern-gr-2025.pdf",
+          "pageNum": 338,
+          "endPageNum": 340,
+          "totalPages": 1055,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-wr-2024-q6",
@@ -1423,7 +1729,25 @@
           "endPageNum": 129
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2024-q6-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.51 Loop Corrections in Yukawa Theory",
+          "pageLabel": "P.314–322",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.51 Loop Corrections in Yukawa Theory】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 314,
+          "endPageNum": 322,
+          "totalPages": 616,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-wr-2023-q1",
@@ -1483,7 +1807,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2023-q1-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第2章 守恒定律与对称性",
+          "pageLabel": "P.26–37",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第2章 守恒定律与对称性】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 26,
+          "endPageNum": 37,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-wr-2023-q2",
@@ -1543,7 +1885,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2023-q2-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.3 Harmonic Oscillators & Magnetic Fields",
+          "pageLabel": "P.46–66",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.3 Harmonic Oscillators & Magnetic Fields】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 46,
+          "endPageNum": 66,
+          "totalPages": 310,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-wr-2023-q3",
@@ -1603,7 +1963,25 @@
           "endPageNum": 179
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2023-q3-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第10章 势、洛伦兹规范与推迟势",
+          "pageLabel": "P.281–297",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · 第10章 势、洛伦兹规范与推迟势】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 281,
+          "endPageNum": 297,
+          "totalPages": 378,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-wr-2023-q4",
@@ -1654,7 +2032,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-quantum-gas"
+      "diagramType": "yau-quantum-gas",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2023-q4-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
+          "highlight": "Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$.",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-08"
+        }
+      ]
     },
     {
       "id": "yau-wr-2023-q5",
@@ -1714,7 +2110,25 @@
           "endPageNum": 211
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2023-q5-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pageLabel": "P.171–223",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.7 Schwarzschild, Horizons & BH Thermo】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "endPageNum": 223,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-wr-2023-q6",
@@ -1774,7 +2188,25 @@
           "endPageNum": 178
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2023-q6-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.14 One-Loop Propagator & Renormalization",
+          "pageLabel": "P.109–119",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.14 One-Loop Propagator & Renormalization】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 109,
+          "endPageNum": 119,
+          "totalPages": 616,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-wr-2022-q1",
@@ -1834,7 +2266,25 @@
           "endPageNum": 97
         }
       ],
-      "diagramType": "yau-wavepacket"
+      "diagramType": "yau-wavepacket",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2022-q1-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.1 Discrete Symmetries (Parity & Time Reversal)",
+          "pageLabel": "P.10–30",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From J. Binney & D. Skinner, *The Physics of Quantum Mechanics* (Ch. 4): By Wigner's theorem, symmetry operators are unitary or anti-unitary. Time reversal $\\Theta$ satisfies $\\Theta e^{-iHt/\\hbar} = e^{+iHt/\\hbar}\\Theta$; requiring energy to stay bounded below forces $\\Theta$ to be **anti-unitary** ($\\Theta i = -i\\Theta$, so $\\Theta H\\Theta^{-1} = +H$). With $\\Theta|x\\rangle = |x\\rangle$, position wavefunctions transform as $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$. For half-integer spin, $\\Theta^2 = -1$ guarantees **Kramers degeneracy** ($\\langle\\Theta\\psi|\\psi\\rangle = 0$).",
+          "highlight": "By Wigner's theorem, symmetry operators are unitary or anti-unitary.",
+          "marginNote": "【书旁必记 · Ch.1 Discrete Symmetries (Parity & Time Reversal)】反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 10,
+          "endPageNum": 30,
+          "totalPages": 251,
+          "corpusId": "tb-core-10"
+        }
+      ]
     },
     {
       "id": "yau-wr-2022-q2",
@@ -1894,7 +2344,25 @@
           "endPageNum": 55
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2022-q2-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.7 Angular Momentum & SU(2) Algebra",
+          "pageLabel": "P.148–189",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.7 Angular Momentum & SU(2) Algebra】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 148,
+          "endPageNum": 189,
+          "totalPages": 310,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-wr-2022-q3",
@@ -1954,7 +2422,25 @@
           "endPageNum": 147
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2022-q3-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.5 Lie Derivatives & Killing Vectors",
+          "pageLabel": "P.136–148",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Ch.5 Lie Derivatives & Killing Vectors】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 136,
+          "endPageNum": 148,
+          "totalPages": 238,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-wr-2022-q4",
@@ -2014,7 +2500,25 @@
           "endPageNum": 290
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2022-q4-0",
+          "bookTitle": "Matthias Blau《GR Notes (2025)》",
+          "section": "Null Hypersurfaces & Event Horizons",
+          "pageLabel": "P.375–376",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Null Hypersurfaces & Event Horizons】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
+          "docFile": "blau-bern-gr-2025.pdf",
+          "pageNum": 375,
+          "endPageNum": 376,
+          "totalPages": 1055,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-wr-2022-q5",
@@ -2074,7 +2578,25 @@
           "endPageNum": 619
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2022-q5-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.1 Classical Field Theory, Noether & EMT",
+          "pageLabel": "P.13–26",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.1 Classical Field Theory, Noether & EMT】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 13,
+          "endPageNum": 26,
+          "totalPages": 155,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-wr-2022-q6",
@@ -2134,7 +2656,25 @@
           "endPageNum": 178
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-wr-2022-q6-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.14 One-Loop Propagator & Renormalization",
+          "pageLabel": "P.109–119",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.14 One-Loop Propagator & Renormalization】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 109,
+          "endPageNum": 119,
+          "totalPages": 616,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2025-q1",
@@ -2194,7 +2734,25 @@
           "endPageNum": 86
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-radiation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2025-q1-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第12章 相对论电动力学与场张量",
+          "pageLabel": "P.320–364",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "marginNote": "【书旁必记 · 第12章 相对论电动力学与场张量】波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 320,
+          "endPageNum": 364,
+          "totalPages": 378,
+          "corpusId": "tb-core-05"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2025-q2",
@@ -2245,7 +2803,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2025-q2-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2025-q3",
@@ -2305,7 +2881,25 @@
           "endPageNum": 141
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2025-q3-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.55 Electrodynamics in Coulomb Gauge",
+          "pageLabel": "P.335–338",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.55 Electrodynamics in Coulomb Gauge】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 335,
+          "endPageNum": 338,
+          "totalPages": 616,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2025-q4",
@@ -2365,7 +2959,25 @@
           "endPageNum": 103
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2025-q4-0",
+          "bookTitle": "Goldstein《Classical Mechanics》",
+          "section": "Ch.7 Special Relativity & Lorentz Boosts",
+          "pageLabel": "P.295–352",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · Ch.7 Special Relativity & Lorentz Boosts】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/goldstein-classical-mechanics.pdf",
+          "docFile": "goldstein-classical-mechanics.pdf",
+          "pageNum": 295,
+          "endPageNum": 352,
+          "totalPages": 665,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2024-q1",
@@ -2425,7 +3037,25 @@
           "endPageNum": 189
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2024-q1-0",
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "section": "Ch.2.2–2.3 Harmonic Oscillator & Bound States",
+          "pageLabel": "P.37–55",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.2.2–2.3 Harmonic Oscillator & Bound States】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 37,
+          "endPageNum": 55,
+          "totalPages": 133,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2024-q2",
@@ -2476,7 +3106,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2024-q2-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2024-q3",
@@ -2536,7 +3184,25 @@
           "endPageNum": 140
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2024-q3-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pageLabel": "P.171–223",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.7 Schwarzschild, Horizons & BH Thermo】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "endPageNum": 223,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2024-q4",
@@ -2596,7 +3262,25 @@
           "endPageNum": 85
         }
       ],
-      "diagramType": "yau-poinsot"
+      "diagramType": "yau-poinsot",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2024-q4-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第6章 刚体运动与非惯性系",
+          "pageLabel": "P.112–148",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 3 & Ch. 5): In the Kepler problem $V(r) = -k/r$, besides energy $E$ and angular momentum $\\mathbf{L}$, the **Laplace-Runge-Lenz vector** $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$ is strictly conserved, generating the hidden $SO(4)$ symmetry of bound orbits. For a force-free rigid body in principal axes ($I_1 < I_2 < I_3$), **Euler's equations** $I_1\\dot\\omega_1 - (I_2-I_3)\\omega_2\\omega_3 = 0$ (and cyclic permutations) imply that rotation about the intermediate axis $I_2$ is linearly unstable.",
+          "highlight": "In the Kepler problem $V(r) = -k/r$,",
+          "marginNote": "【书旁必记 · 第6章 刚体运动与非惯性系】中间主轴 $I_2$ 不稳定；算张力勿漏 $M$ 反冲",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 112,
+          "endPageNum": 148,
+          "totalPages": 192,
+          "corpusId": "tb-core-02"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2023-q1",
@@ -2656,7 +3340,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2023-q1-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2023-q2",
@@ -2716,7 +3418,25 @@
           "endPageNum": 30
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2023-q2-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.93 Instantons and Theta Vacua",
+          "pageLabel": "P.571–581",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.93 Instantons and Theta Vacua】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 571,
+          "endPageNum": 581,
+          "totalPages": 616,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2023-q3",
@@ -2776,7 +3496,25 @@
           "endPageNum": 155
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2023-q3-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.50 Massless Particles & Spinor Helicity",
+          "pageLabel": "P.308–313",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.50 Massless Particles & Spinor Helicity】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 308,
+          "endPageNum": 313,
+          "totalPages": 616,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2023-q4",
@@ -2836,7 +3574,25 @@
           "endPageNum": 411
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2023-q4-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.4 Einstein Equations & Hilbert Action",
+          "pageLabel": "P.104–135",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Ch.4 Einstein Equations & Hilbert Action】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 104,
+          "endPageNum": 135,
+          "totalPages": 238,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2022-q1",
@@ -2896,7 +3652,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2022-q1-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
+          "pageLabel": "P.212–234",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.9 Perturbation Theory & Hellmann–Feynman】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 212,
+          "endPageNum": 234,
+          "totalPages": 310,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2022-q2",
@@ -2956,7 +3730,25 @@
           "endPageNum": 416
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2022-q2-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.4 Einstein Equations & Hilbert Action",
+          "pageLabel": "P.104–135",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Ch.4 Einstein Equations & Hilbert Action】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 104,
+          "endPageNum": 135,
+          "totalPages": 238,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-fin-ind-2022-q3",
@@ -3016,7 +3808,25 @@
           "endPageNum": 141
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ind-2022-q3-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.55 Electrodynamics in Coulomb Gauge",
+          "pageLabel": "P.335–338",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.55 Electrodynamics in Coulomb Gauge】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 335,
+          "endPageNum": 338,
+          "totalPages": 616,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2025-q1",
@@ -3067,7 +3877,25 @@
           "endPageNum": 177
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2025-q1-0",
+          "bookTitle": "David Tong《Electromagnetism》",
+          "section": "Ch.3 Magnetostatics & Linking/Biot-Savart",
+          "pageLabel": "P.49–74",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · Ch.3 Magnetostatics & Linking/Biot-Savart】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
+          "docFile": "tong-electromagnetism.pdf",
+          "pageNum": 49,
+          "endPageNum": 74,
+          "totalPages": 236,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2025-q2",
@@ -3118,7 +3946,25 @@
           "endPageNum": 97
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2025-q2-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.6 Path Integrals in Quantum Mechanics",
+          "pageLabel": "P.57–62",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.6 Path Integrals in Quantum Mechanics】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 57,
+          "endPageNum": 62,
+          "totalPages": 616,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2024-q1",
@@ -3169,7 +4015,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-partition"
+      "diagramType": "yau-partition",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2024-q1-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.2 Classical Gases & Partition Functions",
+          "pageLabel": "P.38–67",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
+          "highlight": "From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$,",
+          "marginNote": "【书旁必记 · Ch.2 Classical Gases & Partition Functions】广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 38,
+          "endPageNum": 67,
+          "totalPages": 191,
+          "corpusId": "tb-core-07"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2024-q2",
@@ -3229,7 +4093,25 @@
           "endPageNum": 25
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2024-q2-0",
+          "bookTitle": "Goldstein《Classical Mechanics》",
+          "section": "Ch.7 Special Relativity & Lorentz Boosts",
+          "pageLabel": "P.295–352",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · Ch.7 Special Relativity & Lorentz Boosts】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/goldstein-classical-mechanics.pdf",
+          "docFile": "goldstein-classical-mechanics.pdf",
+          "pageNum": 295,
+          "endPageNum": 352,
+          "totalPages": 665,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2023-q1",
@@ -3280,7 +4162,25 @@
           "endPageNum": 184
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2023-q1-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2023-q2",
@@ -3340,7 +4240,25 @@
           "endPageNum": 291
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2023-q2-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.4–5 Dirac Equation & Fermion Quantization",
+          "pageLabel": "P.87–129",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
+          "highlight": "Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion.",
+          "marginNote": "【书旁必记 · Ch.4–5 Dirac Equation & Fermion Quantization】费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 87,
+          "endPageNum": 129,
+          "totalPages": 155,
+          "corpusId": "tb-core-17"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2022-q1",
@@ -3400,7 +4318,25 @@
           "endPageNum": 211
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-penrose",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2022-q1-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.4 Einstein Equations & Hilbert Action",
+          "pageLabel": "P.104–135",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Matthias Blau, *Lecture Notes on General Relativity* (2025): Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$, yielding black-hole evaporation lifetime $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$. In spatially flat FLRW cosmology with $p = w\\rho$, the scale factor evolves as $a(t)\\propto t^{\\frac{2}{3(1+w)}}$ ($t^{1/2}$ radiation, $t^{2/3}$ dust, $e^{Ht}$ for $w=-1$).",
+          "highlight": "Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$,",
+          "marginNote": "【书旁必记 · Ch.4 Einstein Equations & Hilbert Action】蒸发寿命 $\\tau \\propto M^3$；$Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 104,
+          "endPageNum": 135,
+          "totalPages": 238,
+          "corpusId": "tb-core-15"
+        }
+      ]
     },
     {
       "id": "yau-fin-ov-2022-q2",
@@ -3460,7 +4396,25 @@
           "endPageNum": 338
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-ov-2022-q2-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.1 Classical Field Theory, Noether & EMT",
+          "pageLabel": "P.13–26",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.1 Classical Field Theory, Noether & EMT】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 13,
+          "endPageNum": 26,
+          "totalPages": 155,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2025-q1",
@@ -3520,7 +4474,25 @@
           "endPageNum": 151
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2025-q1-0",
+          "bookTitle": "Mark Srednicki《QFT》",
+          "section": "Ch.32 Spontaneous Breaking & Goldstone Bosons",
+          "pageLabel": "P.205–209",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.32 Spontaneous Breaking & Goldstone Bosons】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+          "docFile": "srednicki-ucsb-qft.pdf",
+          "pageNum": 205,
+          "endPageNum": 209,
+          "totalPages": 616,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2025-q2",
@@ -3580,7 +4552,25 @@
           "endPageNum": 290
         }
       ],
-      "diagramType": "yau-partition"
+      "diagramType": "yau-partition",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2025-q2-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.1 Microcanonical & Canonical Ensembles",
+          "pageLabel": "P.7–37",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
+          "highlight": "From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$,",
+          "marginNote": "【书旁必记 · Ch.1 Microcanonical & Canonical Ensembles】广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 7,
+          "endPageNum": 37,
+          "totalPages": 191,
+          "corpusId": "tb-core-07"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2025-q3",
@@ -3640,7 +4630,25 @@
           "endPageNum": 83
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2025-q3-0",
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "section": "Ch.4 Angular Momentum & 3D Schrödinger Eq.",
+          "pageLabel": "P.98–133",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.4 Angular Momentum & 3D Schrödinger Eq.】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 98,
+          "endPageNum": 133,
+          "totalPages": 133,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2024-q1",
@@ -3700,7 +4708,25 @@
           "endPageNum": 298
         }
       ],
-      "diagramType": "yau-hydrogen"
+      "diagramType": "yau-hydrogen",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2024-q1-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
+          "pageLabel": "P.113–155",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* & Tong *Topics in QM*: Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$, exposing its $SU(2)$ symmetry and $N+1$ degeneracy. In a uniform magnetic field, gauge-invariant mechanical momenta satisfy $[\\pi_x, \\pi_y] = i\\hbar qB$, yielding **Landau levels** $E_n = \\hbar\\omega_c(n+1/2)$ with degeneracy $\\frac{|qB|}{2\\pi\\hbar}$ per unit area.",
+          "highlight": "Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$,",
+          "marginNote": "【书旁必记 · Ch.4 Charged Particle in Magnetic Fields & Landau Levels】$a_\\pm$ 同时对角化 2D 谐振子、$L_z$ 与磁场朗道能级",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 113,
+          "endPageNum": 155,
+          "totalPages": 251,
+          "corpusId": "tb-core-11"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2024-q2",
@@ -3760,7 +4786,25 @@
           "endPageNum": 65
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2024-q2-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.2 Canonical Quantization of Free Fields",
+          "pageLabel": "P.27–52",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.2 Canonical Quantization of Free Fields】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 27,
+          "endPageNum": 52,
+          "totalPages": 155,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2024-q3",
@@ -3820,7 +4864,25 @@
           "endPageNum": 238
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-penrose",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2024-q3-0",
+          "bookTitle": "Matthias Blau《GR Notes (2025)》",
+          "section": "Killing Vectors, Symmetries & Conserved Charges",
+          "pageLabel": "P.247–248",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Matthias Blau, *Lecture Notes on General Relativity* (2025): Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$, yielding black-hole evaporation lifetime $\\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$. In spatially flat FLRW cosmology with $p = w\\rho$, the scale factor evolves as $a(t)\\propto t^{\\frac{2}{3(1+w)}}$ ($t^{1/2}$ radiation, $t^{2/3}$ dust, $e^{Ht}$ for $w=-1$).",
+          "highlight": "Eliminating the conical singularity of Euclidean Schwarzschild spacetime fixes the **Hawking temperature** $T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}$ and **Bekenstein-Hawking entropy** $S_{\\text{BH}} = \\frac{k_B c^3 A}{4G\\hbar}$,",
+          "marginNote": "【书旁必记 · Killing Vectors, Symmetries & Conserved Charges】蒸发寿命 $\\tau \\propto M^3$；$Q_{\\text{ext}} = \\sqrt{4\\pi\\varepsilon_0 G}\\,M$",
+          "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
+          "docFile": "blau-bern-gr-2025.pdf",
+          "pageNum": 247,
+          "endPageNum": 248,
+          "totalPages": 1055,
+          "corpusId": "tb-core-15"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2023-q1",
@@ -3880,7 +4942,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-quantum-gas"
+      "diagramType": "yau-quantum-gas",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2023-q1-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
+          "highlight": "Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$.",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-08"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2023-q2",
@@ -3931,7 +5011,25 @@
           "endPageNum": 112
         }
       ],
-      "diagramType": "yau-wavepacket"
+      "diagramType": "yau-wavepacket",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2023-q2-0",
+          "bookTitle": "David Tong《Quantum Mechanics》",
+          "section": "Ch.2.3–2.4 1D Bound States & Scattering",
+          "pageLabel": "P.44–65",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From J. Binney & D. Skinner, *The Physics of Quantum Mechanics* (Ch. 4): By Wigner's theorem, symmetry operators are unitary or anti-unitary. Time reversal $\\Theta$ satisfies $\\Theta e^{-iHt/\\hbar} = e^{+iHt/\\hbar}\\Theta$; requiring energy to stay bounded below forces $\\Theta$ to be **anti-unitary** ($\\Theta i = -i\\Theta$, so $\\Theta H\\Theta^{-1} = +H$). With $\\Theta|x\\rangle = |x\\rangle$, position wavefunctions transform as $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$. For half-integer spin, $\\Theta^2 = -1$ guarantees **Kramers degeneracy** ($\\langle\\Theta\\psi|\\psi\\rangle = 0$).",
+          "highlight": "By Wigner's theorem, symmetry operators are unitary or anti-unitary.",
+          "marginNote": "【书旁必记 · Ch.2.3–2.4 1D Bound States & Scattering】反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$",
+          "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
+          "docFile": "tong-quantum-mechanics.pdf",
+          "pageNum": 44,
+          "endPageNum": 65,
+          "totalPages": 133,
+          "corpusId": "tb-core-10"
+        }
+      ]
     },
     {
       "id": "yau-fin-team-2023-q3",
@@ -3991,7 +5089,25 @@
           "endPageNum": 411
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-fin-team-2023-q3-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.6 Quantum Electrodynamics & Gauge Fixing",
+          "pageLabel": "P.130–155",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.6 Quantum Electrodynamics & Gauge Fixing】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 130,
+          "endPageNum": 155,
+          "totalPages": 155,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q1",
@@ -4066,7 +5182,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q1-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q2",
@@ -4141,7 +5275,25 @@
           "endPageNum": 448
         }
       ],
-      "diagramType": "yau-poincare"
+      "diagramType": "yau-poincare",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q2-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 9–10): A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$, which automatically preserves phase-space volume (Liouville's theorem). Choosing a Type-2 generating function $S(q,P,t)$ that yields $K \\equiv 0$ reduces the dynamics to the **Hamilton-Jacobi equation** $\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$.",
+          "highlight": "A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$,",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-03"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q3",
@@ -4207,7 +5359,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q3-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第3章 运动方程积分与有心力",
+          "pageLabel": "P.38–54",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第3章 运动方程积分与有心力】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 38,
+          "endPageNum": 54,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q4",
@@ -4282,7 +5452,25 @@
           "endPageNum": 85
         }
       ],
-      "diagramType": "yau-poinsot"
+      "diagramType": "yau-poinsot",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q4-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第6章 刚体运动与非惯性系",
+          "pageLabel": "P.112–148",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 3 & Ch. 5): In the Kepler problem $V(r) = -k/r$, besides energy $E$ and angular momentum $\\mathbf{L}$, the **Laplace-Runge-Lenz vector** $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$ is strictly conserved, generating the hidden $SO(4)$ symmetry of bound orbits. For a force-free rigid body in principal axes ($I_1 < I_2 < I_3$), **Euler's equations** $I_1\\dot\\omega_1 - (I_2-I_3)\\omega_2\\omega_3 = 0$ (and cyclic permutations) imply that rotation about the intermediate axis $I_2$ is linearly unstable.",
+          "highlight": "In the Kepler problem $V(r) = -k/r$,",
+          "marginNote": "【书旁必记 · 第6章 刚体运动与非惯性系】中间主轴 $I_2$ 不稳定；算张力勿漏 $M$ 反冲",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 112,
+          "endPageNum": 148,
+          "totalPages": 192,
+          "corpusId": "tb-core-02"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q5",
@@ -4357,7 +5545,25 @@
           "endPageNum": 139
         }
       ],
-      "diagramType": "yau-poincare"
+      "diagramType": "yau-poincare",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q5-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第7章 正则方程与哈密顿-雅可比",
+          "pageLabel": "P.149–185",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 9–10): A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$, which automatically preserves phase-space volume (Liouville's theorem). Choosing a Type-2 generating function $S(q,P,t)$ that yields $K \\equiv 0$ reduces the dynamics to the **Hamilton-Jacobi equation** $\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$.",
+          "highlight": "A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$,",
+          "marginNote": "【书旁必记 · 第7章 正则方程与哈密顿-雅可比】验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 149,
+          "endPageNum": 185,
+          "totalPages": 192,
+          "corpusId": "tb-core-03"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q6",
@@ -4432,7 +5638,25 @@
           "endPageNum": 448
         }
       ],
-      "diagramType": "yau-poincare"
+      "diagramType": "yau-poincare",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q6-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 9–10): A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$, which automatically preserves phase-space volume (Liouville's theorem). Choosing a Type-2 generating function $S(q,P,t)$ that yields $K \\equiv 0$ reduces the dynamics to the **Hamilton-Jacobi equation** $\\frac{\\partial S}{\\partial t} + H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right) = 0$.",
+          "highlight": "A phase-space transformation $(q,p)\\to(Q,P)$ is **canonical** if and only if it preserves the fundamental Poisson brackets $\\{Q_i, P_j\\} = \\delta_{ij},\\; \\{Q_i, Q_j\\} = \\{P_i, P_j\\} = 0$,",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】验正则先算 $\\{Q,P\\}=1$，作用量 $I = E/\\omega$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-03"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q7",
@@ -4507,7 +5731,25 @@
           "endPageNum": 55
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q7-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
+          "pageLabel": "P.113–155",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · Ch.4 Charged Particle in Magnetic Fields & Landau Levels】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 113,
+          "endPageNum": 155,
+          "totalPages": 251,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q8",
@@ -4582,7 +5824,25 @@
           "endPageNum": 55
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q8-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
+          "pageLabel": "P.113–155",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · Ch.4 Charged Particle in Magnetic Fields & Landau Levels】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 113,
+          "endPageNum": 155,
+          "totalPages": 251,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q9",
@@ -4657,7 +5917,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-poinsot"
+      "diagramType": "yau-poinsot",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q9-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From H. Goldstein, *Classical Mechanics* (Ch. 3 & Ch. 5): In the Kepler problem $V(r) = -k/r$, besides energy $E$ and angular momentum $\\mathbf{L}$, the **Laplace-Runge-Lenz vector** $\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - mk\\hat{\\mathbf{r}}$ is strictly conserved, generating the hidden $SO(4)$ symmetry of bound orbits. For a force-free rigid body in principal axes ($I_1 < I_2 < I_3$), **Euler's equations** $I_1\\dot\\omega_1 - (I_2-I_3)\\omega_2\\omega_3 = 0$ (and cyclic permutations) imply that rotation about the intermediate axis $I_2$ is linearly unstable.",
+          "highlight": "In the Kepler problem $V(r) = -k/r$,",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】中间主轴 $I_2$ 不稳定；算张力勿漏 $M$ 反冲",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-02"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch1-q10",
@@ -4732,7 +6010,25 @@
           "endPageNum": 139
         }
       ],
-      "diagramType": "yau-kepler"
+      "diagramType": "yau-kepler",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch1-q10-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第7章 正则方程与哈密顿-雅可比",
+          "pageLabel": "P.149–185",
+          "badgeText": "★ 必背核心",
+          "excerpt": "根据 Landau & Lifshitz《力学》（中文第 5 版，§2 & §6）：力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。若在连续对称变换 $q_i \\to q_i + \\epsilon\\delta q_i$ 下拉格朗日量仅差全时间导数 $\\delta L = \\epsilon\\frac{\\mathrm{d}F}{\\mathrm{d}t}$，则**诺特荷** $Q = \\sum_i \\frac{\\partial L}{\\partial\\dot q_i}\\delta q_i - F$ 严格守恒。在非定常驱动约束下（$\\partial L/\\partial t = 0$），守恒的是广义能量（雅可比积分）$H = T_2 - T_0 + V$，它一般不等于总机械能 $E = T + V$。",
+          "highlight": "力学体系的运动规律完全由最小作用量原理 $\\delta S = \\delta\\int_{t_1}^{t_2} L(q,\\dot q,t)\\,\\mathrm{d}t = 0$ 决定。",
+          "marginNote": "【书旁必记 · 第7章 正则方程与哈密顿-雅可比】非定常约束 $H = T_2 - T_0 + V \\ne E$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 149,
+          "endPageNum": 185,
+          "totalPages": 192,
+          "corpusId": "tb-core-01"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q1",
@@ -4807,7 +6103,25 @@
           "endPageNum": 55
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q1-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
+          "pageLabel": "P.113–155",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · Ch.4 Charged Particle in Magnetic Fields & Landau Levels】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 113,
+          "endPageNum": 155,
+          "totalPages": 251,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q2",
@@ -4882,7 +6196,25 @@
           "endPageNum": 55
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q2-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
+          "pageLabel": "P.113–155",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · Ch.4 Charged Particle in Magnetic Fields & Landau Levels】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 113,
+          "endPageNum": 155,
+          "totalPages": 251,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q3",
@@ -4957,7 +6289,25 @@
           "endPageNum": 179
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q3-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第11章 电磁辐射与偶极辐射",
+          "pageLabel": "P.298–319",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · 第11章 电磁辐射与偶极辐射】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 298,
+          "endPageNum": 319,
+          "totalPages": 378,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q4",
@@ -5032,7 +6382,25 @@
           "endPageNum": 179
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-radiation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q4-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第11章 电磁辐射与偶极辐射",
+          "pageLabel": "P.298–319",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "marginNote": "【书旁必记 · 第11章 电磁辐射与偶极辐射】波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 298,
+          "endPageNum": 319,
+          "totalPages": 378,
+          "corpusId": "tb-core-05"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q5",
@@ -5107,7 +6475,25 @@
           "endPageNum": 352
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-radiation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q5-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第12章 相对论电动力学与场张量",
+          "pageLabel": "P.320–364",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "marginNote": "【书旁必记 · 第12章 相对论电动力学与场张量】波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 320,
+          "endPageNum": 364,
+          "totalPages": 378,
+          "corpusId": "tb-core-05"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q6",
@@ -5182,7 +6568,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q6-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第9章 电磁波与导体中趋肤效应",
+          "pageLabel": "P.247–280",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · 第9章 电磁波与导体中趋肤效应】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 247,
+          "endPageNum": 280,
+          "totalPages": 378,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q7",
@@ -5257,7 +6661,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-radiation"
+      "diagramType": "yau-radiation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q7-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第9章 电磁波与导体中趋肤效应",
+          "pageLabel": "P.247–280",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 9–11): In the **Lorenz gauge** $\\partial_\\mu A^\\mu = 0$, Maxwell's equations decouple into $\\Box A^\\mu = \\mu_0 J^\\mu$ with residual gauge freedom $\\Box\\chi = 0$. For a finite-width paraxial wave packet $\\mathbf{E}_\\perp(x,y)e^{i(kz-\\omega t)}$, $\\nabla\\cdot\\mathbf{E}=0$ necessitates a longitudinal component $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$. An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "highlight": "An accelerating point charge radiates total **Larmor power** $P = \\frac{q^2 a^2}{6\\pi\\varepsilon_0 c^3}$.",
+          "marginNote": "【书旁必记 · 第9章 电磁波与导体中趋肤效应】波包横向梯度必生纵向分量 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 247,
+          "endPageNum": 280,
+          "totalPages": 378,
+          "corpusId": "tb-core-05"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q8",
@@ -5323,7 +6745,25 @@
           "endPageNum": 74
         }
       ],
-      "diagramType": "yau-multipole"
+      "diagramType": "yau-multipole",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q8-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
+          "pageLabel": "P.144–177",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From R. Fitzpatrick, *Classical Electromagnetism* (Ch. 10): The antisymmetric field strength tensor $F_{\\mu\\nu} = \\partial_\\mu A_\\nu - \\partial_\\nu A_\\mu$ gives the free-field Lagrangian $\\mathcal{L} = -\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ and two Lorentz invariants $F_{\\mu\\nu}F^{\\mu\\nu} = 2(B^2 - E^2/c^2)$ and $\\tilde F_{\\mu\\nu}F^{\\mu\\nu} \\propto \\mathbf{E}\\cdot\\mathbf{B}$. In $d$ spacetime dimensions, Gauss's law and gauge invariance leave $d-2$ physical transverse photon polarizations. In nonlinear electrodynamics (Born-Infeld), energy density follows the Legendre transform $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$.",
+          "highlight": "In $d$ spacetime dimensions, Gauss's law and gauge invariance leave $d-2$ physical transverse photon polarizations.",
+          "marginNote": "【书旁必记 · 第5章 静磁学、毕奥-萨伐尔与磁矢势】非线性电动力学能量密度 $u = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 144,
+          "endPageNum": 177,
+          "totalPages": 378,
+          "corpusId": "tb-core-06"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q9",
@@ -5398,7 +6838,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q9-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第9章 电磁波与导体中趋肤效应",
+          "pageLabel": "P.247–280",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · 第9章 电磁波与导体中趋肤效应】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 247,
+          "endPageNum": 280,
+          "totalPages": 378,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch2-q10",
@@ -5464,7 +6922,25 @@
           "endPageNum": 74
         }
       ],
-      "diagramType": "yau-images"
+      "diagramType": "yau-images",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch2-q10-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
+          "pageLabel": "P.144–177",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. J. Griffiths, *Introduction to Electrodynamics* (Ch. 3 & Ch. 5): For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$, the image charge $q' = -\\frac{R}{d}q$ at $d' = \\frac{R^2}{d}$ enforces $V|_{r=R}=0$. Near the symmetry axis of steady coaxial coils (such as Helmholtz coils at optimal spacing $h = a$), $\\nabla\\cdot\\mathbf{B}=0$ and $\\nabla\\times\\mathbf{B}=0$ uniquely yield the paraxial expansion $B_\\rho(\\rho,z) \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$.",
+          "highlight": "For a point charge $q$ at distance $d > R$ from a grounded conducting sphere of radius $R$,",
+          "marginNote": "【书旁必记 · 第5章 静磁学、毕奥-萨伐尔与磁矢势】近轴场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z(0,z)$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 144,
+          "endPageNum": 177,
+          "totalPages": 378,
+          "corpusId": "tb-core-04"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q1",
@@ -5530,7 +7006,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-partition"
+      "diagramType": "yau-partition",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q1-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
+          "pageLabel": "P.114–140",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
+          "highlight": "From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$,",
+          "marginNote": "【书旁必记 · Ch.4 Thermodynamics & Clausius–Clapeyron】广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 114,
+          "endPageNum": 140,
+          "totalPages": 191,
+          "corpusId": "tb-core-07"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q2",
@@ -5596,7 +7090,25 @@
           "endPageNum": 74
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q2-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
+          "pageLabel": "P.144–177",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · 第5章 静磁学、毕奥-萨伐尔与磁矢势】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 144,
+          "endPageNum": 177,
+          "totalPages": 378,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q3",
@@ -5662,7 +7174,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-quantum-gas"
+      "diagramType": "yau-quantum-gas",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q3-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
+          "highlight": "Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$.",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-08"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q4",
@@ -5728,7 +7258,25 @@
           "endPageNum": 140
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q4-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q5",
@@ -5794,7 +7342,25 @@
           "endPageNum": 140
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q5-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q6",
@@ -5860,7 +7426,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-quantum-gas"
+      "diagramType": "yau-quantum-gas",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q6-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
+          "highlight": "Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$.",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-08"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q7",
@@ -5926,7 +7510,25 @@
           "endPageNum": 140
         }
       ],
-      "diagramType": "yau-ising"
+      "diagramType": "yau-ising",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q7-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
+          "pageLabel": "P.141–191",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 4): Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$; by contrast, long-range interactions $J(r)\\propto r^{-\\alpha}$ ($1 < \\alpha \\le 2$) have diverging domain-wall cost and sustain finite $T_c(\\alpha) > 0$. In 2D square Ising, Kramers-Wannier self-duality fixes $\\sinh(2J/k_B T_c) = 1$, while Landau mean-field theory gives critical exponents $(\\alpha,\\beta,\\gamma,\\delta) = (0, 1/2, 1, 3)$.",
+          "highlight": "Short-range 1D Ising models have $T_c = 0$ because a domain wall costs finite energy $2J$ while gaining entropy $k_B T\\ln N$;",
+          "marginNote": "【书旁必记 · Ch.5 Ising Model, Mean-Field & Landau Theory】畴壁能量压倒 $k_B T\\ln N$ 方可出现有限温相变",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 141,
+          "endPageNum": 191,
+          "totalPages": 191,
+          "corpusId": "tb-core-09"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q8",
@@ -5992,7 +7594,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-quantum-gas"
+      "diagramType": "yau-quantum-gas",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q8-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 3): For non-interacting quantum particles in $d$ spatial dimensions with dispersion $\\varepsilon(k) \\propto k^s$, the general equation of state is $PV = \\frac{s}{d}U$. Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$. For 1D massless bosons ($\\varepsilon = \\hbar c|k|,\\; \\mu=0$), summing both chiral branches ($k>0$ and $k<0$) gives $U = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$ and $PL = U$.",
+          "highlight": "Non-relativistic bosons ($s=2$) exhibit **Bose-Einstein condensation** at finite $T_c > 0$ only for $d > 2$.",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】通用物态方程 $PV=\\frac{s}{d}U$；1D 动量积分别漏因子 2",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-08"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q9",
@@ -6058,7 +7678,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-partition"
+      "diagramType": "yau-partition",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q9-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
+          "pageLabel": "P.114–140",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
+          "highlight": "From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$,",
+          "marginNote": "【书旁必记 · Ch.4 Thermodynamics & Clausius–Clapeyron】广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 114,
+          "endPageNum": 140,
+          "totalPages": 191,
+          "corpusId": "tb-core-07"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch3-q10",
@@ -6133,7 +7771,25 @@
           "endPageNum": 179
         }
       ],
-      "diagramType": "yau-partition"
+      "diagramType": "yau-partition",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch3-q10-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第11章 电磁辐射与偶极辐射",
+          "pageLabel": "P.298–319",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From D. Tong, *Statistical Physics* (Ch. 1 & Ch. 4) & Kardar MIT 8.333: From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$, equality of mixed partials yields Maxwell's relation $\\left(\\frac{\\partial S}{\\partial V}\\right)_{T,N} = \\left(\\frac{\\partial P}{\\partial T}\\right)_{V,N}$. In the canonical ensemble, energy variance satisfies $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$; however, for self-gravitating black holes with convex entropy $S(E)\\propto E^2$, the canonical partition function $Z(\\beta)$ diverges and microcanonical heat capacity is negative ($C = -2S < 0$).",
+          "highlight": "From $\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$,",
+          "marginNote": "【书旁必记 · 第11章 电磁辐射与偶极辐射】广延系统 $C_V \\ge 0$；史瓦西黑洞 $C = -2S_{\\text{BH}} < 0$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 298,
+          "endPageNum": 319,
+          "totalPages": 378,
+          "corpusId": "tb-core-07"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q1",
@@ -6199,7 +7855,25 @@
           "endPageNum": 83
         }
       ],
-      "diagramType": "yau-bloch"
+      "diagramType": "yau-bloch",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q1-0",
+          "bookTitle": "David Tong《Topics in QM》",
+          "section": "Ch.1 Discrete Symmetries (Parity & Time Reversal)",
+          "pageLabel": "P.10–30",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* & Tong *Topics in QM*: Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$, exposing its $SU(2)$ symmetry and $N+1$ degeneracy. In a uniform magnetic field, gauge-invariant mechanical momenta satisfy $[\\pi_x, \\pi_y] = i\\hbar qB$, yielding **Landau levels** $E_n = \\hbar\\omega_c(n+1/2)$ with degeneracy $\\frac{|qB|}{2\\pi\\hbar}$ per unit area.",
+          "highlight": "Defining chiral ladder operators $a_\\pm = \\frac{1}{\\sqrt{2}}(a_x \\mp i a_y)$ simultaneously diagonalizes the 2D isotropic harmonic oscillator $H_0 = \\hbar\\omega(N_+ + N_- + 1)$ and $L_z = \\hbar(N_+ - N_-)$,",
+          "marginNote": "【书旁必记 · Ch.1 Discrete Symmetries (Parity & Time Reversal)】$a_\\pm$ 同时对角化 2D 谐振子、$L_z$ 与磁场朗道能级",
+          "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+          "docFile": "tong-topics-qm.pdf",
+          "pageNum": 10,
+          "endPageNum": 30,
+          "totalPages": 251,
+          "corpusId": "tb-core-11"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q2",
@@ -6265,7 +7939,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q2-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q3",
@@ -6331,7 +8023,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q3-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q4",
@@ -6397,7 +8107,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q4-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
+          "pageLabel": "P.212–234",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.9 Perturbation Theory & Hellmann–Feynman】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 212,
+          "endPageNum": 234,
+          "totalPages": 310,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q5",
@@ -6463,7 +8191,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q5-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q6",
@@ -6529,7 +8275,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q6-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第3章 运动方程积分与有心力",
+          "pageLabel": "P.38–54",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · 第3章 运动方程积分与有心力】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 38,
+          "endPageNum": 54,
+          "totalPages": 192,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q7",
@@ -6595,7 +8359,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-wavepacket"
+      "diagramType": "yau-wavepacket",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q7-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第3章 运动方程积分与有心力",
+          "pageLabel": "P.38–54",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From J. Binney & D. Skinner, *The Physics of Quantum Mechanics* (Ch. 4): By Wigner's theorem, symmetry operators are unitary or anti-unitary. Time reversal $\\Theta$ satisfies $\\Theta e^{-iHt/\\hbar} = e^{+iHt/\\hbar}\\Theta$; requiring energy to stay bounded below forces $\\Theta$ to be **anti-unitary** ($\\Theta i = -i\\Theta$, so $\\Theta H\\Theta^{-1} = +H$). With $\\Theta|x\\rangle = |x\\rangle$, position wavefunctions transform as $\\langle x|\\Theta|\\psi\\rangle = \\psi(x)^*$. For half-integer spin, $\\Theta^2 = -1$ guarantees **Kramers degeneracy** ($\\langle\\Theta\\psi|\\psi\\rangle = 0$).",
+          "highlight": "By Wigner's theorem, symmetry operators are unitary or anti-unitary.",
+          "marginNote": "【书旁必记 · 第3章 运动方程积分与有心力】反幺正内积 $\\langle\\Theta\\alpha|\\Theta\\beta\\rangle = \\langle\\beta|\\alpha\\rangle$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 38,
+          "endPageNum": 54,
+          "totalPages": 192,
+          "corpusId": "tb-core-10"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q8",
@@ -6661,7 +8443,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q8-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q9",
@@ -6727,7 +8527,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q9-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch4-q10",
@@ -6793,7 +8611,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-perturbation"
+      "diagramType": "yau-perturbation",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch4-q10-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
+          "pageLabel": "P.212–234",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Binney & Skinner, *Quantum Mechanics* (Ch. 9 & Ch. 12): In time-independent perturbation theory, the second-order ground-state shift always satisfies $E_0^{(2)} \\le 0$, and the Hellmann-Feynman theorem gives $\\partial_\\lambda E_n = \\langle n|\\partial_\\lambda H|n\\rangle$. In potential scattering, the **first Born approximation** gives $f(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\int e^{-i\\mathbf{q}\\cdot\\mathbf{r}}V(\\mathbf{r})\\,\\mathrm{d}^3r$, and S-matrix unitarity yields the **optical theorem** $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im}f(0)$.",
+          "highlight": "In time-independent perturbation theory,",
+          "marginNote": "【书旁必记 · Ch.9 Perturbation Theory & Hellmann–Feynman】随时用 $|R|^2+|T|^2=1$ 与光学定理交叉验算",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 212,
+          "endPageNum": 234,
+          "totalPages": 310,
+          "corpusId": "tb-core-12"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q1",
@@ -6859,7 +8695,25 @@
           "endPageNum": 248
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q1-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.5 Lie Derivatives & Killing Vectors",
+          "pageLabel": "P.136–148",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Ch.5 Lie Derivatives & Killing Vectors】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 136,
+          "endPageNum": 148,
+          "totalPages": 238,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q2",
@@ -6934,7 +8788,25 @@
           "endPageNum": 248
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q2-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.4 Einstein Equations & Hilbert Action",
+          "pageLabel": "P.104–135",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.4 Einstein Equations & Hilbert Action】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 104,
+          "endPageNum": 135,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q3",
@@ -7009,7 +8881,25 @@
           "endPageNum": 542
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q3-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pageLabel": "P.171–223",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.7 Schwarzschild, Horizons & BH Thermo】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "endPageNum": 223,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q4",
@@ -7084,7 +8974,25 @@
           "endPageNum": 542
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q4-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
+          "pageLabel": "P.171–223",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.7 Schwarzschild, Horizons & BH Thermo】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 171,
+          "endPageNum": 223,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q5",
@@ -7150,7 +9058,25 @@
           "endPageNum": 248
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q5-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.5 Lie Derivatives & Killing Vectors",
+          "pageLabel": "P.136–148",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.5 Lie Derivatives & Killing Vectors】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 136,
+          "endPageNum": 148,
+          "totalPages": 238,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q6",
@@ -7216,7 +9142,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q6-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
+          "pageLabel": "P.212–234",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.9 Perturbation Theory & Hellmann–Feynman】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 212,
+          "endPageNum": 234,
+          "totalPages": 310,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q7",
@@ -7282,7 +9226,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q7-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
+          "pageLabel": "P.114–140",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · Ch.4 Thermodynamics & Clausius–Clapeyron】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 114,
+          "endPageNum": 140,
+          "totalPages": 191,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q8",
@@ -7357,7 +9319,25 @@
           "endPageNum": 179
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q8-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第11章 电磁辐射与偶极辐射",
+          "pageLabel": "P.298–319",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · 第11章 电磁辐射与偶极辐射】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 298,
+          "endPageNum": 319,
+          "totalPages": 378,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q9",
@@ -7432,7 +9412,25 @@
           "endPageNum": 179
         }
       ],
-      "diagramType": "yau-schwarzschild"
+      "diagramType": "yau-schwarzschild",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q9-0",
+          "bookTitle": "Griffiths《电动力学导论》",
+          "section": "第11章 电磁辐射与偶极辐射",
+          "pageLabel": "P.298–319",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (Ch. 4 & Ch. 7): Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$. In the **Schwarzschild metric**, $r=2GM$ is a coordinate singularity (Kretschmann scalar $48G^2M^2/r^6$ finite), the photon sphere sits at $r=3GM$, and the innermost stable circular orbit (ISCO) sits at $r=6GM$.",
+          "highlight": "Varying the Einstein-Hilbert action $S_{\\text{EH}} = \\frac{1}{16\\pi G}\\int R\\sqrt{-g}\\,\\mathrm{d}^4x$ using $\\delta\\sqrt{-g} = -\\frac{1}{2}\\sqrt{-g}\\,g_{\\mu\\nu}\\delta g^{\\mu\\nu}$ yields $R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}$.",
+          "marginNote": "【书旁必记 · 第11章 电磁辐射与偶极辐射】史瓦西三半径：$2GM$ / $3GM$ / $6GM$",
+          "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+          "docFile": "griffiths-electrodynamics-cn.pdf",
+          "pageNum": 298,
+          "endPageNum": 319,
+          "totalPages": 378,
+          "corpusId": "tb-core-14"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch5-q10",
@@ -7498,7 +9496,25 @@
           "endPageNum": 248
         }
       ],
-      "diagramType": "yau-killing"
+      "diagramType": "yau-killing",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch5-q10-0",
+          "bookTitle": "Sean Carroll《GR Lecture Notes》",
+          "section": "Ch.5 Lie Derivatives & Killing Vectors",
+          "pageLabel": "P.136–148",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch. 3): A Killing vector field $k^\\mu$ generating an isometry satisfies **Killing's equation** $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$, which guarantees that $k_\\mu u^\\mu$ is constant along every affinely parameterized geodesic. Cycling the commutator $[\\nabla_\\mu,\\nabla_\\nu]k_\\rho$ with the first Bianchi identity proves the key identity $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma_{\\;\\mu\\nu\\rho}k_\\sigma$ and $\\Box k_\\rho = -R_{\\rho\\sigma}k^\\sigma$.",
+          "highlight": "From Sean Carroll, *Lecture Notes on General Relativity* (`gr-qc/9712019`, Ch.",
+          "marginNote": "【书旁必记 · Ch.5 Lie Derivatives & Killing Vectors】测地线变分 30 秒读出全部克氏符 $\\Gamma^\\lambda_{\\mu\\nu}$",
+          "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+          "docFile": "carroll-gr-arxiv-9712019.pdf",
+          "pageNum": 136,
+          "endPageNum": 148,
+          "totalPages": 238,
+          "corpusId": "tb-core-13"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q1",
@@ -7564,7 +9580,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q1-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q2",
@@ -7639,7 +9673,25 @@
           "endPageNum": 178
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q2-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.3 Interacting Fields & Feynman Diagrams",
+          "pageLabel": "P.53–86",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
+          "highlight": "Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion.",
+          "marginNote": "【书旁必记 · Ch.3 Interacting Fields & Feynman Diagrams】费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 53,
+          "endPageNum": 86,
+          "totalPages": 155,
+          "corpusId": "tb-core-17"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q3",
@@ -7714,7 +9766,25 @@
           "endPageNum": 322
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q3-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.4–5 Dirac Equation & Fermion Quantization",
+          "pageLabel": "P.87–129",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
+          "highlight": "Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion.",
+          "marginNote": "【书旁必记 · Ch.4–5 Dirac Equation & Fermion Quantization】费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 87,
+          "endPageNum": 129,
+          "totalPages": 155,
+          "corpusId": "tb-core-17"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q4",
@@ -7780,7 +9850,25 @@
           "endPageNum": 133
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q4-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.7 Angular Momentum & SU(2) Algebra",
+          "pageLabel": "P.148–189",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
+          "highlight": "Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion.",
+          "marginNote": "【书旁必记 · Ch.7 Angular Momentum & SU(2) Algebra】费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 148,
+          "endPageNum": 189,
+          "totalPages": 310,
+          "corpusId": "tb-core-17"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q5",
@@ -7846,7 +9934,25 @@
           "endPageNum": 37
         }
       ],
-      "diagramType": "yau-rgflow"
+      "diagramType": "yau-rgflow",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q5-0",
+          "bookTitle": "David Tong《Statistical Physics》",
+          "section": "Ch.3 Quantum Gases (Bose & Fermi)",
+          "pageLabel": "P.68–113",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 9 & Ch. 32): Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$. When a continuous global symmetry $G$ spontaneously breaks to a subgroup $H$, **Goldstone's theorem** guarantees $\\dim(G/H)$ massless scalar modes (e.g., $O(N)\\to O(N-1)$ yields $N-1$ Goldstone bosons on $S^{N-1}$), whose low-energy dynamics is governed by a derivative-coupled nonlinear $\\sigma$-model $\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}g_{ij}(\\pi)\\partial_\\mu\\pi^i\\partial^\\mu\\pi^j$.",
+          "highlight": "Connected Green's functions are generated by $W[J] = -i\\ln Z[J]$ and 1PI vertices by the Legendre transform $\\Gamma[\\phi_{\\text{cl}}]$.",
+          "marginNote": "【书旁必记 · Ch.3 Quantum Gases (Bose & Fermi)】$N_{\\text{GB}} = \\dim(G/H)$；低能有效拉氏量纯导数耦合",
+          "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+          "docFile": "tong-statistical-physics.pdf",
+          "pageNum": 68,
+          "endPageNum": 113,
+          "totalPages": 191,
+          "corpusId": "tb-core-18"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q6",
@@ -7921,7 +10027,25 @@
           "endPageNum": 178
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q6-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.3 Interacting Fields & Feynman Diagrams",
+          "pageLabel": "P.53–86",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.3 Interacting Fields & Feynman Diagrams】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 53,
+          "endPageNum": 86,
+          "totalPages": 155,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q7",
@@ -7987,7 +10111,25 @@
           "endPageNum": 72
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q7-0",
+          "bookTitle": "Binney & Skinner《Quantum Mechanics》",
+          "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
+          "pageLabel": "P.212–234",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Sidney Coleman, *Lectures on Quantum Field Theory* (`arXiv:1110.5013`): Dirac gamma matrices satisfy $\\{\\gamma^\\mu, \\gamma^\\nu\\} = 2\\eta^{\\mu\\nu}\\mathbf{1}_4$ with $\\operatorname{Tr}(\\gamma^\\mu\\gamma^\\nu) = 4\\eta^{\\mu\\nu}$. Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion. **Wick's theorem** expands time-ordered products into normal products plus Feynman propagator contractions $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$, and the **LSZ reduction formula** extracts on-shell S-matrix elements from amputated poles.",
+          "highlight": "Quantizing spin-$1/2$ fields with **anticommutators** makes the Hamiltonian bounded below and enforces Pauli exclusion.",
+          "marginNote": "【书旁必记 · Ch.9 Perturbation Theory & Hellmann–Feynman】费米闭环乘 $(-1)$；量纲 $[\\phi]=\\frac{d-2}{2},\\;[\\lambda]=4-d$",
+          "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+          "docFile": "binney-skinner-oxford-qm.pdf",
+          "pageNum": 212,
+          "endPageNum": 234,
+          "totalPages": 310,
+          "corpusId": "tb-core-17"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q8",
@@ -8062,7 +10204,25 @@
           "endPageNum": 178
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q8-0",
+          "bookTitle": "David Tong《QFT》",
+          "section": "Ch.3 Interacting Fields & Feynman Diagrams",
+          "pageLabel": "P.53–86",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · Ch.3 Interacting Fields & Feynman Diagrams】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/open-books/tong-qft.pdf",
+          "docFile": "tong-qft.pdf",
+          "pageNum": 53,
+          "endPageNum": 86,
+          "totalPages": 155,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q9",
@@ -8128,7 +10288,25 @@
           "endPageNum": 152
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q9-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第3章 运动方程积分与有心力",
+          "pageLabel": "P.38–54",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · 第3章 运动方程积分与有心力】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 38,
+          "endPageNum": 54,
+          "totalPages": 192,
+          "corpusId": "tb-core-16"
+        }
+      ]
     },
     {
       "id": "yau-drill-ch6-q10",
@@ -8203,7 +10381,25 @@
           "endPageNum": 50
         }
       ],
-      "diagramType": "yau-feynman"
+      "diagramType": "yau-feynman",
+      "verbatimFolios": [
+        {
+          "id": "vf-yau-drill-ch6-q10-0",
+          "bookTitle": "Landau《力学（中文5版）》",
+          "section": "第1章 运动方程与拉格朗日量",
+          "pageLabel": "P.14–25",
+          "badgeText": "★ 必背核心",
+          "excerpt": "From Mark Srednicki, *Quantum Field Theory* (Ch. 3 & Ch. 55): Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$, ensuring microcausality $[\\phi(x),\\phi(y)]=0$ at spacelike separation. For massless Maxwell theory in **Coulomb gauge** $\\nabla\\cdot\\mathbf{A}=0$, Gauss's law fixes $A_0=0$ (source-free) and canonical commutators must use the transverse delta function $[A_i(\\mathbf{x},t), \\Pi^j(\\mathbf{y},t)] = i\\hbar\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$.",
+          "highlight": "Real scalar fields satisfy equal-time commutation relations $[\\phi(\\mathbf{x},t), \\pi(\\mathbf{y},t)] = i\\hbar\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$,",
+          "marginNote": "【书旁必记 · 第1章 运动方程与拉格朗日量】库仑规范必用横向投影对易子 $\\delta_{ij}^\\perp$",
+          "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+          "docFile": "landau-vol1-mechanics-cn.pdf",
+          "pageNum": 14,
+          "endPageNum": 25,
+          "totalPages": 192,
+          "corpusId": "tb-core-16"
+        }
+      ]
     }
   ]
 }
