@@ -449,7 +449,8 @@
           "totalPages": 192,
           "corpusId": "tb-core-01"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-26-1"
     },
     {
       "id": "yau-wr-2026-q2",
@@ -528,7 +529,8 @@
           "totalPages": 378,
           "corpusId": "tb-core-05"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-26-2"
     },
     {
       "id": "yau-wr-2026-q3",
@@ -914,7 +916,8 @@
           "totalPages": 192,
           "corpusId": "tb-core-03"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-1"
     },
     {
       "id": "yau-wr-2025-q2",
@@ -1923,7 +1926,8 @@
           "totalPages": 310,
           "corpusId": "tb-core-12"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-23-2"
     },
     {
       "id": "yau-wr-2023-q3",
@@ -2072,7 +2076,8 @@
           "totalPages": 191,
           "corpusId": "tb-core-08"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-23-4"
     },
     {
       "id": "yau-wr-2023-q5",
@@ -2309,7 +2314,8 @@
           "totalPages": 251,
           "corpusId": "tb-core-10"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-22-1"
     },
     {
       "id": "yau-wr-2022-q2",
@@ -2467,7 +2473,8 @@
           "totalPages": 238,
           "corpusId": "tb-core-13"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-22-3"
     },
     {
       "id": "yau-wr-2022-q4",
@@ -2546,7 +2553,8 @@
           "totalPages": 1055,
           "corpusId": "tb-core-13"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-22-3"
     },
     {
       "id": "yau-wr-2022-q5",
@@ -2783,7 +2791,8 @@
           "totalPages": 378,
           "corpusId": "tb-core-05"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-bi"
     },
     {
       "id": "yau-fin-ind-2025-q2",
@@ -2932,7 +2941,8 @@
           "totalPages": 616,
           "corpusId": "tb-core-16"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-mx"
     },
     {
       "id": "yau-fin-ind-2025-q4",
@@ -3239,7 +3249,8 @@
           "totalPages": 238,
           "corpusId": "tb-core-14"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-24-hr"
     },
     {
       "id": "yau-fin-ind-2024-q4",
@@ -4546,7 +4557,8 @@
           "totalPages": 616,
           "corpusId": "tb-core-18"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-on"
     },
     {
       "id": "yau-fin-team-2025-q2",
@@ -4625,7 +4637,8 @@
           "totalPages": 191,
           "corpusId": "tb-core-07"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-bh"
     },
     {
       "id": "yau-fin-team-2025-q3",
@@ -5357,7 +5370,8 @@
           "totalPages": 192,
           "corpusId": "tb-core-03"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-1"
     },
     {
       "id": "yau-drill-ch1-q3",
@@ -6006,7 +6020,8 @@
           "totalPages": 192,
           "corpusId": "tb-core-02"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-26-1"
     },
     {
       "id": "yau-drill-ch1-q10",
@@ -6570,7 +6585,8 @@
           "totalPages": 378,
           "corpusId": "tb-core-05"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-bi"
     },
     {
       "id": "yau-drill-ch2-q6",
@@ -6843,7 +6859,8 @@
           "totalPages": 378,
           "corpusId": "tb-core-06"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-26-2"
     },
     {
       "id": "yau-drill-ch2-q9",
@@ -7881,7 +7898,8 @@
           "totalPages": 378,
           "corpusId": "tb-core-07"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-bh"
     },
     {
       "id": "yau-drill-ch4-q1",
@@ -8136,7 +8154,8 @@
           "totalPages": 191,
           "corpusId": "tb-core-12"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-23-2"
     },
     {
       "id": "yau-drill-ch4-q4",
@@ -10069,7 +10088,8 @@
           "totalPages": 191,
           "corpusId": "tb-core-18"
         }
-      ]
+      ],
+      "relatedProblemId": "yau-w-25-on"
     },
     {
       "id": "yau-drill-ch6-q6",
