@@ -434,6 +434,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2026-q1-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -512,6 +513,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2026-q2-0",
+          "anchorKey": "kc-ch2-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
           "pageLabel": "P.144–177",
@@ -590,6 +592,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2026-q3-0",
+          "anchorKey": "kc-ch4-1-a-0",
           "bookTitle": "David Tong《Quantum Mechanics》",
           "section": "Ch.2.3–2.4 1D Bound States & Scattering",
           "pageLabel": "P.44–65",
@@ -659,6 +662,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2026-q4-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
           "pageLabel": "P.114–140",
@@ -737,6 +741,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2026-q5-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.28 The Renormalization Group & Beta Function",
           "pageLabel": "P.178–184",
@@ -815,6 +820,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2026-q6-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Matthias Blau《GR Notes (2025)》",
           "section": "Curvature & Constant Curvature (dS / Hyperbolic)",
           "pageLabel": "P.338–340",
@@ -893,6 +899,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2025-q1-0",
+          "anchorKey": "kc-ch1-3-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -971,6 +978,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2025-q2-0",
+          "anchorKey": "kc-ch2-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第8章 电磁动量、角动量与守恒律",
           "pageLabel": "P.234–246",
@@ -1049,6 +1057,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2025-q3-0",
+          "anchorKey": "kc-ch4-2-a-0",
           "bookTitle": "David Tong《Quantum Mechanics》",
           "section": "Ch.2.2–2.3 Harmonic Oscillator & Bound States",
           "pageLabel": "P.37–55",
@@ -1118,6 +1127,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2025-q4-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -1196,6 +1206,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2025-q5-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.6 Weak Fields & Gravitational Waves",
           "pageLabel": "P.149–170",
@@ -1274,6 +1285,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2025-q6-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.4 Einstein Equations & Hilbert Action",
           "pageLabel": "P.104–135",
@@ -1352,6 +1364,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2024-q1-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第3章 运动方程积分与有心力",
           "pageLabel": "P.38–54",
@@ -1430,6 +1443,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2024-q2-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Quantum Mechanics》",
           "section": "Ch.2.2–2.3 Harmonic Oscillator & Bound States",
           "pageLabel": "P.37–55",
@@ -1508,6 +1522,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2024-q3-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第9章 电磁波与导体中趋肤效应",
           "pageLabel": "P.247–280",
@@ -1577,6 +1592,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2024-q4-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -1655,6 +1671,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2024-q5-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Matthias Blau《GR Notes (2025)》",
           "section": "Curvature & Constant Curvature (dS / Hyperbolic)",
           "pageLabel": "P.338–340",
@@ -1733,6 +1750,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2024-q6-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.51 Loop Corrections in Yukawa Theory",
           "pageLabel": "P.314–322",
@@ -1811,6 +1829,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2023-q1-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第2章 守恒定律与对称性",
           "pageLabel": "P.26–37",
@@ -1889,6 +1908,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2023-q2-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.3 Harmonic Oscillators & Magnetic Fields",
           "pageLabel": "P.46–66",
@@ -1967,6 +1987,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2023-q3-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第10章 势、洛伦兹规范与推迟势",
           "pageLabel": "P.281–297",
@@ -2036,6 +2057,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2023-q4-0",
+          "anchorKey": "kc-ch3-2-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -2114,6 +2136,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2023-q5-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
           "pageLabel": "P.171–223",
@@ -2192,6 +2215,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2023-q6-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.14 One-Loop Propagator & Renormalization",
           "pageLabel": "P.109–119",
@@ -2270,6 +2294,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2022-q1-0",
+          "anchorKey": "kc-ch4-1-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.1 Discrete Symmetries (Parity & Time Reversal)",
           "pageLabel": "P.10–30",
@@ -2348,6 +2373,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2022-q2-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.7 Angular Momentum & SU(2) Algebra",
           "pageLabel": "P.148–189",
@@ -2426,6 +2452,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2022-q3-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.5 Lie Derivatives & Killing Vectors",
           "pageLabel": "P.136–148",
@@ -2504,6 +2531,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2022-q4-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Matthias Blau《GR Notes (2025)》",
           "section": "Null Hypersurfaces & Event Horizons",
           "pageLabel": "P.375–376",
@@ -2582,6 +2610,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2022-q5-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.1 Classical Field Theory, Noether & EMT",
           "pageLabel": "P.13–26",
@@ -2660,6 +2689,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-wr-2022-q6-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.14 One-Loop Propagator & Renormalization",
           "pageLabel": "P.109–119",
@@ -2738,6 +2768,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2025-q1-0",
+          "anchorKey": "kc-ch2-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第12章 相对论电动力学与场张量",
           "pageLabel": "P.320–364",
@@ -2807,6 +2838,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2025-q2-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -2885,6 +2917,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2025-q3-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.55 Electrodynamics in Coulomb Gauge",
           "pageLabel": "P.335–338",
@@ -2963,6 +2996,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2025-q4-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Goldstein《Classical Mechanics》",
           "section": "Ch.7 Special Relativity & Lorentz Boosts",
           "pageLabel": "P.295–352",
@@ -3041,6 +3075,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2024-q1-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Quantum Mechanics》",
           "section": "Ch.2.2–2.3 Harmonic Oscillator & Bound States",
           "pageLabel": "P.37–55",
@@ -3110,6 +3145,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2024-q2-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -3188,6 +3224,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2024-q3-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
           "pageLabel": "P.171–223",
@@ -3266,6 +3303,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2024-q4-0",
+          "anchorKey": "kc-ch1-2-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第6章 刚体运动与非惯性系",
           "pageLabel": "P.112–148",
@@ -3344,6 +3382,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2023-q1-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -3422,6 +3461,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2023-q2-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.93 Instantons and Theta Vacua",
           "pageLabel": "P.571–581",
@@ -3500,6 +3540,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2023-q3-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.50 Massless Particles & Spinor Helicity",
           "pageLabel": "P.308–313",
@@ -3578,6 +3619,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2023-q4-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.4 Einstein Equations & Hilbert Action",
           "pageLabel": "P.104–135",
@@ -3656,6 +3698,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2022-q1-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
           "pageLabel": "P.212–234",
@@ -3734,6 +3777,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2022-q2-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.4 Einstein Equations & Hilbert Action",
           "pageLabel": "P.104–135",
@@ -3812,6 +3856,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ind-2022-q3-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.55 Electrodynamics in Coulomb Gauge",
           "pageLabel": "P.335–338",
@@ -3881,6 +3926,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2025-q1-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "David Tong《Electromagnetism》",
           "section": "Ch.3 Magnetostatics & Linking/Biot-Savart",
           "pageLabel": "P.49–74",
@@ -3950,6 +3996,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2025-q2-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.6 Path Integrals in Quantum Mechanics",
           "pageLabel": "P.57–62",
@@ -4019,6 +4066,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2024-q1-0",
+          "anchorKey": "kc-ch3-1-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.2 Classical Gases & Partition Functions",
           "pageLabel": "P.38–67",
@@ -4097,6 +4145,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2024-q2-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Goldstein《Classical Mechanics》",
           "section": "Ch.7 Special Relativity & Lorentz Boosts",
           "pageLabel": "P.295–352",
@@ -4166,6 +4215,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2023-q1-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -4244,6 +4294,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2023-q2-0",
+          "anchorKey": "kc-ch6-2-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.4–5 Dirac Equation & Fermion Quantization",
           "pageLabel": "P.87–129",
@@ -4322,6 +4373,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2022-q1-0",
+          "anchorKey": "kc-ch5-3-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.4 Einstein Equations & Hilbert Action",
           "pageLabel": "P.104–135",
@@ -4400,6 +4452,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-ov-2022-q2-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.1 Classical Field Theory, Noether & EMT",
           "pageLabel": "P.13–26",
@@ -4478,6 +4531,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2025-q1-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "Mark Srednicki《QFT》",
           "section": "Ch.32 Spontaneous Breaking & Goldstone Bosons",
           "pageLabel": "P.205–209",
@@ -4556,6 +4610,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2025-q2-0",
+          "anchorKey": "kc-ch3-1-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.1 Microcanonical & Canonical Ensembles",
           "pageLabel": "P.7–37",
@@ -4634,6 +4689,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2025-q3-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Quantum Mechanics》",
           "section": "Ch.4 Angular Momentum & 3D Schrödinger Eq.",
           "pageLabel": "P.98–133",
@@ -4712,6 +4768,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2024-q1-0",
+          "anchorKey": "kc-ch4-2-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
           "pageLabel": "P.113–155",
@@ -4790,6 +4847,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2024-q2-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.2 Canonical Quantization of Free Fields",
           "pageLabel": "P.27–52",
@@ -4868,6 +4926,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2024-q3-0",
+          "anchorKey": "kc-ch5-3-a-0",
           "bookTitle": "Matthias Blau《GR Notes (2025)》",
           "section": "Killing Vectors, Symmetries & Conserved Charges",
           "pageLabel": "P.247–248",
@@ -4946,6 +5005,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2023-q1-0",
+          "anchorKey": "kc-ch3-2-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -5015,6 +5075,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2023-q2-0",
+          "anchorKey": "kc-ch4-1-a-0",
           "bookTitle": "David Tong《Quantum Mechanics》",
           "section": "Ch.2.3–2.4 1D Bound States & Scattering",
           "pageLabel": "P.44–65",
@@ -5093,6 +5154,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-fin-team-2023-q3-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.6 Quantum Electrodynamics & Gauge Fixing",
           "pageLabel": "P.130–155",
@@ -5186,6 +5248,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q1-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -5279,6 +5342,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q2-0",
+          "anchorKey": "kc-ch1-3-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -5363,6 +5427,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q3-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第3章 运动方程积分与有心力",
           "pageLabel": "P.38–54",
@@ -5456,6 +5521,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q4-0",
+          "anchorKey": "kc-ch1-2-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第6章 刚体运动与非惯性系",
           "pageLabel": "P.112–148",
@@ -5549,6 +5615,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q5-0",
+          "anchorKey": "kc-ch1-3-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第7章 正则方程与哈密顿-雅可比",
           "pageLabel": "P.149–185",
@@ -5642,6 +5709,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q6-0",
+          "anchorKey": "kc-ch1-3-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -5735,6 +5803,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q7-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
           "pageLabel": "P.113–155",
@@ -5828,6 +5897,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q8-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
           "pageLabel": "P.113–155",
@@ -5921,6 +5991,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q9-0",
+          "anchorKey": "kc-ch1-2-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
@@ -6014,6 +6085,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch1-q10-0",
+          "anchorKey": "kc-ch1-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第7章 正则方程与哈密顿-雅可比",
           "pageLabel": "P.149–185",
@@ -6107,6 +6179,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q1-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
           "pageLabel": "P.113–155",
@@ -6200,6 +6273,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q2-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.4 Charged Particle in Magnetic Fields & Landau Levels",
           "pageLabel": "P.113–155",
@@ -6293,6 +6367,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q3-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第11章 电磁辐射与偶极辐射",
           "pageLabel": "P.298–319",
@@ -6386,6 +6461,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q4-0",
+          "anchorKey": "kc-ch2-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第11章 电磁辐射与偶极辐射",
           "pageLabel": "P.298–319",
@@ -6479,6 +6555,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q5-0",
+          "anchorKey": "kc-ch2-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第12章 相对论电动力学与场张量",
           "pageLabel": "P.320–364",
@@ -6572,6 +6649,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q6-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第9章 电磁波与导体中趋肤效应",
           "pageLabel": "P.247–280",
@@ -6665,6 +6743,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q7-0",
+          "anchorKey": "kc-ch2-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第9章 电磁波与导体中趋肤效应",
           "pageLabel": "P.247–280",
@@ -6749,6 +6828,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q8-0",
+          "anchorKey": "kc-ch2-3-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
           "pageLabel": "P.144–177",
@@ -6842,6 +6922,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q9-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第9章 电磁波与导体中趋肤效应",
           "pageLabel": "P.247–280",
@@ -6926,6 +7007,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch2-q10-0",
+          "anchorKey": "kc-ch2-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
           "pageLabel": "P.144–177",
@@ -7010,6 +7092,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q1-0",
+          "anchorKey": "kc-ch3-1-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
           "pageLabel": "P.114–140",
@@ -7094,6 +7177,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q2-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第5章 静磁学、毕奥-萨伐尔与磁矢势",
           "pageLabel": "P.144–177",
@@ -7178,6 +7262,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q3-0",
+          "anchorKey": "kc-ch3-2-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -7262,6 +7347,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q4-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -7346,6 +7432,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q5-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -7430,6 +7517,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q6-0",
+          "anchorKey": "kc-ch3-2-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -7514,6 +7602,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q7-0",
+          "anchorKey": "kc-ch3-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.5 Ising Model, Mean-Field & Landau Theory",
           "pageLabel": "P.141–191",
@@ -7598,6 +7687,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q8-0",
+          "anchorKey": "kc-ch3-2-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -7682,6 +7772,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q9-0",
+          "anchorKey": "kc-ch3-1-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
           "pageLabel": "P.114–140",
@@ -7775,6 +7866,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch3-q10-0",
+          "anchorKey": "kc-ch3-1-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第11章 电磁辐射与偶极辐射",
           "pageLabel": "P.298–319",
@@ -7859,6 +7951,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q1-0",
+          "anchorKey": "kc-ch4-2-a-0",
           "bookTitle": "David Tong《Topics in QM》",
           "section": "Ch.1 Discrete Symmetries (Parity & Time Reversal)",
           "pageLabel": "P.10–30",
@@ -7943,6 +8036,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q2-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -8027,6 +8121,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q3-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -8111,6 +8206,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q4-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
           "pageLabel": "P.212–234",
@@ -8195,6 +8291,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q5-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -8279,6 +8376,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q6-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第3章 运动方程积分与有心力",
           "pageLabel": "P.38–54",
@@ -8363,6 +8461,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q7-0",
+          "anchorKey": "kc-ch4-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第3章 运动方程积分与有心力",
           "pageLabel": "P.38–54",
@@ -8447,6 +8546,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q8-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -8531,6 +8631,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q9-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -8615,6 +8716,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch4-q10-0",
+          "anchorKey": "kc-ch4-3-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
           "pageLabel": "P.212–234",
@@ -8699,6 +8801,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q1-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.5 Lie Derivatives & Killing Vectors",
           "pageLabel": "P.136–148",
@@ -8792,6 +8895,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q2-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.4 Einstein Equations & Hilbert Action",
           "pageLabel": "P.104–135",
@@ -8885,6 +8989,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q3-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
           "pageLabel": "P.171–223",
@@ -8978,6 +9083,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q4-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.7 Schwarzschild, Horizons & BH Thermo",
           "pageLabel": "P.171–223",
@@ -9062,6 +9168,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q5-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.5 Lie Derivatives & Killing Vectors",
           "pageLabel": "P.136–148",
@@ -9146,6 +9253,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q6-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
           "pageLabel": "P.212–234",
@@ -9230,6 +9338,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q7-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.4 Thermodynamics & Clausius–Clapeyron",
           "pageLabel": "P.114–140",
@@ -9323,6 +9432,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q8-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第11章 电磁辐射与偶极辐射",
           "pageLabel": "P.298–319",
@@ -9416,6 +9526,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q9-0",
+          "anchorKey": "kc-ch5-2-a-0",
           "bookTitle": "Griffiths《电动力学导论》",
           "section": "第11章 电磁辐射与偶极辐射",
           "pageLabel": "P.298–319",
@@ -9500,6 +9611,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch5-q10-0",
+          "anchorKey": "kc-ch5-1-a-0",
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
           "section": "Ch.5 Lie Derivatives & Killing Vectors",
           "pageLabel": "P.136–148",
@@ -9584,6 +9696,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q1-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -9677,6 +9790,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q2-0",
+          "anchorKey": "kc-ch6-2-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.3 Interacting Fields & Feynman Diagrams",
           "pageLabel": "P.53–86",
@@ -9770,6 +9884,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q3-0",
+          "anchorKey": "kc-ch6-2-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.4–5 Dirac Equation & Fermion Quantization",
           "pageLabel": "P.87–129",
@@ -9854,6 +9969,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q4-0",
+          "anchorKey": "kc-ch6-2-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.7 Angular Momentum & SU(2) Algebra",
           "pageLabel": "P.148–189",
@@ -9938,6 +10054,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q5-0",
+          "anchorKey": "kc-ch6-3-a-0",
           "bookTitle": "David Tong《Statistical Physics》",
           "section": "Ch.3 Quantum Gases (Bose & Fermi)",
           "pageLabel": "P.68–113",
@@ -10031,6 +10148,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q6-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.3 Interacting Fields & Feynman Diagrams",
           "pageLabel": "P.53–86",
@@ -10115,6 +10233,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q7-0",
+          "anchorKey": "kc-ch6-2-a-0",
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
           "section": "Ch.9 Perturbation Theory & Hellmann–Feynman",
           "pageLabel": "P.212–234",
@@ -10208,6 +10327,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q8-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "David Tong《QFT》",
           "section": "Ch.3 Interacting Fields & Feynman Diagrams",
           "pageLabel": "P.53–86",
@@ -10292,6 +10412,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q9-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第3章 运动方程积分与有心力",
           "pageLabel": "P.38–54",
@@ -10385,6 +10506,7 @@
       "verbatimFolios": [
         {
           "id": "vf-yau-drill-ch6-q10-0",
+          "anchorKey": "kc-ch6-1-a-0",
           "bookTitle": "Landau《力学（中文5版）》",
           "section": "第1章 运动方程与拉格朗日量",
           "pageLabel": "P.14–25",
