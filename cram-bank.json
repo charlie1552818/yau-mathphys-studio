@@ -1,0 +1,1180 @@
+{
+  "version": "2026-12-20-v26",
+  "siteId": "yau-mathphys-studio",
+  "title": "丘赛数学物理 · 考前速背与盲背自测卡",
+  "subtitle": "覆盖 2022–2026 丘赛考情规律、十大符号约定排雷、十二条秒杀二级结论、八张横向速查表与总决赛英文口试套路 · 全 44 卡 · 30 条 S 级必背 · 逐条绑定原书精准页码",
+  "categories": [
+    {
+      "id": "intel",
+      "label": "考情与分值规律",
+      "description": "2022–2026 丘赛半决赛笔试与清华总决赛口试结构、权重重心与命题演变规律"
+    },
+    {
+      "id": "conventions",
+      "label": "符号约定与陷阱",
+      "description": "六大模块最易反号、漏因子或混用体系的教材约定对比与排雷清单"
+    },
+    {
+      "id": "corollaries",
+      "label": "秒杀二级结论",
+      "description": "考场高频复现、一步直出结果或用于交叉验算的硬核物理结论与精确系数"
+    },
+    {
+      "id": "tables",
+      "label": "核心对比结论表",
+      "description": "多体系、多模型、多度规与多场量化的结构化横向对比速查表"
+    },
+    {
+      "id": "playbooks",
+      "label": "压轴大题与英文口试套路",
+      "description": "半决赛限时推导范式与清华总决赛 40 分钟演草加 30 分钟英文黑板答辩策略"
+    }
+  ],
+  "items": [
+    {
+      "id": "cram-intel-01",
+      "categoryId": "intel",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "半决赛 2 小时 6 题格局与 2023–2026 新考纲演变",
+      "prompt": "2022 届与 2023–2026 届丘赛数学物理半决赛的试卷结构有何根本区别？每题平均分配多少时间？",
+      "answerMarkdown": "2022 届第 13 届半决赛 6 题仅覆盖量子力学 2 题、广义相对论 2 题与量子场论 2 题。自 2023 届第 14 届启用新版官方《Syllabus on Mathematical Physics》起，半决赛笔试稳定为以下格局：\n\n- **固定六模块全覆盖**：==2023–2026 连续四届半决赛均为 2 小时、6 道全英文计算与证明大题，经典力学、电动力学、热力学与统计物理、量子力学、广义相对论、量子场论恰好各占 1 题==。\n- **严格时间预算**：总时长 120 分钟对应每题均值 20 分钟；考场应以前 4 题每题 15–18 分钟拿满步骤分，留足 40–45 分钟攻坚 GR 与 QFT 压轴计算。\n- **全英文规范书写**：题面与参考解答均使用标准理论物理英文术语，开头显式声明度规与单位约定即可规避评阅歧义。",
+      "pitfall": "不要沿用 2022 届旧印象而忽视经典力学、电动力学与统计物理；2023–2026 届这三科已固定占据半决赛半壁江山。",
+      "tags": [
+        "考纲演变",
+        "半决赛",
+        "时间分配",
+        "六大模块"
+      ],
+      "cardId": "kc-ch1-1",
+      "textbookRef": {
+        "bookTitle": "丘赛官方《Syllabus on Mathematical Physics》",
+        "topic": "官方六大考核模块与九部指定参考书",
+        "pdfUrl": "materials/syllabus/yau-syllabus-mathphys.pdf",
+        "docFile": "Syllabus on Mathematical Physics.pdf",
+        "pageNum": 1,
+        "endPageNum": 3,
+        "totalPages": 3
+      }
+    },
+    {
+      "id": "cram-intel-02",
+      "categoryId": "intel",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "笔试 72% 得分重心：力电统量前四题拿满策略",
+      "prompt": "为何备考半决赛必须以经典力学、电动力学、统计物理与量子力学为核心得分盘？各题典型设问结构是什么？",
+      "answerMarkdown": "在 2023–2026 届半决赛 24 道真题中，力、电、统、量四大模块共占 16 题，占题量 $66.7\\%$；结合步骤分给分密度与可拿满率，==力电统量实际贡献半决赛约 72% 的稳定有效得分，是晋级清华总决赛的压舱石==。\n\n- **经典力学第 1 题**：常以带约束的耦合机构切入，如 2025 旋转圆环小珠、2026 滑移单摆与圆锥摆，按“拉氏量，守恒量与分岔，微振动或反力”递进。\n- **电动力学第 2 或第 3 题**：偏重边值展开、高斯波包或趋肤效应，如 2026 双圆环线圈亥姆霍兹条件与近轴展开、2025 圆偏振波包。\n- **热统与量子两题**：结构清晰、代数特征鲜明，只要不丢系数 $2$、$4\\pi$ 或简并因子即可全额落袋。",
+      "pitfall": "切忌在 GR 曲率长计算或 QFT 单圈发散中死磕超过 30 分钟而漏掉前四题的收尾小问，前四题任一小问的单位时间得分率远高于后两题。",
+      "tags": [
+        "得分重心",
+        "力电统量",
+        "2026真题",
+        "策略"
+      ],
+      "cardId": "kc-ch2-1",
+      "textbookRef": {
+        "bookTitle": "2026 数学物理半决赛笔试原卷",
+        "topic": "Problems 1–6 全卷题型与难度梯度",
+        "pdfUrl": "materials/written/yau-2026-written.pdf",
+        "docFile": "yau-2026-written.pdf",
+        "pageNum": 1,
+        "endPageNum": 3,
+        "totalPages": 3
+      }
+    },
+    {
+      "id": "cram-intel-03",
+      "categoryId": "intel",
+      "chapterId": "ch3",
+      "tier": "A",
+      "title": "热统与统计物理命题画像：配分函数、相变与黑洞热力学",
+      "prompt": "2023–2026 届丘赛统计物理真题反复围绕哪三条主线出题？",
+      "answerMarkdown": "梳理 2023–2026 半决赛与总决赛统计物理 10 道真题，考点高度集中于三条主线：\n\n1. **量子气体与热力学关系**：2023 半决赛考 1D 无质量玻色气体内能与热容，2026 半决赛考气液相共存与 Clausius-Clapeyron 方程。\n2. **伊辛模型多维拓展**：==2024 半决赛平均场伊辛、2025 半决赛伊辛精确热力学、2024 总决赛 Cayley 树伊辛、2025 总决赛 1D 长程 $1/r^\\alpha$ 伊辛==，几乎年年出现。\n3. **非常规系综与负热容**：2025 总决赛团体 P2 考查指数态密度、黑洞负热容及有限热浴稳定性判据。",
+      "pitfall": "处理 1D 无质量玻色子或光子气时，忘记区分左右行两个运动方向或偏振简并度，会直接导致自由能与内能差一个因子 $2$。",
+      "tags": [
+        "热统考情",
+        "伊辛模型",
+        "黑洞热力学",
+        "配分函数"
+      ],
+      "cardId": "kc-ch3-1",
+      "textbookRef": {
+        "bookTitle": "2025 数学物理半决赛笔试原卷",
+        "topic": "Problem 4 · Exact Thermodynamics of the Ising Model",
+        "pdfUrl": "materials/written/yau-2025-written.pdf",
+        "docFile": "yau-2025-written.pdf",
+        "pageNum": 1,
+        "endPageNum": 4,
+        "totalPages": 4
+      }
+    },
+    {
+      "id": "cram-intel-04",
+      "categoryId": "intel",
+      "chapterId": "ch4",
+      "tier": "A",
+      "title": "量子力学命题画像：对称性、谐振子代数与共振散射",
+      "prompt": "丘赛量子力学笔试与口试最偏好哪几类数学结构？哪些教材章节最贴合真题风格？",
+      "answerMarkdown": "丘赛量子力学极少考查繁琐的特殊函数查表，核心偏好**对称性与算符代数**：\n\n- **离散对称与时间反演**：2022 半决赛 P1 考反幺正时间反演与 1D 实波函数，直接对标 Tong《Topics in QM》第 1 章与 Binney & Skinner 第 4 章。\n- **谐振子与磁场代数**：==2022/2023 考 2D 谐振子手性升降算符与 $SU(2)$ 对称，2024 考受驱谐振子，2025 考匀强电场中带电谐振子==，高频结合朗道能级与 Fock-Darwin 谱。\n- **低维势与散射定理**：2026 半决赛 P3 考 1D 双 $\\delta$ 势共振隧穿与 3D 散射，重点检核概率流守恒、波函数导数跃变与光学定理。",
+      "pitfall": "处理 $\\delta(x-a)$ 势的薛定谔方程时，易漏掉波函数一阶导数跃变系数中的 $\\frac{2m}{\\hbar^2}$ 或把正负号写反。",
+      "tags": [
+        "量子考情",
+        "时间反演",
+        "谐振子代数",
+        "散射"
+      ],
+      "cardId": "kc-ch4-1",
+      "textbookRef": {
+        "bookTitle": "2022 半决赛官方标准解答",
+        "topic": "Problems 1–2 · Time Reversal & 2D Harmonic Oscillator",
+        "pdfUrl": "materials/written/yau-2022-written-sol.pdf",
+        "docFile": "yau-2022-written-sol.pdf",
+        "pageNum": 1,
+        "endPageNum": 3,
+        "totalPages": 8
+      }
+    },
+    {
+      "id": "cram-intel-05",
+      "categoryId": "intel",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "广义相对论命题画像：度规曲率、Killing 证明与黑洞量纲",
+      "prompt": "半决赛与总决赛的广义相对论考题在考查侧重上有何明显分层？",
+      "answerMarkdown": "广义相对论在笔试与口试呈现清晰的两极分层：\n\n- **半决赛笔试侧重解析几何运算与张量证明**：==2022 考 Killing 矢量二阶导恒等式与视界零测地线，2023 考真空爱因斯坦方程求解，2024 考 de Sitter 时空，2025 考双星引力波旋进，2026 考 Klein 圆盘度规曲率==。\n- **总决赛口试侧重黑洞物理直觉与量纲估算**：2024 总决赛 Individual P3 集中考查史瓦西半径、霍金辐射寿命、原初黑洞质量阈值与极端带电黑洞。\n- **核心提速工具**：掌握测地线拉氏量速求 $\\Gamma^\\lambda_{\\mu\\nu}$ 与 Killing 恒等式，可把半决赛 GR 大题计算量压缩一半以上。",
+      "pitfall": "黎曼张量指标顺序与 Ricci 张量缩并位置在不同教材中可能差一个整体负号，答题首行务必写清所采用的 $R^\\rho{}_{\\sigma\\mu\\nu}$ 定义式。",
+      "tags": [
+        "广相考情",
+        "Killing矢量",
+        "曲率计算",
+        "黑洞物理"
+      ],
+      "cardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "2022 半决赛官方标准解答",
+        "topic": "Problems 3–4 · Killing Identity & Event Horizon",
+        "pdfUrl": "materials/written/yau-2022-written-sol.pdf",
+        "docFile": "yau-2022-written-sol.pdf",
+        "pageNum": 4,
+        "endPageNum": 6,
+        "totalPages": 8
+      }
+    },
+    {
+      "id": "cram-intel-06",
+      "categoryId": "intel",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "清华总决赛赛制与 QFT 高频压轴分布",
+      "prompt": "清华总决赛 Individual、Overall、Team 三类赛制如何进行？为什么 QFT 成为总决赛头号区分模块？",
+      "answerMarkdown": "入围清华总决赛后，考核切换为**40 分钟闭卷独立演草加 30 分钟全英文黑板口试**，评委团由国际一线数学物理学者组成，随时打断追问物理意义与极端极限。\n\n- **总决赛 2022–2025 题量分布**：全部 11 套总决赛原卷共 32 题，其中 ==QFT 占 8 题居六大模块之首，紧随其后为 QM 7 题、Stat 6 题、GR 5 题、CM 4 题、EM 2 题==。\n- **QFT 压轴高频核心**：$O(N)$ 矢量与伴随表示自发对称性破缺、Goldstone 低能有效作用量、$d$ 维 Maxwell 场库仑规范量子化、标度与共形不变性、单圈重整化与 RG 流。\n- **前沿交叉趋势**：Born-Infeld 非线性电动力学与黑洞微观热力学常横跨两三个模块综合设问。",
+      "pitfall": "口试中切忌只低头闷写代数细节；评委最看重你能否在 3 分钟内清晰交代对称群、物理自由度计数以及低能或强弱耦合极限。",
+      "tags": [
+        "总决赛",
+        "英文口试",
+        "QFT压轴",
+        "赛制"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "2025 清华总决赛个人单项原卷",
+        "topic": "Individual Problems 1–4 · Born-Infeld / Ising / d-dim Maxwell",
+        "pdfUrl": "materials/finals/yau-2025-finals-individual.pdf",
+        "docFile": "yau-2025-finals-individual.pdf",
+        "pageNum": 1,
+        "endPageNum": 2,
+        "totalPages": 2
+      }
+    },
+    {
+      "id": "cram-conv-01",
+      "categoryId": "conventions",
+      "chapterId": "ch5",
+      "tier": "S",
+      "title": "GR $(-,+,+,+)$ 与 QFT $(+,-,-,-)$ 度规符号约定对照",
+      "prompt": "从 GR 常用的 $(-,+,+,+)$ 切换到 QFT 常用的 $(+,-,-,-)$ 时，质壳条件、标量拉氏量、$\\gamma$ 矩阵反交换子与费曼传播子如何变号？",
+      "answerMarkdown": "GR 主流教材 Carroll、Tong GR、Wald 以及 QFT 教材 Srednicki、Weinberg 采用东海岸约定 $\\eta_{\\mu\\nu}=\\operatorname{diag}(-,+,+,+)$；而 Peskin & Schroeder、Tong QFT、Coleman 采用西海岸约定 $\\eta_{\\mu\\nu}=\\operatorname{diag}(+,-,-,-)$。\n\n| 物理量或方程 | 东海岸 $(-,+,+,+)$ | 西海岸 $(+,-,-,-)$ |\n| :--- | :--- | :--- |\n| 质壳条件 | $p^2 = p_\\mu p^\\mu = -m^2$ | $p^2 = p_\\mu p^\\mu = +m^2$ |\n| 类时间隔 | $\\mathrm{d}s^2 < 0$ | $\\mathrm{d}s^2 > 0$ |\n| 实标量拉氏量 | $\\mathcal{L} = -\\frac{1}{2}\\partial_\\mu\\phi\\partial^\\mu\\phi - \\frac{1}{2}m^2\\phi^2$ | $\\mathcal{L} = \\frac{1}{2}\\partial_\\mu\\phi\\partial^\\mu\\phi - \\frac{1}{2}m^2\\phi^2$ |\n| 标量费曼传播子 | $\\tilde D_F(p) = \\frac{-i}{p^2 + m^2 - i\\epsilon}$ | $\\tilde D_F(p) = \\frac{i}{p^2 - m^2 + i\\epsilon}$ |\n| 狄拉克代数 | $\\{\\gamma^\\mu,\\gamma^\\nu\\} = -2\\eta^{\\mu\\nu}$ | $\\{\\gamma^\\mu,\\gamma^\\nu\\} = +2\\eta^{\\mu\\nu}$ |\n\n==检验动能项符号的万能准则：无论何种度规，展开后时间导数平方项必须为正，即 $+\\frac{1}{2}(\\partial_0\\phi)^2$，梯度项为负 $-\\frac{1}{2}(\\nabla\\phi)^2$==。",
+      "pitfall": "在电磁场拉氏量 $\\mathcal{L}=-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ 中，因为 $F_{0i}F^{0i}=-\\mathbf{E}^2$ 在两种度规下都有一时间一空间指标反号，所以 $-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}=\\frac{1}{2}(\\mathbf{E}^2-\\mathbf{B}^2)$ 在两种度规下符号完全一致！",
+      "tags": [
+        "度规符号",
+        "东海岸",
+        "西海岸",
+        "传播子"
+      ],
+      "cardId": "kc-ch5-2",
+      "textbookRef": {
+        "bookTitle": "Sean Carroll《GR Lecture Notes》",
+        "topic": "Ch.1 Special Relativity & Flat Spacetime Metric Signature",
+        "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+        "docFile": "carroll-gr-arxiv-9712019.pdf",
+        "pageNum": 13,
+        "endPageNum": 20,
+        "totalPages": 238
+      }
+    },
+    {
+      "id": "cram-conv-02",
+      "categoryId": "conventions",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "Landau 与 Goldstein 泊松括号反号陷阱",
+      "prompt": "Landau《力学》与 Goldstein / Tong / Arnold 的泊松括号定义相差什么符号？两者对基本括号 $\\{q,p\\}$ 与运动方程有何影响？",
+      "answerMarkdown": "现代英美教材 Goldstein、David Tong、Arnold 以及量子力学正则量子化规则均采用标准定义：\n$$\\{f, g\\}_G = \\sum_i \\left(\\frac{\\partial f}{\\partial q_i}\\frac{\\partial g}{\\partial p_i} - \\frac{\\partial f}{\\partial p_i}\\frac{\\partial g}{\\partial q_i}\\right)$$\n在此约定下，$\\{q_i, p_j\\}_G = \\delta_{ij}$，时间演化为 ==$\\frac{\\mathrm{d}f}{\\mathrm{d}t} = \\frac{\\partial f}{\\partial t} + \\{f, H\\}_G$==，直接对应量子对易子 $\\{f,g\\}_G \\mapsto \\frac{1}{i\\hbar}[\\hat f, \\hat g]$。\n\nLandau《力学》第 42 节采取相反定义 $\\{f, g\\}_L = -\\{f, g\\}_G$，导致 $\\{q_i, p_j\\}_L = -\\delta_{ij}$，且时间演化写作 $\\frac{\\mathrm{d}f}{\\mathrm{d}t} = \\frac{\\partial f}{\\partial t} + \\{H, f\\}_L$。",
+      "pitfall": "在丘赛英文卷中统一采用 Goldstein 与 Tong 的标准定义 $\\{q_i, p_j\\}=+\\delta_{ij}$；核对 Landau《力学》习题解答时务必把所有泊松括号整体乘以 $-1$。",
+      "tags": [
+        "泊松括号",
+        "Landau",
+        "Goldstein",
+        "反号陷阱"
+      ],
+      "cardId": "kc-ch1-3",
+      "textbookRef": {
+        "bookTitle": "Landau《力学》中文第5版",
+        "topic": "§42 泊松括号定义与正则方程",
+        "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+        "docFile": "landau-vol1-mechanics-cn.pdf",
+        "pageNum": 154,
+        "endPageNum": 156,
+        "totalPages": 192
+      }
+    },
+    {
+      "id": "cram-conv-03",
+      "categoryId": "conventions",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "非定常约束下 $H = T_2 - T_0 + V \\ne E$ 陷阱",
+      "prompt": "当系统存在显含时间的旋转或平移约束时，哈密顿量 $H$ 与机械能 $E = T + V$ 何时相等、何时不等？$H$ 守恒的条件是什么？",
+      "answerMarkdown": "若广义坐标到笛卡尔坐标的变换 $\\mathbf{r}_a = \\mathbf{r}_a(q, t)$ 显含时间 $t$，则动能按广义速度 $\\dot q$ 的齐次次数分解为 $T = T_2 + T_1 + T_0$，其中 $T_k$ 为 $\\dot q$ 的 $k$ 次齐次式。\n\n由欧拉齐次函数定理，广义能量即雅可比积分与哈密顿量为：\n$$H = \\sum_i \\frac{\\partial L}{\\partial \\dot q_i}\\dot q_i - L = (2T_2 + T_1) - (T_2 + T_1 + T_0 - V) = T_2 - T_0 + V$$\n而真实机械能为 $E = T + V = T_2 + T_1 + T_0 + V$。因此 ==只要存在 $T_1 \\ne 0$ 或 $T_0 \\ne 0$，必有 $H \\ne E$；且 $\\frac{\\mathrm{d}H}{\\mathrm{d}t} = -\\frac{\\partial L}{\\partial t}$，故 $\\partial_t L = 0$ 时守恒的是 $H$ 而不是 $E$==。\n\n典型真题为 2025 半决赛 P1 旋转竖直圆环上的小珠：$T_0 = \\frac{1}{2}m\\Omega^2 R^2 \\sin^2\\theta$，故 $H = \\frac{1}{2}mR^2\\dot\\theta^2 - \\frac{1}{2}m\\Omega^2 R^2\\sin^2\\theta - mgR\\cos\\theta$ 严格守恒，其中 $-T_0$ 正是离心势能。",
+      "pitfall": "在旋转圆环题中若误把 $E = T_2 + T_0 + V$ 当作守恒量，离心势能会多出一个致命的反向正号，导致超临界分岔判据完全失效。",
+      "tags": [
+        "非定常约束",
+        "雅可比积分",
+        "旋转圆环",
+        "哈密顿量"
+      ],
+      "cardId": "kc-ch1-1",
+      "textbookRef": {
+        "bookTitle": "David Tong《Classical Dynamics》",
+        "topic": "§2.5.1 Bead on a Rotating Hoop & §4.1 Hamiltonian",
+        "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
+        "docFile": "tong-classical-dynamics.pdf",
+        "pageNum": 32,
+        "endPageNum": 34,
+        "totalPages": 139
+      }
+    },
+    {
+      "id": "cram-conv-04",
+      "categoryId": "conventions",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "劳斯函数 $R = L - p_i\\dot q_i$ 与教材变号陷阱",
+      "prompt": "使用劳斯函数消去循环坐标时，两种常见定义 $R = L - \\sum p_i\\dot q_i$ 与 $R_L = \\sum p_i\\dot q_i - L$ 的运动方程符号有什么区别？",
+      "answerMarkdown": "设系统具有循环坐标 $q_i$，即不显含于 $L$ 且共轭动量 $p_i = \\partial L / \\partial \\dot q_i = \\text{const}$，以及非循环坐标 $q_\\alpha$。\n\n- **考场推荐定义 · 有效拉氏量写法**：\n$$R(q_\\alpha, \\dot q_\\alpha, p_i, t) = L - \\sum_i p_i \\dot q_i$$\n==此定义下 $R$ 直接充当非循环坐标 $q_\\alpha$ 的有效拉格朗日函数==：$\\frac{\\mathrm{d}}{\\mathrm{d}t}\\frac{\\partial R}{\\partial \\dot q_\\alpha} - \\frac{\\partial R}{\\partial q_\\alpha} = 0$，且循环坐标演化为 $\\dot q_i = -\\frac{\\partial R}{\\partial p_i}$。\n- **Landau §41 与 Goldstein §8.3 定义**：$R_{\\text{LG}} = \\sum_i p_i \\dot q_i - L = -R$，此时 $\\dot q_i = +\\frac{\\partial R_{\\text{LG}}}{\\partial p_i}$，对非循环坐标形式不变但动能与势能整体反号。\n\n**禁止的操作**：把 $p_i = \\text{const}$ 直接代回原 $L$ 而忘记减去 $p_i\\dot q_i$！",
+      "pitfall": "若将循环动量 $p_x = (M+m)\\dot x + ml\\dot\\theta\\cos\\theta$ 直接代回滑移单摆的原 $L$，交叉动能项会产生严重符号错误；必须执行 $R = L - p_x\\dot x$ 勒让德变换后再消去 $\\dot x$。",
+      "tags": [
+        "劳斯函数",
+        "循环坐标",
+        "滑移摆",
+        "勒让德变换"
+      ],
+      "cardId": "kc-ch1-1",
+      "textbookRef": {
+        "bookTitle": "Landau《Mechanics (3rd Ed. EN)》",
+        "topic": "§41 The Routhian",
+        "pdfUrl": "materials/textbooks/landau-vol1-mechanics-en.pdf",
+        "docFile": "landau-vol1-mechanics-en.pdf",
+        "pageNum": 160,
+        "endPageNum": 161,
+        "totalPages": 197
+      }
+    },
+    {
+      "id": "cram-conv-05",
+      "categoryId": "conventions",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "SI、Gaussian 与 Heaviside-Lorentz 电磁单位制换算",
+      "prompt": "如何在 SI、Gaussian 与 Heaviside-Lorentz 三套电磁单位制之间一秒无损切换麦氏方程、洛伦兹力与能量密度？",
+      "answerMarkdown": "| 物理方程 | SI 制 · Griffiths / Tong EM | Gaussian 制 · Landau / Jackson | Heaviside-Lorentz 制 · QFT $c=1$ |\n| :--- | :--- | :--- | :--- |\n| 高斯定律 | $\\nabla\\cdot\\mathbf{E} = \\rho / \\varepsilon_0$ | $\\nabla\\cdot\\mathbf{E} = 4\\pi\\rho$ | $\\nabla\\cdot\\mathbf{E} = \\rho$ |\n| 安培-麦氏 | $\\nabla\\times\\mathbf{B} = \\mu_0\\mathbf{J} + \\mu_0\\varepsilon_0\\partial_t\\mathbf{E}$ | $\\nabla\\times\\mathbf{B} = \\frac{4\\pi}{c}\\mathbf{J} + \\frac{1}{c}\\partial_t\\mathbf{E}$ | $\\nabla\\times\\mathbf{B} = \\mathbf{J} + \\partial_t\\mathbf{E}$ |\n| 洛伦兹力 | $q(\\mathbf{E} + \\mathbf{v}\\times\\mathbf{B})$ | $q(\\mathbf{E} + \\frac{\\mathbf{v}}{c}\\times\\mathbf{B})$ | $q(\\mathbf{E} + \\mathbf{v}\\times\\mathbf{B})$ |\n| 电磁能密 | $\\frac{1}{2}(\\varepsilon_0 E^2 + B^2/\\mu_0)$ | $\\frac{1}{8\\pi}(E^2 + B^2)$ | $\\frac{1}{2}(E^2 + B^2)$ |\n| 精细结构常数 | $\\alpha = \\frac{e^2}{4\\pi\\varepsilon_0\\hbar c}$ | $\\alpha = \\frac{e^2}{\\hbar c}$ | $\\alpha = \\frac{e^2}{4\\pi}$ |\n\n==SI 转 Gaussian 速记法则：令 $\\varepsilon_0 \\to \\frac{1}{4\\pi}$、$\\mu_0 \\to \\frac{4\\pi}{c^2}$、$\\mathbf{B}_{\\text{SI}} \\to \\frac{\\mathbf{B}_G}{c}$==；SI 转 Heaviside-Lorentz 直接令 $\\varepsilon_0 = \\mu_0 = c = 1$。",
+      "pitfall": "在 Gaussian 制下法拉第定律是 $\\nabla\\times\\mathbf{E}=-\\frac{1}{c}\\partial_t\\mathbf{B}$，而 SI 制没有 $1/c$；混用时平面波的 $E/B$ 比值会立刻露出量纲破绽。",
+      "tags": [
+        "单位制换算",
+        "SI",
+        "Gaussian",
+        "Heaviside-Lorentz"
+      ],
+      "cardId": "kc-ch2-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Electromagnetism》",
+        "topic": "Ch.1 Maxwell Equations & Unit Conventions",
+        "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
+        "docFile": "tong-electromagnetism.pdf",
+        "pageNum": 10,
+        "endPageNum": 15,
+        "totalPages": 236
+      }
+    },
+    {
+      "id": "cram-conv-06",
+      "categoryId": "conventions",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "反幺正时间反演 $\\Theta i = -i\\Theta$ 与 $\\Theta^2 = \\pm 1$ 铁律",
+      "prompt": "为何时间反演算符 $\\Theta$ 必须反幺正而不能幺正？在坐标表象与自旋 $1/2$ 表象中如何写 $\\Theta$，何时 $\\Theta^2 = -1$？",
+      "answerMarkdown": "若 $\\Theta$ 为幺正算符，则由时间演化 $\\Theta \\mathrm{e}^{-iHt/\\hbar}\\Theta^{-1} = \\mathrm{e}^{+iHt/\\hbar}$ 会推出 $\\Theta H \\Theta^{-1} = -H$，导致能谱无下界而崩溃；因此由 Wigner 定理，$\\Theta$ 必须为**反幺正算符**：\n$$\\Theta(c_1|\\psi_1\\rangle + c_2|\\psi_2\\rangle) = c_1^*\\Theta|\\psi_1\\rangle + c_2^*\\Theta|\\psi_2\\rangle, \\qquad \\langle\\Theta\\phi|\\Theta\\psi\\rangle = \\langle\\psi|\\phi\\rangle = \\langle\\phi|\\psi\\rangle^*$$\n- **关键反线性关系**：==$\\Theta i = -i\\Theta$，使得 $[\\hat x, \\hat p] = i\\hbar$ 在 $\\Theta \\hat x \\Theta^{-1}=\\hat x$ 与 $\\Theta \\hat p \\Theta^{-1}=-\\hat p$ 下保持不变==。\n- **表象具体形式**：无自旋粒子在坐标表象为 $\\Theta = K$，满足 $\\Theta^2 = +1$；自旋 $s$ 粒子为 $\\Theta = \\mathrm{e}^{-i\\pi S_y/\\hbar}K$，满足 ==$\\Theta^2 = (-1)^{2s}$==。\n- **反幺正厄米共轭警告**：对反幺正算符不能随意写 $\\langle\\phi|\\Theta|\\psi\\rangle$，须显式写括号 $\\langle\\phi|(\\Theta|\\psi\\rangle)$。",
+      "pitfall": "证明 $\\Theta^2 = -1$ 导致 Kramers 简并时，最易写错内积翻共轭的方向：正确链条是 $\\langle\\psi|\\Theta\\psi\\rangle = \\langle\\Theta(\\Theta\\psi)|\\Theta\\psi\\rangle = \\langle\\Theta^2\\psi|\\Theta\\psi\\rangle = -\\langle\\psi|\\Theta\\psi\\rangle$，从而必为零。",
+      "tags": [
+        "时间反演",
+        "反幺正",
+        "Kramers简并",
+        "自旋"
+      ],
+      "cardId": "kc-ch4-1",
+      "textbookRef": {
+        "bookTitle": "David Tong《Topics in Quantum Mechanics》",
+        "topic": "§1.2 Time Reversal Invariance & Kramers Degeneracy",
+        "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+        "docFile": "tong-topics-qm.pdf",
+        "pageNum": 20,
+        "endPageNum": 30,
+        "totalPages": 251
+      }
+    },
+    {
+      "id": "cram-conv-07",
+      "categoryId": "conventions",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "库仑规范横向投影 $\\delta_{ij}^\\perp$ 与 $A_0$ 约束陷阱",
+      "prompt": "为何库仑规范下不能直接照搬标量场写 $[A_i(\\mathbf{x}), \\Pi^j(\\mathbf{y})] = i\\delta_{ij}\\delta^{(d-1)}(\\mathbf{x}-\\mathbf{y})$？正确的等时对易子是什么？",
+      "answerMarkdown": "自由 Maxwell 拉氏量 $\\mathcal{L}=-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ 的共轭动量为 $\\Pi^0 = \\frac{\\partial\\mathcal{L}}{\\partial\\dot A_0} = 0$ 与 $\\Pi^i = F^{i0} = E^i$。因此 $A_0$ 不是动力学变量，仅充当拉格朗日乘子施加高斯定律约束 $\\nabla\\cdot\\mathbf{\\Pi} = \\rho$。\n\n固定库仑规范 $\\nabla\\cdot\\mathbf{A} = 0$ 后，对 $[A_i(\\mathbf{x}), \\Pi^j(\\mathbf{y})]$ 两侧分别取 $\\partial_{x^i}$ 与 $\\partial_{y^j}$ 均必须严格归零，故普通 $\\delta_{ij}$ 违背约束！正确等时对易子必须采用==横向投影 $\\delta$ 函数==：\n$$[A_i(\\mathbf{x}, t), \\Pi^j(\\mathbf{y}, t)] = i\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y}) = i\\int\\frac{\\mathrm{d}^{d-1}k}{(2\\pi)^{d-1}}\\mathrm{e}^{i\\mathbf{k}\\cdot(\\mathbf{x}-\\mathbf{y})}\\left(\\delta_{ij} - \\frac{k_i k_j}{\\mathbf{k}^2}\\right)$$\n物理偏振极化矢量满足完备性 $\\sum_{r=1}^{d-2}\\epsilon_i^{(r)}(\\mathbf{k})\\epsilon_j^{(r)*}(\\mathbf{k}) = \\delta_{ij} - \\frac{k_i k_j}{\\mathbf{k}^2}$，自动复现横向对易子。",
+      "pitfall": "在 $d$ 维 Maxwell 量子化真题中，漏掉 $\\delta_{ij}^\\perp$ 的 $-k_i k_j/\\mathbf{k}^2$ 项会立刻破坏 $\\nabla\\cdot\\mathbf{A}=0$，且会错算出 $d-1$ 个而不是 $d-2$ 个物理光子自由度。",
+      "tags": [
+        "库仑规范",
+        "横向投影",
+        "Maxwell量子化",
+        "自由度"
+      ],
+      "cardId": "kc-ch6-1",
+      "textbookRef": {
+        "bookTitle": "Mark Srednicki《Quantum Field Theory》",
+        "topic": "Ch.55 Electrodynamics in Coulomb Gauge",
+        "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+        "docFile": "srednicki-ucsb-qft.pdf",
+        "pageNum": 335,
+        "endPageNum": 342,
+        "totalPages": 616
+      }
+    },
+    {
+      "id": "cram-conv-08",
+      "categoryId": "conventions",
+      "chapterId": "ch6",
+      "tier": "A",
+      "title": "费米子闭环 $(-1)$ 因子与外线反号规则",
+      "prompt": "计算含狄拉克费米子的费曼图振幅时，哪两处必然出现额外负号 $(-1)$？其代数根源是什么？",
+      "answerMarkdown": "狄拉克场算符服从格拉斯曼反对易规则 $\\{\\psi_\\alpha(x), \\psi_\\beta^\\dagger(y)\\} = \\delta_{\\alpha\\beta}\\delta^{(3)}(\\mathbf{x}-\\mathbf{y})$，收缩 $\\langle 0|T\\psi_\\alpha(x)\\bar\\psi_\\beta(y)|0\\rangle = S_{F,\\alpha\\beta}(x-y)$ 时每次跨过一个费米算符均乘以 $(-1)$。\n\n- **闭环负号规则**：==每一个闭合的费米子圈必须乘以 $(-1)$ 并对旋量指标取迹 $\\operatorname{Tr}[\\cdots]$==。根源在于闭环顶点串 $\\bar\\psi(x_1)\\psi(x_1)\\cdots\\bar\\psi(x_n)\\psi(x_n)$ 首尾收缩时需把最右侧 $\\psi(x_n)$ 移至最左侧 $\\bar\\psi(x_1)$ 之左，跨越偶数加一即奇数个费米场而多出一个 $(-1)$。\n- **外线交换负号规则**：如 Møller 散射 $e^-e^- \\to e^-e^-$ 中 $t$ 道与 $u$ 道仅相差交换末态两个全同费米子，两图振幅之间必须取**相对负号**。",
+      "pitfall": "在单圈真空极化图或标量自能图中遗漏费米闭环的 $(-1)$ 因子，会导致 $\\beta$ 函数反号，把 QED 屏蔽错算成反屏蔽。",
+      "tags": [
+        "费米子闭环",
+        "Wick定理",
+        "费曼规则",
+        "相对负号"
+      ],
+      "cardId": "kc-ch6-2",
+      "textbookRef": {
+        "bookTitle": "Mark Srednicki《Quantum Field Theory》",
+        "topic": "Ch.45 & Ch.51 Fermion Loops & Relative Minus Signs",
+        "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+        "docFile": "srednicki-ucsb-qft.pdf",
+        "pageNum": 285,
+        "endPageNum": 290,
+        "totalPages": 616
+      }
+    },
+    {
+      "id": "cram-conv-09",
+      "categoryId": "conventions",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "黑洞负热容与微正则、正则系综不等价陷阱",
+      "prompt": "为何正则系综的热容必然满足 $C_V \\ge 0$，而史瓦西黑洞的热容却为负值 $C < 0$？两者是否存在矛盾？",
+      "answerMarkdown": "在正则系综中，由能量方差恒等式 $\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V \\ge 0$，任何能与无穷大恒温热浴达成稳定热平衡的系统，其热容**必然非负**。\n\n然而史瓦西黑洞具有超广延的贝肯斯坦-霍金熵 $S_{\\text{BH}} = \\frac{4\\pi G k_B}{\\hbar c} M^2 \\propto E^2$，从而：\n$$\\frac{1}{T_H} = \\frac{\\partial S_{\\text{BH}}}{\\partial E} \\propto E \\implies T_H \\propto M^{-1}, \\qquad C_{\\text{BH}} = \\frac{\\mathrm{d}E}{\\mathrm{d}T_H} = -\\frac{8\\pi G M^2 k_B}{\\hbar c} < 0$$\n==两者毫无矛盾：因 $S(E)\\propto E^2$ 随能量呈凸函数超线性增长，正则配分函数 $Z(\\beta)=\\int\\mathrm{d}E\\,\\mathrm{e}^{S(E)-\\beta E}$ 在高能端发散，正则系综根本不存在稳定平衡，微正则与正则系综在此完全不等价==。\n\n放入体积有限、总能 $E_{\\text{tot}}$ 固定的辐射热浴后，仅当黑洞热容绝对值大于热浴热容即 $E_{\\text{rad}} < \\frac{1}{4}M_{\\text{BH}}c^2$ 时才存在局部稳定平衡，这也是 2025 总决赛 Team P2 的核心判据。",
+      "pitfall": "若题目给出指数增长或超线性态密度 $\\Omega(E)\\sim \\mathrm{e}^{aE^2}$，切勿直接写自由能 $F=-k_B T\\ln Z$；必须回到微正则熵 $S(E)$ 求极值并检查二阶变分 $\\partial^2 S_{\\text{tot}}/\\partial E^2 < 0$。",
+      "tags": [
+        "负热容",
+        "系综不等价",
+        "黑洞热力学",
+        "稳定性判据"
+      ],
+      "cardId": "kc-ch3-1",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "§1.3.2 Energy Fluctuations & Positivity of Heat Capacity",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 24,
+        "endPageNum": 27,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-conv-10",
+      "categoryId": "conventions",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "Born-Infeld 位移场 $\\mathbf{D} = \\partial\\mathcal{L}/\\partial\\mathbf{E}$ 与勒让德能密",
+      "prompt": "在 Born-Infeld 非线性电动力学中，为何不能用 $\\frac{1}{2}(\\mathbf{E}^2+\\mathbf{B}^2)$ 算静电能？点电荷自能为何有限？",
+      "answerMarkdown": "Heaviside-Lorentz 单位下 Born-Infeld 拉格朗日密度为：\n$$\\mathcal{L}_{\\text{BI}} = -b^2\\left(\\sqrt{1 - \\frac{\\mathbf{E}^2 - \\mathbf{B}^2}{b^2} - \\frac{(\\mathbf{E}\\cdot\\mathbf{B})^2}{b^4}} - 1\\right)$$\n当场强远小于临界场 $b$ 时展开复现 Maxwell 拉氏量 $\\frac{1}{2}(\\mathbf{E}^2-\\mathbf{B}^2)$。但在强场区必须使用严格正则定义：\n- **电位移场即共轭动量**：==$\\mathbf{D} = \\frac{\\partial\\mathcal{L}_{\\text{BI}}}{\\partial\\mathbf{E}}$==，满足高斯定律 $\\nabla\\cdot\\mathbf{D} = \\rho$。\n- **哈密顿能量密度由勒让德变换给出**：==$\\mathcal{H} = \\mathbf{D}\\cdot\\mathbf{E} - \\mathcal{L}_{\\text{BI}}$==。在纯静电场 $\\mathbf{B}=\\mathbf{0}$ 下，$\\mathbf{D}=\\frac{\\mathbf{E}}{\\sqrt{1-\\mathbf{E}^2/b^2}}$，反解得 $\\mathbf{E}=\\frac{\\mathbf{D}}{\\sqrt{1+\\mathbf{D}^2/b^2}}$，能量密度简化为 $\\mathcal{H}=b^2\\left(\\sqrt{1+\\mathbf{D}^2/b^2}-1\\right)$。\n- **有限自能机制**：点电荷 $D = \\frac{q}{4\\pi r^2}$ 时，原点处 $|\\mathbf{E}| \\to b$ 有上界，积分 $U = \\int \\mathcal{H}\\,\\mathrm{d}^3r$ 严格收敛！",
+      "pitfall": "切忌把 $\\nabla\\cdot\\mathbf{E}=\\rho$ 误用于非线性电动力学！高斯定律永远作用在正则动量 $\\mathbf{D}=\\partial\\mathcal{L}/\\partial\\mathbf{E}$ 上，而不是场强 $\\mathbf{E}$ 上。",
+      "tags": [
+        "Born-Infeld",
+        "勒让德变换",
+        "有限自能",
+        "位移场"
+      ],
+      "cardId": "kc-ch2-3",
+      "textbookRef": {
+        "bookTitle": "2025 清华总决赛个人单项原卷",
+        "topic": "Problem 1 · Born-Infeld Nonlinear Electrodynamics",
+        "pdfUrl": "materials/finals/yau-2025-finals-individual.pdf",
+        "docFile": "yau-2025-finals-individual.pdf",
+        "pageNum": 1,
+        "endPageNum": 2,
+        "totalPages": 2
+      }
+    },
+    {
+      "id": "cram-cor-01",
+      "categoryId": "corollaries",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "开普勒 LRL 守恒矢与 $SO(4)$ 隐藏对称",
+      "prompt": "写出开普勒势 $V(r)=-k/r$ 的 Laplace-Runge-Lenz 守恒矢 $\\mathbf{A}$、其模长平方公式，以及如何不用解微分方程一秒得出椭圆轨道方程？",
+      "answerMarkdown": "对吸引有心势 $V(r) = -k/r$，其中 $k>0$，除能量 $E$ 与角动量 $\\mathbf{L}=\\mathbf{r}\\times\\mathbf{p}$ 外，存在沿近日点方向的额外守恒矢量：\n$$\\mathbf{A} = \\mathbf{p}\\times\\mathbf{L} - m k \\hat{\\mathbf{r}}, \\qquad \\frac{\\mathrm{d}\\mathbf{A}}{\\mathrm{d}t} = \\mathbf{0}$$\n- **正交与模长恒等式**：$\\mathbf{A}\\cdot\\mathbf{L} = 0$，且 ==$A^2 = m^2 k^2 + 2mEL^2$==。\n- **秒出圆锥曲线轨道**：取点积 $\\mathbf{A}\\cdot\\mathbf{r} = Ar\\cos\\theta = \\mathbf{r}\\cdot(\\mathbf{p}\\times\\mathbf{L}) - mkr = L^2 - mkr$，立得：\n$$r(\\theta) = \\frac{L^2/(mk)}{1 + e\\cos\\theta}, \\qquad e = \\frac{A}{mk} = \\sqrt{1 + \\frac{2EL^2}{mk^2}}$$\n- **隐藏对称群**：对束缚态 $E<0$，定义缩放矢 $\\mathbf{D}=\\mathbf{A}/\\sqrt{-2mE}$，则 $\\mathbf{L}$ 与 $\\mathbf{D}$ 闭合为 $\\mathfrak{so}(4) \\cong \\mathfrak{su}(2)\\oplus\\mathfrak{su}(2)$ 泊松代数，直接解释氢原子 $n^2$ 简并。",
+      "pitfall": "若记成 $\\mathbf{L}\\times\\mathbf{p} - mk\\hat{\\mathbf{r}}$ 则正负号反掉；考场检验法是算 $\\mathbf{r}\\cdot(\\mathbf{p}\\times\\mathbf{L}) = (\\mathbf{r}\\times\\mathbf{p})\\cdot\\mathbf{L} = +L^2 > 0$，立刻锁死顺序为 $\\mathbf{p}\\times\\mathbf{L}$。",
+      "tags": [
+        "LRL矢量",
+        "开普勒轨道",
+        "SO(4)对称",
+        "氢原子简并"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Classical Dynamics》",
+        "topic": "§4.2.1 Poisson Brackets & Laplace-Runge-Lenz Vector",
+        "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
+        "docFile": "tong-classical-dynamics.pdf",
+        "pageNum": 101,
+        "endPageNum": 103,
+        "totalPages": 139
+      }
+    },
+    {
+      "id": "cram-cor-02",
+      "categoryId": "corollaries",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "无力矩刚体欧拉方程与中间主轴不稳定定理",
+      "prompt": "写出主轴系无力矩刚体欧拉方程，并给出绕三个主轴 $I_1 < I_2 < I_3$ 稳定微扰频率与不稳定增长率公式。",
+      "answerMarkdown": "在刚体主惯量轴系中，无外力矩时角速度 $\\boldsymbol{\\omega}=(\\omega_1,\\omega_2,\\omega_3)$ 满足三组轮换欧拉方程：\n$$I_1\\dot\\omega_1 = (I_2-I_3)\\omega_2\\omega_3, \\quad I_2\\dot\\omega_2 = (I_3-I_1)\\omega_3\\omega_1, \\quad I_3\\dot\\omega_3 = (I_1-I_2)\\omega_1\\omega_2$$\n设 $I_1 < I_2 < I_3$，在纯绕第 $a$ 主轴匀速转动 $\\boldsymbol{\\omega}=\\omega_0\\hat{\\mathbf{e}}_a + \\boldsymbol{\\eta}$ 附近做线性化：\n- **绕最小轴 $I_1$ 或最大轴 $I_3$ 转动稳定**：二阶线性方程给出简谐进动，==$\\Omega_1^2 = \\frac{(I_2-I_1)(I_3-I_1)}{I_2 I_3}\\omega_0^2 > 0$==，绕 $I_3$ 同理为 $\\Omega_3^2 = \\frac{(I_3-I_1)(I_3-I_2)}{I_1 I_2}\\omega_0^2 > 0$。\n- **绕中间轴 $I_2$ 转动指数不稳定**：==$\\ddot\\eta_1 = +\\lambda^2\\eta_1$，其中 $\\lambda^2 = \\frac{(I_2-I_1)(I_3-I_2)}{I_1 I_3}\\omega_0^2 > 0$==，对应几何图像为能量椭球与角动量球在中间轴鞍点相交的分离线。",
+      "pitfall": "刚体在惯性系中 $\\frac{\\mathrm{d}\\mathbf{L}}{\\mathrm{d}t}=\\mathbf{0}$，但在随体主轴系中必须加上 $\\boldsymbol{\\omega}\\times\\mathbf{L}$ 项，即 $\\dot{\\mathbf{L}}_{\\text{body}} + \\boldsymbol{\\omega}\\times\\mathbf{L} = \\mathbf{0}$；漏掉叉乘符号会颠倒三个方程右端正负。",
+      "tags": [
+        "欧拉方程",
+        "中间轴定理",
+        "刚体稳定",
+        "进动频率"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Classical Dynamics》",
+        "topic": "§3.4 Euler Equations & Intermediate Axis Instability",
+        "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
+        "docFile": "tong-classical-dynamics.pdf",
+        "pageNum": 62,
+        "endPageNum": 65,
+        "totalPages": 139
+      }
+    },
+    {
+      "id": "cram-cor-03",
+      "categoryId": "corollaries",
+      "chapterId": "ch2",
+      "tier": "S",
+      "title": "近轴磁场 $B_\\rho \\approx -\\frac{1}{2}\\rho\\partial_z B_z$ 与亥姆霍兹 $h=a$",
+      "prompt": "已知轴对称无电流区域对称轴上的磁场 $B_z(0,z)$，如何瞬间写出离轴小距离 $\\rho$ 处的 $B_\\rho(\\rho,z)$ 与 $B_z(\\rho,z)$？亥姆霍兹双线圈间距条件是什么？",
+      "answerMarkdown": "在柱坐标 $(\\rho,\\phi,z)$ 轴对称无源区，$\\nabla\\cdot\\mathbf{B} = \\frac{1}{\\rho}\\partial_\\rho(\\rho B_\\rho) + \\partial_z B_z = 0$ 与 $(\\nabla\\times\\mathbf{B})_\\phi = \\partial_z B_\\rho - \\partial_\\rho B_z = 0$ 联立逐阶展开：\n$$B_\\rho(\\rho, z) = -\\frac{\\rho}{2} B_z'(z) + \\frac{\\rho^3}{16} B_z'''(z) + O(\\rho^5)$$\n$$B_z(\\rho, z) = B_z(0, z) - \\frac{\\rho^2}{4} B_z''(z) + \\frac{\\rho^4}{64} B_z^{(4)}(z) + O(\\rho^6)$$\n- **亥姆霍兹线圈精确条件**：两半径为 $a$、同向电流 $I$ 的同轴圆环置于 $z=\\pm h/2$，轴上磁场 $B_z(z)=\\frac{\\mu_0 I a^2}{2}\\left[(a^2+(z-h/2)^2)^{-3/2}+(a^2+(z+h/2)^2)^{-3/2}\\right]$。因对称性 $B_z'(0)=B_z'''(0)=0$ 自动满足，==令 $B_z''(0)=0$ 唯一解得 $h=a$==，中心磁场为 ==$B_0 = \\frac{8\\mu_0 I}{5\\sqrt{5}a}$==，此时四阶之前全部均匀。",
+      "pitfall": "不要用毕奥-萨伐尔积分硬算离轴椭圆积分！凡是问近轴区域磁场分布或带电粒子磁镜反射，直接对 $\\nabla\\cdot\\mathbf{B}=0$ 积分即得 $B_\\rho = -\\frac{\\rho}{2}\\partial_z B_z$。",
+      "tags": [
+        "近轴磁场",
+        "亥姆霍兹线圈",
+        "2026真题",
+        "柱坐标展开"
+      ],
+      "cardId": "kc-ch2-1",
+      "textbookRef": {
+        "bookTitle": "Griffiths《Introduction to Electrodynamics》",
+        "topic": "Ch.5 Biot-Savart Law, Circular Loops & Helmholtz Coils",
+        "pdfUrl": "materials/textbooks/griffiths-electrodynamics-en.pdf",
+        "docFile": "griffiths-electrodynamics-en.pdf",
+        "pageNum": 250,
+        "endPageNum": 258,
+        "totalPages": 623
+      }
+    },
+    {
+      "id": "cram-cor-04",
+      "categoryId": "corollaries",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "通用物态方程 $PV = \\frac{s}{d}U$ 与幂律色散秒杀",
+      "prompt": "对于 $d$ 维空间中单粒子色散为 $\\varepsilon(p) = A p^s$ 的无相互作用气体，压力 $P$ 与内能 $U$ 满足何种普适关系？它是否依赖玻色、费米或经典统计？",
+      "answerMarkdown": "无论经典 Maxwell-Boltzmann、Bose-Einstein 还是 Fermi-Dirac 统计，只要单粒子色散满足 $\\varepsilon(p) = A p^s$，巨热力学势 $\\Omega = -PV$ 的动量积分对 $\\varepsilon$ 分部积分后完全抵消分布函数形式：\n$$PV = \\frac{s}{d} U$$\n推导关键一步：态密度 $g(\\varepsilon)\\propto V\\varepsilon^{d/s - 1}$，巨势 $\\Omega = \\pm k_B T \\int_0^\\infty g(\\varepsilon)\\ln(1 \\mp z\\mathrm{e}^{-\\beta\\varepsilon})\\,\\mathrm{d}\\varepsilon$ 分部积分将幂次降阶，系数恰好析出 $\\frac{s}{d}$。\n\n- **四大高频特例**：==3D 非相对论气体 $s=2,d=3$ 得 $PV=\\frac{2}{3}U$；3D 光子或极端相对论气体 $s=1,d=3$ 得 $PV=\\frac{1}{3}U$；2D 石墨烯狄拉克电子 $s=1,d=2$ 得 $PV=\\frac{1}{2}U$；1D 无质量玻色子 $s=1,d=1$ 得 $PL=U$==。",
+      "pitfall": "该公式仅适用于纯粹幂律色散 $\\varepsilon=Ap^s$ 且无相互作用的理想气体；一旦存在静止质量项 $\\varepsilon=\\sqrt{p^2c^2+m^2c^4}$ 导致非齐次色散，则 $PV/U$ 介于 $\\frac{1}{3}$ 与 $\\frac{2}{3}$ 之间随温度变化。",
+      "tags": [
+        "物态方程",
+        "量子气体",
+        "幂律色散",
+        "分部积分"
+      ],
+      "cardId": "kc-ch3-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "Ch.3 Quantum Gases, Density of States & Radiation Pressure",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 70,
+        "endPageNum": 75,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-cor-05",
+      "categoryId": "corollaries",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "1D 无质量玻色子 $U = \\frac{\\pi L(k_B T)^2}{6\\hbar c}$ 与热容系数",
+      "prompt": "写出长度为 $L$ 的 1D 无质量自由标量玻色子气体的内能 $U$、自由能 $F$、熵 $S$ 与热容 $C_L$ 精确公式，以及单个手性分支和费米子对应的缩放因子。",
+      "answerMarkdown": "1D 无质量玻色子色散 $\\varepsilon(k) = \\hbar c |k|$，同时包含 $k>0$ 右行与 $k<0$ 左行两个分支，态密度为常数 $g(\\varepsilon) = \\frac{L}{\\pi\\hbar c}$：\n$$U = \\int_0^\\infty \\frac{L}{\\pi\\hbar c}\\frac{\\varepsilon\\,\\mathrm{d}\\varepsilon}{\\mathrm{e}^{\\beta\\varepsilon}-1} = \\frac{L(k_B T)^2}{\\pi\\hbar c}\\Gamma(2)\\zeta(2) = \\frac{\\pi L (k_B T)^2}{6\\hbar c}$$\n利用 $\\zeta(2)=\\frac{\\pi^2}{6}$ 与 $F = -U$，源于 $PV=PL=U$ 且 $F=\\Omega=-PL$，立得整套热力学量：\n- ==内能 $U = \\frac{\\pi L(k_B T)^2}{6\\hbar c}$，自由能 $F = -\\frac{\\pi L(k_B T)^2}{6\\hbar c}$==\n- ==定长热容 $C_L = \\frac{\\pi L k_B^2 T}{3\\hbar c}$，熵 $S = \\frac{\\pi L k_B^2 T}{3\\hbar c}$==\n- **CFT 推广**：单手性玻色子减半；无质量 1D 狄拉克费米子计入粒子反粒子或左右手性后，利用 $\\int_0^\\infty\\frac{x\\,\\mathrm{d}x}{\\mathrm{e}^x+1}=\\frac{\\pi^2}{12}$ 恰好与单个实标量玻色子中心荷 $c=1$ 相同！",
+      "pitfall": "2023 半决赛 P4 最常见扣分点是把 $k\\in(-\\infty,+\\infty)$ 误积分成 $(0,+\\infty)$ 而漏掉因子 $2$，或者忘记乘以偏振与自旋简并度。",
+      "tags": [
+        "1D玻色子",
+        "2023真题",
+        "zeta函数",
+        "CFT中心荷"
+      ],
+      "cardId": "kc-ch3-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "§3.3 Blackbody Radiation & Massless Boson Integrals",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 70,
+        "endPageNum": 74,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-cor-06",
+      "categoryId": "corollaries",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "二维伊辛 Kramers-Wannier 对偶与临界条件 $\\sinh(2K_c)=1$",
+      "prompt": "写出二维正方晶格铁磁伊辛模型的 Kramers-Wannier 高低温对偶关系、精确临界耦合 $K_c$ 与临界温度 $k_B T_c/J$ 数值。",
+      "answerMarkdown": "对二维正方晶格铁磁伊辛哈密顿量 $H = -J\\sum_{\\langle i,j\\rangle} s_i s_j$，记无量纲耦合 $K = \\beta J$。\n\n- **高温展开**：利用 $\\mathrm{e}^{K s_i s_j} = \\cosh K(1 + s_i s_j\\tanh K)$，配分函数按闭多边形总边长 $l$ 展开为 $Z(K) = 2^N (\\cosh K)^{2N} \\sum_{\\text{loops}} (\\tanh K)^l$。\n- **低温畴壁展开**：在对偶正方晶格上按翻转自旋簇的畴壁总长度 $l$ 展开为 $Z(\\tilde K) = 2\\mathrm{e}^{2N\\tilde K}\\sum_{\\text{loops}} \\mathrm{e}^{-2\\tilde K l}$。\n- **精确对偶与自对偶临界点**：识别 $\\mathrm{e}^{-2\\tilde K} = \\tanh K$，等价于 ==$\\sinh(2K)\\sinh(2\\tilde K) = 1$==。假设存在唯一相变点 $K_c = \\tilde K_c$，立得：\n$$\\sinh(2K_c) = 1 \\implies K_c = \\frac{1}{2}\\ln(1+\\sqrt{2}) \\approx 0.4407, \\qquad \\frac{k_B T_c}{J} = \\frac{2}{\\ln(1+\\sqrt{2})} \\approx 2.269$$",
+      "pitfall": "正方晶格配位数 $q=4$，平均场理论给出 $k_B T_c^{\\text{MF}}/J = 4$，远高于精确值 $2.269$；原因是平均场忽略了二维强烈的长波热涨落。",
+      "tags": [
+        "二维伊辛",
+        "Kramers-Wannier",
+        "对偶性",
+        "临界温度"
+      ],
+      "cardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "§4.4.2 Kramers-Wannier Duality in the 2D Ising Model",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 171,
+        "endPageNum": 176,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-cor-07",
+      "categoryId": "corollaries",
+      "chapterId": "ch4",
+      "tier": "S",
+      "title": "朗道能级 $E_n = \\hbar\\omega_c(n+\\frac{1}{2})$ 与简并度 $\\frac{|qB|}{2\\pi\\hbar}$",
+      "prompt": "二维带电粒子置于垂直匀强磁场 $B$ 中，如何不依赖具体规范用对易子直接得出朗道能级与单层宏观简并度？",
+      "answerMarkdown": "引入规范协变机械动量 $\\boldsymbol{\\pi} = \\mathbf{p} - q\\mathbf{A}$，满足核心规范不变对易子：\n$$[\\pi_x, \\pi_y] = i\\hbar q B$$\n设 $qB > 0$，定义升降算符 $a = \\frac{\\pi_x + i\\pi_y}{\\sqrt{2\\hbar q B}}$ 满足 $[a, a^\\dagger] = 1$，则哈密顿量严格化为谐振子：\n$$H = \\frac{\\pi_x^2 + \\pi_y^2}{2m} = \\hbar\\omega_c\\left(a^\\dagger a + \\frac{1}{2}\\right), \\qquad \\omega_c = \\frac{|qB|}{m}$$\n- **引导中心与宏观简并度**：定义引导中心坐标 $X = x + \\frac{\\pi_y}{qB}$、$Y = y - \\frac{\\pi_x}{qB}$，满足 $[X,H]=[Y,H]=0$ 且 $[X,Y]=-i\\ell_B^2$，其中磁长度 $\\ell_B = \\sqrt{\\hbar/|qB|}$。相空间每态占面积 $2\\pi\\ell_B^2$，故 ==面积 $A$ 内每条朗道能级简并度为 $N_L = \\frac{A}{2\\pi\\ell_B^2} = \\frac{|qB|A}{2\\pi\\hbar} = \\frac{\\Phi}{\\Phi_0}$==，其中磁通量子 $\\Phi_0 = \\frac{h}{|q|}$。",
+      "pitfall": "朗道规范与对称规范下波函数形式完全不同，但能谱 $E_n$ 与每单位面积简并度 $\\frac{|qB|}{2\\pi\\hbar}$ 完全规范不变；若含谐振子势阱则退化为 Fock-Darwin 能谱。",
+      "tags": [
+        "朗道能级",
+        "简并度",
+        "磁长度",
+        "规范不变"
+      ],
+      "cardId": "kc-ch4-2",
+      "textbookRef": {
+        "bookTitle": "Binney & Skinner《The Physics of Quantum Mechanics》",
+        "topic": "Ch.3 Charged Particle in a Magnetic Field & Landau Levels",
+        "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+        "docFile": "binney-skinner-oxford-qm.pdf",
+        "pageNum": 56,
+        "endPageNum": 65,
+        "totalPages": 310
+      }
+    },
+    {
+      "id": "cram-cor-08",
+      "categoryId": "corollaries",
+      "chapterId": "ch4",
+      "tier": "A",
+      "title": "散射光学定理 $\\sigma_{\\text{tot}} = \\frac{4\\pi}{k}\\operatorname{Im} f(0)$ 与分波幺正性",
+      "prompt": "写出三维弹性散射光学定理，说明为何第一玻恩近似必然违背光学定理，以及硬球低能与高能总散射截面分别是几何截面的几倍？",
+      "answerMarkdown": "由渐近散射态 $\\psi(\\mathbf{r}) \\sim \\mathrm{e}^{ikz} + f(\\theta)\\frac{\\mathrm{e}^{ikr}}{r}$ 的概率流守恒或分波振幅 $f(\\theta)=\\frac{1}{k}\\sum_{l=0}^\\infty (2l+1)\\mathrm{e}^{i\\delta_l}\\sin\\delta_l P_l(\\cos\\theta)$，利用 $P_l(1)=1$ 立得：\n$$\\sigma_{\\text{tot}} = \\int |f(\\theta)|^2\\,\\mathrm{d}\\Omega = \\frac{4\\pi}{k^2}\\sum_{l=0}^\\infty (2l+1)\\sin^2\\delta_l = \\frac{4\\pi}{k}\\operatorname{Im} f(0)$$\n- **玻恩近似佯谬**：实值势 $V(\\mathbf{r})$ 的第一玻恩振幅 $f^{(1)}(\\mathbf{q}) = -\\frac{m}{2\\pi\\hbar^2}\\tilde V(\\mathbf{q})$ 在前向 $\\mathbf{q}=\\mathbf{0}$ 处恒为实数，故 $\\operatorname{Im} f^{(1)}(0) = 0$ 而 $\\sigma^{(1)} > 0$；==必须把 $f(0)$ 算到二阶玻恩近似 $f^{(2)}$，其虚部才精确匹配一阶积分截面==。\n- **硬球散射经典反直觉结论**：低能 $ka\\ll 1$ 仅 $s$ 波贡献 $\\sigma_{\\text{tot}} = 4\\pi a^2$；高能 $ka\\gg 1$ 因前向衍射阴影贡献额外 $\\pi a^2$，总截面为 ==$2\\pi a^2$==，而不是几何截面 $\\pi a^2$。",
+      "pitfall": "光学定理中的前向散射角是 $\\theta=0$，物理根源是入射平面波与前向散射球面波的相消干涉从入射束中抽走了总通量。",
+      "tags": [
+        "光学定理",
+        "分波法",
+        "玻恩近似",
+        "硬球散射"
+      ],
+      "cardId": "kc-ch4-3",
+      "textbookRef": {
+        "bookTitle": "David Tong《Topics in Quantum Mechanics》",
+        "topic": "Ch.6 Partial Waves & The Optical Theorem",
+        "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+        "docFile": "tong-topics-qm.pdf",
+        "pageNum": 221,
+        "endPageNum": 223,
+        "totalPages": 251
+      }
+    },
+    {
+      "id": "cram-cor-09",
+      "categoryId": "corollaries",
+      "chapterId": "ch5",
+      "tier": "S",
+      "title": "史瓦西光子球 $3GM$、ISCO $6GM$ 与临界冲击参数",
+      "prompt": "在史瓦西度规中，有质量粒子最内稳定圆轨道 ISCO、光子球半径、以及无穷远光子被黑洞捕获的临界冲击参数 $b_c$ 分别是多少？",
+      "answerMarkdown": "取几何单位 $c=1$，史瓦西度规赤道面 $\\theta=\\pi/2$ 的径向测地线方程可统一写作 $\\frac{1}{2}\\dot r^2 + V_{\\text{eff}}(r) = \\frac{1}{2}E^2$：\n$$V_{\\text{eff}}(r) = \\frac{1}{2}\\left(1 - \\frac{2GM}{r}\\right)\\left(\\epsilon + \\frac{L^2}{r^2}\\right), \\qquad \\epsilon = \\begin{cases} 1, & \\text{timelike} \\\\ 0, & \\text{null} \\end{cases}$$\n- **有质量粒子 ISCO**，取 $\\epsilon=1$：圆轨道满足 $V_{\\text{eff}}'(r)=0$ 即 $GM r^2 - L^2 r + 3GM L^2 = 0$。两实根合并为拐点 $V''=0$ 需判别式 $L^4 - 12 G^2 M^2 L^2 = 0$，立得 ==$r_{\\text{ISCO}} = 6GM$，$L_{\\text{ISCO}} = 2\\sqrt{3}GM$==，对应最大束缚能效率 $1 - E_{\\text{ISCO}} = 1 - \\frac{2\\sqrt{2}}{3} \\approx 5.72\\%$。\n- **光子球与黑洞阴影**，取 $\\epsilon=0$：$V_{\\text{null}}'(r) = 0$ 唯一解为不稳定圆轨道 ==$r_{\\text{ph}} = 3GM$==；该处势垒峰值 $V_{\\text{null}}(3GM) = \\frac{L^2}{54 G^2 M^2}$，令 $\\frac{1}{2}E^2 = V_{\\text{null}}(3GM)$ 立得 ==捕获临界冲击参数 $b_c = L/E = 3\\sqrt{3}GM$==。",
+      "pitfall": "区分三个高频半径的倍数关系：事件视界 $r_s = 2GM$、光子球 $r_{\\text{ph}} = 3GM$、最内稳定圆轨道 $r_{\\text{ISCO}} = 6GM$；远方观测到的黑洞阴影视半径为 $3\\sqrt{3}GM \\approx 5.20GM$，大于 $3GM$。",
+      "tags": [
+        "史瓦西度规",
+        "ISCO",
+        "光子球",
+        "黑洞阴影"
+      ],
+      "cardId": "kc-ch5-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《General Relativity》",
+        "topic": "§1.3 Geodesics in Schwarzschild: ISCO & Photon Sphere",
+        "pdfUrl": "materials/open-books/tong-general-relativity.pdf",
+        "docFile": "tong-general-relativity.pdf",
+        "pageNum": 42,
+        "endPageNum": 51,
+        "totalPages": 290
+      }
+    },
+    {
+      "id": "cram-cor-10",
+      "categoryId": "corollaries",
+      "chapterId": "ch5",
+      "tier": "S",
+      "title": "霍金温度 $T_H$、黑洞熵与蒸发寿命 $\\tau \\propto M^3$",
+      "prompt": "写出史瓦西黑洞的霍金温度、贝肯斯坦-霍金熵与总蒸发寿命 $\\tau(M)$ 的完整国际单位制表达式，并说明为何 $\\tau \\propto M^3$。",
+      "answerMarkdown": "恢复全部物理常数 $\\hbar, c, G, k_B$，史瓦西黑洞半径 $r_s = \\frac{2GM}{c^2}$、视界面积 $A = 4\\pi r_s^2 = \\frac{16\\pi G^2 M^2}{c^4}$、表面重力 $\\kappa = \\frac{c^4}{4GM}$：\n$$T_H = \\frac{\\hbar \\kappa}{2\\pi k_B c} = \\frac{\\hbar c^3}{8\\pi G M k_B}, \\qquad S_{\\text{BH}} = \\frac{k_B c^3 A}{4 G \\hbar} = \\frac{4\\pi G k_B M^2}{\\hbar c}$$\n- **蒸发速率与寿命标度**：按单种无质量标量黑体近似，斯特藩-玻尔兹曼辐射功率 $P = \\sigma A T_H^4$，其中 $\\sigma = \\frac{\\pi^2 k_B^4}{60\\hbar^3 c^2}$，由此给出：\n$$-\\frac{\\mathrm{d}(M c^2)}{\\mathrm{d}t} = \\frac{\\hbar c^6}{15360\\pi G^2 M^2} \\implies \\tau = \\frac{5120\\pi G^2 M^3}{\\hbar c^4}$$\n- **考场标度速记**：==太阳质量黑洞 $r_s(M_\\odot) \\approx 3\\,\\text{km}$、$T_H(M_\\odot) \\approx 60\\,\\text{nK}$、$\\tau(M_\\odot) \\approx 2\\times 10^{67}\\,\\text{yr}$；今日刚蒸发完的原初黑洞初始质量约为 $M_* \\approx 5\\times 10^{11}\\,\\text{kg}$==。",
+      "pitfall": "计算 $A T_H^4$ 时 $A \\propto M^2$ 而 $T_H^4 \\propto M^{-4}$，乘积为 $M^{-2}$，积分 $M^2\\,\\mathrm{d}M$ 必然产生 $\\tau \\propto M^3$ 且无额外 $k_B$ 残留，考场可立即用 $k_B$ 必须完全消去校验代数。",
+      "tags": [
+        "霍金温度",
+        "蒸发寿命",
+        "原初黑洞",
+        "2024总决赛"
+      ],
+      "cardId": "kc-ch5-3",
+      "textbookRef": {
+        "bookTitle": "Matthias Blau《Lecture Notes on GR (2025)》",
+        "topic": "Ch.29 Black Hole Thermodynamics & Hawking Evaporation",
+        "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
+        "docFile": "blau-bern-gr-2025.pdf",
+        "pageNum": 720,
+        "endPageNum": 730,
+        "totalPages": 1055
+      }
+    },
+    {
+      "id": "cram-cor-11",
+      "categoryId": "corollaries",
+      "chapterId": "ch5",
+      "tier": "S",
+      "title": "Killing 矢量二阶导恒等式 $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma{}_{\\mu\\nu\\rho}k_\\sigma$",
+      "prompt": "如何由 Killing 方程 $\\nabla_\\mu k_\\nu + \\nabla_\\nu k_\\mu = 0$ 在三步内推出 $\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma{}_{\\mu\\nu\\rho}k_\\sigma$，并推出独立 Killing 矢量维数上限？",
+      "answerMarkdown": "核心工具为协变导数对易子 $(\\nabla_\\mu\\nabla_\\nu - \\nabla_\\nu\\nabla_\\mu)k_\\rho = -R^\\sigma{}_{\\rho\\mu\\nu}k_\\sigma$ 与第一 Bianchi 恒等式 $R^\\sigma{}_{\\rho\\mu\\nu} + R^\\sigma{}_{\\mu\\nu\\rho} + R^\\sigma{}_{\\nu\\rho\\mu} = 0$。\n\n将对易子做三次指标轮换并利用反对称性 $\\nabla_\\nu k_\\rho = -\\nabla_\\rho k_\\nu$ 组合 $\\text{(1)} + \\text{(2)} - \\text{(3)}$，左侧其余四项两两相消，仅余 $2\\nabla_\\mu\\nabla_\\nu k_\\rho$，右侧化简即得：\n$$\\nabla_\\mu\\nabla_\\nu k_\\rho = R^\\sigma{}_{\\mu\\nu\\rho} k_\\sigma$$\n若按 Carroll 黎曼张量约定，右侧可等价记作 $R^\\sigma{}_{\\mu\\nu\\rho}k_\\sigma = -R_{\\rho\\nu\\mu}{}^\\sigma k_\\sigma$，答题时须明示对易子符号。\n\n- **维数上限推论**：==给定时空一点 $p$ 的矢量值 $k_\\rho(p)$ 共 $d$ 个分量与反对称矩阵 $\\nabla_\\nu k_\\rho(p)$ 共 $\\frac{d(d-1)}{2}$ 个分量，所有高阶导数全被上述恒等式唯一确定，故 $d$ 维时空至多有 $d + \\frac{d(d-1)}{2} = \\frac{d(d+1)}{2}$ 个独立 Killing 矢量==。",
+      "pitfall": "写该恒等式时极易把 $R^\\sigma{}_{\\mu\\nu\\rho}$ 指标次序写错；考场只需对 $\\nu,\\rho$ 做反对称校验：左侧因 $\\nabla_\\nu k_\\rho$ 反对称必满足对 $\\nu,\\rho$ 反对称，故右侧 $R_{\\sigma\\mu\\nu\\rho}$ 必须在末两位 $\\nu,\\rho$ 上反对称！",
+      "tags": [
+        "Killing矢量",
+        "二阶导恒等式",
+        "2022真题",
+        "最大对称空间"
+      ],
+      "cardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "Sean Carroll《GR Lecture Notes》",
+        "topic": "Ch.3 & Ch.5 Killing Vector Fields & Curvature Identities",
+        "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+        "docFile": "carroll-gr-arxiv-9712019.pdf",
+        "pageNum": 136,
+        "endPageNum": 142,
+        "totalPages": 238
+      }
+    },
+    {
+      "id": "cram-cor-12",
+      "categoryId": "corollaries",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "Goldstone 计数 $\\dim(G/H)$ 与 $d$ 维场量纲公式",
+      "prompt": "写出自然单位制下 $d$ 维时空中标量场、旋量场、规范场及 $\\phi^n$ 耦合常数的质量量纲公式，以及自发对称性破缺的 Goldstone 计数定理。",
+      "answerMarkdown": "自然单位制 $\\hbar=c=1$ 下 $[x^\\mu]=-1$、$[\\partial_\\mu]=+1$、$[\\mathrm{d}^d x]=-d$。要求作用量 $S = \\int \\mathrm{d}^d x\\,\\mathcal{L}$ 无量纲即 $[\\mathcal{L}]=d$：\n- **场质量量纲**：\n$$[\\phi] = \\frac{d-2}{2}, \\qquad [\\psi] = \\frac{d-1}{2}, \\qquad [A_\\mu] = \\frac{d-2}{2}, \\qquad [F_{\\mu\\nu}] = \\frac{d}{2}$$\n- **相互作用量纲与可重整性**：==$g_n \\phi^n$ 耦合常数 $[g_n] = d - n\\frac{d-2}{2}$；特别地，$\\lambda\\phi^4$ 有 $[\\lambda]=4-d$，故临界维数为 $d=4$；$\\phi^3$ 临界维数为 $d=6$；Yukawa 耦合 $y\\phi\\bar\\psi\\psi$ 有 $[y]=\\frac{4-d}{2}$==。\n- **Goldstone 计数定理**：洛伦兹不变理论中连续整体对称群 $G$ 自发破缺至真空不变子群 $H$ 时，无质量 Goldstone 玻色子数精确等于破缺生成元数 ==$N_{\\text{GB}} = \\dim(G/H) = \\dim G - \\dim H$==。",
+      "pitfall": "Goldstone 计数 $N_{\\text{GB}}=\\dim(G/H)$ 依赖洛伦兹不变性；在非相对论系统如铁磁体中，破缺生成元可两两配对产生色散 $\\omega \\propto k^2$ 的 B 型 Goldstone 模，数目少于 $\\dim(G/H)$。",
+      "tags": [
+        "Goldstone定理",
+        "质量量纲",
+        "可重整性",
+        "自发破缺"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "Mark Srednicki《Quantum Field Theory》",
+        "topic": "Ch.12 Dimensional Analysis & Ch.32 Goldstone Bosons",
+        "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+        "docFile": "srednicki-ucsb-qft.pdf",
+        "pageNum": 105,
+        "endPageNum": 108,
+        "totalPages": 616
+      }
+    },
+    {
+      "id": "cram-tab-01",
+      "categoryId": "tables",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "拉格朗日、劳斯、哈密顿与 Hamilton-Jacobi 四体系对照表",
+      "prompt": "横向对比四大分析力学形式体系的自变量、核心方程、循环坐标处理与丘赛最适配题型。",
+      "answerMarkdown": "| 体系 | 独立变量 | 核心控制方程 | 循环坐标优势 | 丘赛最适配场景 |\n| :--- | :--- | :--- | :--- | :--- |\n| 拉格朗日 $L$ | $(q_i, \\dot q_i, t)$ | $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\frac{\\partial L}{\\partial\\dot q_i}-\\frac{\\partial L}{\\partial q_i}=0$ | $\\partial L/\\partial q_i=0$ 得 $p_i=\\text{const}$ | 完整约束建方程、Noether 对称、微振动矩阵 |\n| 劳斯 $R$ | $(q_\\alpha,\\dot q_\\alpha, p_i, t)$ | 对 $q_\\alpha$ 用 E-L 方程，对 $p_i$ 用 $\\dot q_i=-\\partial R/\\partial p_i$ | ==直接降维消去循环自由度== | 滑移摆、圆锥摆、对称陀螺有效势与分岔 |\n| 哈密顿 $H$ | $(q_i, p_i, t)$ | $\\dot q_i=\\frac{\\partial H}{\\partial p_i},\\; \\dot p_i=-\\frac{\\partial H}{\\partial q_i}$ | $q_i$ 缺席立得 $p_i=\\text{const}$ | 泊松括号代数、刘维尔体积、正则变换、衔接量子化 |\n| Hamilton-Jacobi | $(q_i, \\alpha_i, t)$ | $H\\left(q, \\frac{\\partial S}{\\partial q}, t\\right)+\\frac{\\partial S}{\\partial t}=0$ | 分离变量 $S=W(q)-Et+\\alpha_i q_i$ | 作用角变量、绝热不变量 $I=\\frac{1}{2\\pi}\\oint p\\,\\mathrm{d}q$、球坐标可积系 |",
+      "pitfall": "在多自由度微振动题中直接用拉格朗日二次展开求 $\\det(V - \\omega^2 T)=0$ 最快，不必绕路转为哈密顿量；只有遇到循环坐标降维才优先上劳斯函数。",
+      "tags": [
+        "分析力学",
+        "体系对照",
+        "劳斯函数",
+        "作用角变量"
+      ],
+      "cardId": "kc-ch1-3",
+      "textbookRef": {
+        "bookTitle": "Goldstein《Classical Mechanics (3rd Ed.)》",
+        "topic": "Ch.8 Legendre Transform, Hamilton Eqs & Routh Procedure",
+        "pdfUrl": "materials/textbooks/goldstein-classical-mechanics.pdf",
+        "docFile": "goldstein-classical-mechanics.pdf",
+        "pageNum": 353,
+        "endPageNum": 365,
+        "totalPages": 665
+      }
+    },
+    {
+      "id": "cram-tab-02",
+      "categoryId": "tables",
+      "chapterId": "ch2",
+      "tier": "A",
+      "title": "静电磁边值问题与镜像法参数速查表",
+      "prompt": "汇总导体平面、接地导体球、孤立导体球、电介质平面与近轴磁场五大高频静电磁边值模型的精确解参数。",
+      "answerMarkdown": "| 边值几何模型 | 镜像电荷或等效源参数 | 位置或核心公式 | 考场必检定解条件 |\n| :--- | :--- | :--- | :--- |\n| 无穷大接地导体板 | $q' = -q$ | 对称点 $z' = -d$ | 板上 $\\varphi=0$，作用力 $F=-\\frac{q^2}{16\\pi\\varepsilon_0 d^2}$ |\n| 接地导体球 · 半径 $R$，源距 $d>R$ | ==$q' = -\\frac{R}{d}q$== | ==$d' = \\frac{R^2}{d}$==，同侧连线上 | 球面 $\\varphi(R)=0$，总感应电荷为 $q'$ |\n| 孤立不带电导体球 | $q' = -\\frac{R}{d}q$ 加球心 $q'' = +\\frac{R}{d}q$ | $d'=R^2/d$ 与球心 $r=0$ | 球面等势 $\\varphi(R)=\\frac{q}{4\\pi\\varepsilon_0 d}$，总电荷为 $0$ |\n| 介电常数 $\\varepsilon_1,\\varepsilon_2$ 平面 | $q' = \\frac{\\varepsilon_1-\\varepsilon_2}{\\varepsilon_1+\\varepsilon_2}q$，$q'' = \\frac{2\\varepsilon_2}{\\varepsilon_1+\\varepsilon_2}q$ | $q'$ 算介质 1 场，$q''$ 置于原位算介质 2 场 | 切向 $E_\\parallel$ 与法向 $D_\\perp$ 连续 |\n| 轴对称线圈近轴磁场 | 轴上 $B_z(0,z)$ 唯一决定 | $B_\\rho \\approx -\\frac{\\rho}{2}B_z'$，$B_z \\approx B_z(0,z)-\\frac{\\rho^2}{4}B_z''$ | 满足 $\\nabla\\cdot\\mathbf{B}=0$ 与 $\\nabla\\times\\mathbf{B}=\\mathbf{0}$ |",
+      "pitfall": "计算点电荷与接地导体球之间的相互作用静电能时，因为镜像电荷不是真实自由电荷，交互能带因子 $\\frac{1}{2}$：$W = \\frac{1}{2}q\\varphi_{\\text{ind}}(\\mathbf{r}_q)$，否则会算大一倍！",
+      "tags": [
+        "镜像法",
+        "导体球",
+        "电介质",
+        "边值速查"
+      ],
+      "cardId": "kc-ch2-1",
+      "textbookRef": {
+        "bookTitle": "Griffiths《Introduction to Electrodynamics》",
+        "topic": "Ch.3 Method of Images & Conducting Sphere",
+        "pdfUrl": "materials/textbooks/griffiths-electrodynamics-en.pdf",
+        "docFile": "griffiths-electrodynamics-en.pdf",
+        "pageNum": 124,
+        "endPageNum": 132,
+        "totalPages": 623
+      }
+    },
+    {
+      "id": "cram-tab-03",
+      "categoryId": "tables",
+      "chapterId": "ch2",
+      "tier": "A",
+      "title": "线性 Maxwell 与 Born-Infeld 非线性电动力学对照表",
+      "prompt": "对比标准线性 Maxwell 理论与 Born-Infeld 理论在拉氏量、本构关系、能量密度、点电荷自能与电磁对偶性上的核心异同。",
+      "answerMarkdown": "| 对比维度 | 线性 Maxwell · Heaviside-Lorentz | Born-Infeld 非线性电动力学 |\n| :--- | :--- | :--- |\n| 洛伦兹不变量 | $\\mathcal{F}=\\frac{1}{2}(\\mathbf{B}^2-\\mathbf{E}^2),\\; \\mathcal{G}=\\mathbf{E}\\cdot\\mathbf{B}$ | 保留完整行列式 $\\sqrt{-\\det(\\eta_{\\mu\\nu}+b^{-1}F_{\\mu\\nu})}$ |\n| 拉格朗日密度 $\\mathcal{L}$ | $-\\mathcal{F} = \\frac{1}{2}(\\mathbf{E}^2-\\mathbf{B}^2)$ | ==$-b^2\\left(\\sqrt{1+2\\mathcal{F}/b^2-\\mathcal{G}^2/b^4}-1\\right)$== |\n| 静电位移场 $\\mathbf{D}$ | $\\mathbf{D} = \\mathbf{E}$ | $\\mathbf{D} = \\frac{\\mathbf{E}}{\\sqrt{1-\\mathbf{E}^2/b^2}}$ |\n| 静电能量密度 $\\mathcal{H}$ | $\\frac{1}{2}\\mathbf{E}^2 = \\frac{1}{2}\\mathbf{D}^2$ | ==$b^2\\left(\\sqrt{1+\\mathbf{D}^2/b^2}-1\\right)$== |\n| 点电荷场强与自能 | $E=\\frac{q}{4\\pi r^2}$，自能紫外发散 | $E=\\frac{q}{4\\pi\\sqrt{r^4+r_0^4}}$，$E(0)=b$，自能有限 |\n| 背景场波动传播 | 恒定光速 $c=1$，无双折射 | 存在背景场色散修正，但仍==无真空双折射== |",
+      "pitfall": "在有背景恒定电场或磁场 $\\mathbf{E}_0$ 中求 Born-Infeld 线性微扰波速时，只需对 $\\mathcal{L}_{\\text{BI}}$ 做二阶泰勒展开，两种偏振模恰好给出相同相速度——这是 Born-Infeld 独有的无双折射特征。",
+      "tags": [
+        "Born-Infeld",
+        "Maxwell",
+        "非线性电动力学",
+        "双折射"
+      ],
+      "cardId": "kc-ch2-3",
+      "textbookRef": {
+        "bookTitle": "Griffiths《电动力学导论》中文全本",
+        "topic": "第12章 相对论电动力学与场张量不变量",
+        "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
+        "docFile": "griffiths-electrodynamics-cn.pdf",
+        "pageNum": 320,
+        "endPageNum": 328,
+        "totalPages": 378
+      }
+    },
+    {
+      "id": "cram-tab-04",
+      "categoryId": "tables",
+      "chapterId": "ch3",
+      "tier": "S",
+      "title": "微正则、正则、巨正则三大系综与涨落公式对照表",
+      "prompt": "对比三大统计系综的控制参量、特征热力学势、涨落方差公式以及在长程引力系统中的适用性。",
+      "answerMarkdown": "| 统计系综 | 固定参量 | 分配函数与特征热力学势 | 核心涨落恒等式 | 特殊注意 |\n| :--- | :--- | :--- | :--- | :--- |\n| 微正则 | $(E, V, N)$ | 态数 $\\Omega(E,V,N)$，$S = k_B\\ln\\Omega$ | 能量与粒子数严格固定，无涨落 | ==可处理引力与黑洞负热容系统== |\n| 正则 | $(T, V, N)$ | $Z = \\sum \\mathrm{e}^{-\\beta E_n}$，$F = -k_B T\\ln Z$ | ==$\\langle(\\Delta E)^2\\rangle = k_B T^2 C_V$== | 要求 $S(E)$ 凹且 $C_V \\ge 0$ |\n| 巨正则 | $(T, V, \\mu)$ | $\\mathcal{Z} = \\sum \\mathrm{e}^{-\\beta(E_n-\\mu N_n)}$，$\\Omega_{\\text{GP}} = -k_B T\\ln\\mathcal{Z} = -PV$ | ==$\\langle(\\Delta N)^2\\rangle = k_B T\\left(\\frac{\\partial\\langle N\\rangle}{\\partial\\mu}\\right)_{T,V}$== | 理想量子气体因子化最快工具 |\n\n热力学微分记忆锚点：$\\mathrm{d}F = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V + \\mu\\,\\mathrm{d}N$ 与 $\\mathrm{d}\\Omega_{\\text{GP}} = -S\\,\\mathrm{d}T - P\\,\\mathrm{d}V - N\\,\\mathrm{d}\\mu$。",
+      "pitfall": "计算可压缩性与粒子数涨落关系时，正确形式为 $\\frac{\\langle(\\Delta N)^2\\rangle}{\\langle N\\rangle^2} = \\frac{k_B T}{V}\\kappa_T$；临界点处等温压缩率 $\\kappa_T \\to \\infty$ 对应宏观密度涨落。",
+      "tags": [
+        "三大系综",
+        "涨落恒等式",
+        "热力学势",
+        "巨势"
+      ],
+      "cardId": "kc-ch3-1",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "Ch.1–Ch.2 Microcanonical, Canonical & Grand Canonical Ensembles",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 82,
+        "endPageNum": 86,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-tab-05",
+      "categoryId": "tables",
+      "chapterId": "ch3",
+      "tier": "A",
+      "title": "伊辛模型、连续对称性与 BEC 临界维数速查表",
+      "prompt": "汇总 1D 短程、1D 长程、2D 伊辛、连续 $O(N)$ 模型及自由玻色气体 BEC 在不同空间维数下是否存在有限温相变。",
+      "answerMarkdown": "| 物理模型 | 是否有有限温有序相 / 临界维数 | 核心判定依据与精确特征 |\n| :--- | :--- | :--- |\n| 1D 最近邻伊辛 | 无有限温相变，$T_c = 0$ | 单个畴壁激发自由能 $\\Delta F = 2J - k_B T\\ln N < 0$；转移矩阵 $\\lambda_\\pm = \\mathrm{e}^K\\pm\\mathrm{e}^{-K}$ |\n| 1D 长程伊辛 $J(r)\\propto r^{-\\alpha}$ | ==$1 < \\alpha \\le 2$ 存在有限温相变== | $\\alpha > 2$ 畴壁能量有限被熵压垮；$\\alpha \\le 1$ 能量非广延，见 2025 总决赛 Individual P2 |\n| 2D 正方最近邻伊辛 | 存在精确相变，$\\sinh(2K_c)=1$ | 离散 $\\mathbb{Z}_2$ 对称，Peierls 畴壁长 $L$ 自由能 $\\Delta F \\ge (2J - k_B T\\ln 3)L$ |\n| 连续 $O(N)$ 短程模型 · $N\\ge 2$ | 下临界维数 $d_l = 2$，仅 $d>2$ 存在真长程序 | ==Mermin-Wagner 定理==：低能自旋波涨落 $\\int \\mathrm{d}^d k/k^2$ 在 $d\\le 2$ 红外发散 |\n| 理想玻色气体 BEC · $\\varepsilon\\propto p^s$ | ==发生 BEC 的充要条件 $d > s$== | 非相对论 $s=2$ 需 $d\\ge 3$；超相对论 $s=1$ 仅需 $d\\ge 2$；$n\\lambda_T^3=\\zeta(3/2)$ |",
+      "pitfall": "2D XY 模型即 $O(2)$ 对称虽然在 Mermin-Wagner 定理下无传统长程序，但存在拓扑涡旋束缚-解离的 BKT 相变，口试追问时点出这一区别极易加分。",
+      "tags": [
+        "相变",
+        "临界维数",
+        "Mermin-Wagner",
+        "BEC判据"
+      ],
+      "cardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "Ch.4 Ising Model, Peierls Argument & Landau Mean-Field",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 154,
+        "endPageNum": 176,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-tab-06",
+      "categoryId": "tables",
+      "chapterId": "ch4",
+      "tier": "A",
+      "title": "离散对称性宇称 $P$、时间反演 $T$ 与电荷共轭 $C$ 变换全表",
+      "prompt": "快速核对 $\\mathbf{x},\\mathbf{p},\\mathbf{L},\\mathbf{S},\\mathbf{E},\\mathbf{B},\\mathbf{A},i$ 在空间反演 $P$、时间反演 $T$ 与电荷共轭 $C$ 下的变换符号。",
+      "answerMarkdown": "| 物理量或算符 | 空间反演 $P$ · 幺正 | 时间反演 $T$ · 反幺正 | 电荷共轭 $C$ · 幺正 |\n| :--- | :--- | :--- | :--- |\n| 位置 $\\mathbf{x}$ | $-\\mathbf{x}$ | $+\\mathbf{x}$ | $+\\mathbf{x}$ |\n| 动量 $\\mathbf{p}$ | $-\\mathbf{p}$ | $-\\mathbf{p}$ | $+\\mathbf{p}$ |\n| 角动量 $\\mathbf{L},\\;\\mathbf{S}$ | $+\\mathbf{L},\\;+\\mathbf{S}$ | $-\\mathbf{L},\\;-\\mathbf{S}$ | $+\\mathbf{L},\\;+\\mathbf{S}$ |\n| 电场 $\\mathbf{E}$ | $-\\mathbf{E}$ | $+\\mathbf{E}$ | $-\\mathbf{E}$ |\n| 磁场 $\\mathbf{B}$ | $+\\mathbf{B}$ | $-\\mathbf{B}$ | $-\\mathbf{B}$ |\n| 标势 $\\phi$ 与矢势 $\\mathbf{A}$ | $+\\phi,\\;-\\mathbf{A}$ | $+\\phi,\\;-\\mathbf{A}$ | $-\\phi,\\;-\\mathbf{A}$ |\n| 虚数单位 $i$ | $+i$ | ==$-i$== | $+i$ |\n\n==一秒判据：$\\mathbf{E}\\cdot\\mathbf{B}$ 与电偶极矩项 $\\mathbf{S}\\cdot\\mathbf{E}$ 均同时破坏 $P$ 与 $T$，而磁偶极项 $\\mathbf{S}\\cdot\\mathbf{B}$ 同时保持 $P$ 与 $T$==。",
+      "pitfall": "经常有人把电磁场 $\\mathbf{E}$ 与 $\\mathbf{B}$ 的时间反演符号记混：记住电荷密度 $\\rho$ 是 $T$-偶的而电流 $\\mathbf{J}=\\rho\\mathbf{v}$ 是 $T$-奇的，故 $\\mathbf{E}$ 为 $T$-偶、$\\mathbf{B}$ 为 $T$-奇，永不出错。",
+      "tags": [
+        "离散对称",
+        "宇称",
+        "时间反演",
+        "CPT"
+      ],
+      "cardId": "kc-ch4-1",
+      "textbookRef": {
+        "bookTitle": "David Tong《Topics in Quantum Mechanics》",
+        "topic": "Ch.1 Discrete Symmetries: Parity & Time Reversal",
+        "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
+        "docFile": "tong-topics-qm.pdf",
+        "pageNum": 10,
+        "endPageNum": 24,
+        "totalPages": 251
+      }
+    },
+    {
+      "id": "cram-tab-07",
+      "categoryId": "tables",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "广义相对论高频精确度规几何特征速查表",
+      "prompt": "对比 Schwarzschild、Reissner-Nordström、de Sitter、FLRW 与双曲 Klein/Poincaré 圆盘的线元、曲率标量与对称性。",
+      "answerMarkdown": "| 度规名称 | 关键线元因子 | 曲率特征与爱因斯坦张量 | Killing 数与高频考题点 |\n| :--- | :--- | :--- | :--- |\n| Schwarzschild | $f(r)=1-\\frac{2GM}{r}$ | $R_{\\mu\\nu}=0$，Kretschmann $K=\\frac{48G^2 M^2}{r^6}$ | $4$ 个：$\\partial_t$ 与 $SO(3)$；ISCO $6GM$，光子球 $3GM$ |\n| Reissner-Nordström | $f(r)=1-\\frac{2GM}{r}+\\frac{GQ^2}{r^2}$ | $R=0$，$R_{\\mu\\nu}\\ne 0$，因电磁能动张量无迹 | 视界 $r_\\pm=GM\\pm\\sqrt{G^2 M^2-GQ^2}$；极端 $M=\\frac{|Q|}{\\sqrt{G}}$ 时 $T_H=0$ |\n| de Sitter $dS_d$ | $R_{\\mu\\nu\\rho\\sigma}=\\frac{1}{L^2}(g_{\\mu\\rho}g_{\\nu\\sigma}-g_{\\mu\\sigma}g_{\\nu\\rho})$ | ==最大对称正曲率==，$R=\\frac{d(d-1)}{L^2}$ | $\\frac{d(d+1)}{2}$ 个；宇宙学常数 $\\Lambda=\\frac{(d-1)(d-2)}{2L^2}$，见 2024 半决赛 |\n| 空间平坦 FLRW | $\\mathrm{d}s^2=-\\mathrm{d}t^2+a(t)^2\\mathrm{d}\\mathbf{x}^2$ | $H^2=\\frac{8\\pi G}{3}\\rho$，$\\frac{\\ddot a}{a}=-\\frac{4\\pi G}{3}(\\rho+3p)$ | $6$ 个空间等距且无 $\\partial_t$；辐射 $a\\propto t^{1/2}$，物质 $a\\propto t^{2/3}$ |\n| 2D 双曲 Klein / Poincaré | $\\mathrm{d}s^2=\\frac{4(\\mathrm{d}x^2+\\mathrm{d}y^2)}{(1-r^2)^2}$ | 常负高斯曲率 $K=-1$，$R=-2$ | $3$ 个即 $SL(2,\\mathbb{R})$；测地线为正交圆弧，见 2026 半决赛 |",
+      "pitfall": "在 2D 曲面中 $R_{\\mu\\nu} = K g_{\\mu\\nu}$ 且曲率标量 $R = 2K$ 即高斯曲率的两倍，因此 2D 爱因斯坦张量 $G_{\\mu\\nu}=R_{\\mu\\nu}-\\frac{1}{2}R g_{\\mu\\nu}$ 恒为零！",
+      "tags": [
+        "精确度规",
+        "史瓦西",
+        "deSitter",
+        "FLRW",
+        "Klein圆盘"
+      ],
+      "cardId": "kc-ch5-2",
+      "textbookRef": {
+        "bookTitle": "Sean Carroll《GR Lecture Notes》",
+        "topic": "Ch.4 & Ch.7 Einstein Equations, Schwarzschild & Cosmology",
+        "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
+        "docFile": "carroll-gr-arxiv-9712019.pdf",
+        "pageNum": 158,
+        "endPageNum": 188,
+        "totalPages": 238
+      }
+    },
+    {
+      "id": "cram-tab-08",
+      "categoryId": "tables",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "标量、狄拉克旋量与 $d$ 维规范场正则量子化速查表",
+      "prompt": "在 $(+,-,-,-)$ 约定下横向对比自由标量场、狄拉克场与库仑规范电磁场的拉氏量、正则括号、传播子与物理自由度。",
+      "answerMarkdown": "| 场类型 | 拉格朗日密度 $\\mathcal{L}$ | 等时正则对易 / 反对易关系 | 动量空间费曼传播子 | $d$ 维自由度与量纲 |\n| :--- | :--- | :--- | :--- | :--- |\n| 实标量 $\\phi$ | $\\frac{1}{2}(\\partial\\phi)^2-\\frac{1}{2}m^2\\phi^2$ | $[\\phi(\\mathbf{x}),\\pi(\\mathbf{y})]=i\\delta^{(d-1)}(\\mathbf{x}-\\mathbf{y})$ | $\\frac{i}{p^2-m^2+i\\epsilon}$ | $1$，$[\\phi]=\\frac{d-2}{2}$ |\n| 狄拉克 $\\psi$ | $\\bar\\psi(i\\gamma^\\mu\\partial_\\mu-m)\\psi$ | ==$\\{\\psi_\\alpha(\\mathbf{x}),\\psi_\\beta^\\dagger(\\mathbf{y})\\}=\\delta_{\\alpha\\beta}\\delta^{(d-1)}(\\mathbf{x}-\\mathbf{y})$== | ==$\\frac{i(\\gamma\\cdot p + m)}{p^2-m^2+i\\epsilon}$== | $2^{\\lfloor d/2\\rfloor}$ 态，$[\\psi]=\\frac{d-1}{2}$ |\n| 无质量规范 $A_\\mu$ | $-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}$ | ==$[A_i(\\mathbf{x}),\\Pi^j(\\mathbf{y})]=i\\delta_{ij}^\\perp(\\mathbf{x}-\\mathbf{y})$== | 费曼规范 $\\frac{-i\\eta_{\\mu\\nu}}{p^2+i\\epsilon}$ | ==$d-2$==，$[A_\\mu]=\\frac{d-2}{2}$ |",
+      "pitfall": "在 $(+,-,-,-)$ 约定下费曼规范光子传播子分子带负号 $-i\\eta_{\\mu\\nu}$，因为空间分量 $\\eta_{ii}=-1$，乘以负号才给横向物理光子带来正的 $+i\\delta_{ij}$ 留数。",
+      "tags": [
+        "正则量子化",
+        "费曼传播子",
+        "狄拉克场",
+        "光子自由度"
+      ],
+      "cardId": "kc-ch6-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Quantum Field Theory》",
+        "topic": "Ch.5 Dirac Propagator & Ch.6 Maxwell Quantization",
+        "pdfUrl": "materials/open-books/tong-qft.pdf",
+        "docFile": "tong-qft.pdf",
+        "pageNum": 121,
+        "endPageNum": 136,
+        "totalPages": 155
+      }
+    },
+    {
+      "id": "cram-play-01",
+      "categoryId": "playbooks",
+      "chapterId": "ch1",
+      "tier": "S",
+      "title": "滑移约束、分岔与约束反力四步通解模板",
+      "prompt": "面对 2025 旋转圆环小珠、2026 滑移单摆与圆锥摆这类半决赛第 1 题，如何按固定四步稳定拿满？",
+      "answerMarkdown": "1. **建系与识别循环坐标**：写全各质点惯性系直角坐标，代入求出完整拉格朗日量 $L$，立刻圈出不显含于 $L$ 的循环坐标如水平位移 $x$ 或方位角 $\\phi$。\n2. **劳斯消元得一维有效势**：==用 $R = L - \\sum p_i\\dot q_i$ 消去循环速度，整理为 $R = \\frac{1}{2}M_{\\text{eff}}(q)\\dot q^2 - V_{\\text{eff}}(q)$==，一步分离有效质量与有效势。\n3. **求平衡、分岔与微振动**：解 $V_{\\text{eff}}'(q_0)=0$ 得定常解；由 $V_{\\text{eff}}''(q_0)=0$ 确定超临界叉式分岔阈值；直接写出微振动角频率 ==$\\omega = \\sqrt{V_{\\text{eff}}''(q_0)/M_{\\text{eff}}(q_0)}$==。\n4. **约束反力与极限验算**：求绳张力或支反力时，对单个子物体沿径向或法向列牛顿第二定律或引入单个拉格朗日乘子 $\\lambda$；收尾必做 $M\\to\\infty$ 退化为固定摆检验！",
+      "pitfall": "做微振动展开时只需保留 $M_{\\text{eff}}(q_0)$ 的零阶常数项与 $V_{\\text{eff}}(q)$ 的二阶项；把 $M_{\\text{eff}}(q)$ 展开到高阶属于三阶非线性项，白白浪费考场时间。",
+      "tags": [
+        "滑移摆",
+        "分岔",
+        "约束反力",
+        "2026真题"
+      ],
+      "cardId": "kc-ch1-2",
+      "textbookRef": {
+        "bookTitle": "Landau《力学》中文第5版",
+        "topic": "§5 质点系拉格朗日函数 · 含滑移单摆原题",
+        "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
+        "docFile": "landau-vol1-mechanics-cn.pdf",
+        "pageNum": 23,
+        "endPageNum": 25,
+        "totalPages": 192
+      }
+    },
+    {
+      "id": "cram-play-02",
+      "categoryId": "playbooks",
+      "chapterId": "ch2",
+      "tier": "A",
+      "title": "电磁波包、近轴磁场与非线性场论压轴套路",
+      "prompt": "电动力学半决赛与总决赛大题通常如何切入才能避开冗余积分？",
+      "answerMarkdown": "- **轴对称线圈与近轴场**：只用毕奥-萨伐尔定律算**对称轴上**的初等函数 $B_z(0,z)$，离轴全部靠 $\\nabla\\cdot\\mathbf{B}=0$ 与 $\\nabla\\times\\mathbf{B}=\\mathbf{0}$ 逐阶求导生成；若涉及准静态感应电场 $E_\\phi$，直接用法拉第积分 $2\\pi\\rho E_\\phi = -\\partial_t\\Phi_B(\\rho)$ 一步出解。\n- **矢量波包与傍轴修正**：2025 半决赛圆偏振高斯波包题中，横向近似电场违背 $\\nabla\\cdot\\mathbf{E}=0$，==必须利用 $E_z \\approx \\frac{i}{k}\\nabla_\\perp\\cdot\\mathbf{E}_\\perp$ 补出纵向场分量==，从而精确解释波包自旋与轨道角动量分离。\n- **非线性电动力学**：一律从作用量变分写出 $\\mathbf{D}=\\partial\\mathcal{L}/\\partial\\mathbf{E}$、$\\mathbf{H}=-\\partial\\mathcal{L}/\\partial\\mathbf{B}$，再用勒让德能密与能流 $\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H}$ 求解。",
+      "pitfall": "计算高斯波包角动量时，若忽略纵向场分量 $E_z$，会得出纯横向平面波角动量为零的错误悖论；纵向 $O(1/(kw_0))$ 项正是角动量的唯一来源。",
+      "tags": [
+        "波包角动量",
+        "近轴展开",
+        "感应电场",
+        "电动力学套路"
+      ],
+      "cardId": "kc-ch2-2",
+      "textbookRef": {
+        "bookTitle": "David Tong《Electromagnetism》",
+        "topic": "Ch.5 Covariant Electromagnetism & Field Tensor",
+        "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
+        "docFile": "tong-electromagnetism.pdf",
+        "pageNum": 103,
+        "endPageNum": 116,
+        "totalPages": 236
+      }
+    },
+    {
+      "id": "cram-play-03",
+      "categoryId": "playbooks",
+      "chapterId": "ch3",
+      "tier": "A",
+      "title": "统计物理压轴套路：转移矩阵、Peierls 论证与多重对数展开",
+      "prompt": "遇到未知晶格伊辛模型或非标准色散量子气体时，如何按固定分析路径展开求解？",
+      "answerMarkdown": "1. **一维或树状格点精确解**：1D 短程模型立刻构造对称转移矩阵 $T_{s,s'}=\\mathrm{e}^{Kss'+\\frac{h}{2}(s+s')}$，热力学极限下自由能密度仅取决于最大本征值 ==$f = -k_B T\\ln\\lambda_{\\max}$==；2024 总决赛的 Cayley 树直接写自旋边际配分比值的递归映射。\n2. **相变存在性判据**：对 1D 长程或高维离散模型，构造最小翻转域即畴壁计算能量代价 $\\Delta E$ 与构型熵增 $T\\Delta S$，==只要低温下 $\\Delta F = \\Delta E - T\\Delta S > 0$ 且总和收敛，即严格存在低温有序相==。\n3. **量子气体统一写法**：把积分化为无量纲多重对数 $\\operatorname{Li}_\\nu(z) = \\frac{1}{\\Gamma(\\nu)}\\int_0^\\infty \\frac{x^{\\nu-1}\\,\\mathrm{d}x}{z^{-1}\\mathrm{e}^x - 1}$；低温费米气套索末菲展开，低温玻色气判 $z\\to 1$ 是否发散以定 BEC。",
+      "pitfall": "对自由端点与周期首尾相接的 1D 伊辛模型，热力学极限 $N\\to\\infty$ 自由能相同，但有限 $N$ 关联函数 $\\langle s_1 s_N\\rangle$ 在自由端点下无回绕项，审题务必看清几何设定。",
+      "tags": [
+        "转移矩阵",
+        "Peierls论证",
+        "Cayley树",
+        "索末菲展开"
+      ],
+      "cardId": "kc-ch3-3",
+      "textbookRef": {
+        "bookTitle": "David Tong《Statistical Physics》",
+        "topic": "§4.4 Peierls Droplet Argument & Duality",
+        "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
+        "docFile": "tong-statistical-physics.pdf",
+        "pageNum": 168,
+        "endPageNum": 176,
+        "totalPages": 191
+      }
+    },
+    {
+      "id": "cram-play-04",
+      "categoryId": "playbooks",
+      "chapterId": "ch4",
+      "tier": "A",
+      "title": "量子力学代数化套路：手性升降算符与对称性主导",
+      "prompt": "处理二维各向同性谐振子、磁场耦合与微扰能级分裂时，哪套算符变换能最快完成对角化？",
+      "answerMarkdown": "1. **手性升降算符一键对角化**：由直角升降算符 $a_x, a_y$ 定义右旋与左旋算符：\n$$a_+ = \\frac{1}{\\sqrt{2}}(a_x - i a_y), \\qquad a_- = \\frac{1}{\\sqrt{2}}(a_x + i a_y)$$\n满足 $[a_\\pm, a_\\pm^\\dagger] = 1$ 且互相独立对易，同时把哈密顿量与角动量严格对角化：\n$$H = \\hbar\\omega(N_+ + N_- + 1), \\qquad L_z = \\hbar(N_+ - N_-)$$\n==遇到垂直磁场时只需加上塞曼与抗磁项，立刻读出 Fock-Darwin 能谱，且 Schwinger 构造 $J_+ = a_+^\\dagger a_-$ 直接显露 $SU(2)$ 简并对称==。\n2. **期望值与微扰捷径**：求 $\\langle r^k\\rangle$ 或 $\\langle T\\rangle$ 优先用 Hellmann-Feynman 定理 $\\frac{\\partial E_n}{\\partial\\lambda}=\\langle n|\\frac{\\partial H}{\\partial\\lambda}|n\\rangle$ 与维里定理；判束缚态存在性直接构造高斯试探波函数使 $\\langle H\\rangle < 0$。",
+      "pitfall": "定义 $a_\\pm$ 时注意正负号配对：$a_+ = \\frac{1}{\\sqrt{2}}(a_x - i a_y)$ 才对应 $L_z = +\\hbar(N_+ - N_-)$；考场可用 $L_z = x p_y - y p_x = i\\hbar(a_y^\\dagger a_x - a_x^\\dagger a_y)$ 在 5 秒内复核符号。",
+      "tags": [
+        "手性算符",
+        "2D谐振子",
+        "Fock-Darwin",
+        "Hellmann-Feynman"
+      ],
+      "cardId": "kc-ch4-2",
+      "textbookRef": {
+        "bookTitle": "Binney & Skinner《The Physics of Quantum Mechanics》",
+        "topic": "Ch.7 & Ch.10 2D Harmonic Oscillator, SU(2) & Magnetic Fields",
+        "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
+        "docFile": "binney-skinner-oxford-qm.pdf",
+        "pageNum": 186,
+        "endPageNum": 192,
+        "totalPages": 310
+      }
+    },
+    {
+      "id": "cram-play-05",
+      "categoryId": "playbooks",
+      "chapterId": "ch5",
+      "tier": "S",
+      "title": "广义相对论速算克氏符与曲率的测地线拉氏量套路",
+      "prompt": "考场给出一个陌生二维或四维度规，如何比直接套用 $\\Gamma^\\lambda_{\\mu\\nu}$ 定义快三倍且无笔误地算出全部联络与曲率？",
+      "answerMarkdown": "1. **测地线拉氏量法速读全部非零 $\\Gamma^\\lambda_{\\mu\\nu}$**：写下二次型拉氏量 ==$\\mathcal{L} = \\frac{1}{2}g_{\\mu\\nu}(x)\\dot x^\\mu\\dot x^\\nu$==，对每个坐标 $x^\\lambda$ 列欧拉-拉格朗日方程并整理为 $\\ddot x^\\lambda + \\Gamma^\\lambda_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu = 0$，==逐项对照系数瞬间读出全部非零克氏符，交叉项 $\\dot x^\\mu\\dot x^\\nu$ 当 $\\mu\\ne\\nu$ 时系数务必除以 $2$ 才是单个 $\\Gamma^\\lambda_{\\mu\\nu}$==。\n2. **二维曲面曲率秒杀**：若为共形平坦度规 $\\mathrm{d}s^2 = \\mathrm{e}^{2\\Omega(x,y)}(\\mathrm{d}x^2+\\mathrm{d}y^2)$，高斯曲率与曲率标量直接由公式给出：\n$$K = -\\mathrm{e}^{-2\\Omega}\\nabla^2\\Omega, \\qquad R = 2K = -2\\mathrm{e}^{-2\\Omega}(\\partial_x^2 + \\partial_y^2)\\Omega$$\n3. **对称度规验证**：算出 $R_{\\mu\\nu}$ 后立即核对球对称分量比值 $R_{\\phi\\phi} = \\sin^2\\theta\\, R_{\\theta\\theta}$ 与常曲率极限。",
+      "pitfall": "读取交叉项 $\\dot x^\\mu\\dot x^\\nu$ 系数时忘记除以 $2$ 是测地线拉氏量法唯一常见失误；每次读完都用对称指标 $\\Gamma^\\lambda_{\\mu\\nu}=\\Gamma^\\lambda_{\\nu\\mu}$ 检查求和项是否写成 $2\\Gamma^\\lambda_{\\mu\\nu}\\dot x^\\mu\\dot x^\\nu$。",
+      "tags": [
+        "测地线拉氏量",
+        "克氏符速算",
+        "共形曲率",
+        "GR套路"
+      ],
+      "cardId": "kc-ch5-1",
+      "textbookRef": {
+        "bookTitle": "David Tong《General Relativity》",
+        "topic": "§1.1.1 Geodesic Equation via Lagrangian Variation",
+        "pdfUrl": "materials/open-books/tong-general-relativity.pdf",
+        "docFile": "tong-general-relativity.pdf",
+        "pageNum": 15,
+        "endPageNum": 17,
+        "totalPages": 290
+      }
+    },
+    {
+      "id": "cram-play-06",
+      "categoryId": "playbooks",
+      "chapterId": "ch5",
+      "tier": "A",
+      "title": "黑洞与天体物理量纲估算口试套路",
+      "prompt": "面对 2024 总决赛 Individual P3 类型的“黑洞物理数量级估算”大题，如何在无计算器下靠基准锚点迅速算出全部数量级？",
+      "answerMarkdown": "总决赛量纲估算题考查对普朗克尺度与天体物理锚点的肌肉记忆，考前只需背牢以下 5 个高复用锚点即可线性缩放全局：\n\n- **普朗克基准**：$m_P = \\sqrt{\\hbar c/G} \\approx 2.2\\times 10^{-8}\\,\\text{kg}$，$\\ell_P \\approx 1.6\\times 10^{-35}\\,\\text{m}$，$t_P \\approx 5.4\\times 10^{-44}\\,\\text{s}$。\n- **太阳质量基准**，取 $M_\\odot \\approx 2\\times 10^{30}\\,\\text{kg}$：==$r_s(M_\\odot) \\approx 3\\,\\text{km}$，$T_H(M_\\odot) \\approx 6\\times 10^{-8}\\,\\text{K}$，蒸发寿命 $\\tau(M_\\odot) \\approx 2\\times 10^{67}\\,\\text{yr}$==。\n- **宇宙年龄锚点**：$t_0 \\approx 1.38\\times 10^{10}\\,\\text{yr} \\approx 4.3\\times 10^{17}\\,\\text{s}$。\n- **一键标度反推**：由 $\\tau(M)/\\tau(M_\\odot) = (M/M_\\odot)^3$，令 $\\tau(M_*)=t_0$ 立得原初黑洞蒸发临界质量 $M_* \\approx (10^{-57})^{1/3} M_\\odot \\approx 10^{-19} M_\\odot \\approx 2\\text{--}5\\times 10^{11}\\,\\text{kg}$；极端电荷上限 $|Q_{\\max}| = \\sqrt{4\\pi\\varepsilon_0 G} M$。",
+      "pitfall": "估算极端带电黑洞电荷数时，第一步求出无量纲质子电荷引力比 $e/\\sqrt{4\\pi\\varepsilon_0 G m_p^2} \\approx 10^{18}$，即可看出仅需极微小的电荷过剩比例 $10^{-18}$ 就能达到极端黑洞！",
+      "tags": [
+        "量纲估算",
+        "2024总决赛",
+        "普朗克尺度",
+        "原初黑洞"
+      ],
+      "cardId": "kc-ch5-3",
+      "textbookRef": {
+        "bookTitle": "2024 清华总决赛个人单项原卷",
+        "topic": "Problem 3 · Orders-of-Magnitude Black Hole Physics",
+        "pdfUrl": "materials/finals/yau-2024-finals-individual.pdf",
+        "docFile": "yau-2024-finals-individual.pdf",
+        "pageNum": 1,
+        "endPageNum": 2,
+        "totalPages": 2
+      }
+    },
+    {
+      "id": "cram-play-07",
+      "categoryId": "playbooks",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "QFT 自发对称性破缺与低能有效作用量五步推演模板",
+      "prompt": "遇到 $O(N)$ 矢量或矩阵标量场自发对称性破缺压轴题，如何严格推演出低能 Goldstone 非线性 $\\sigma$ 模型？",
+      "answerMarkdown": "标准五步推演直接覆盖 2022 半决赛 P6 与 2025 总决赛 Team P1：\n\n1. **极小化势能定真空流形**：解 $\\partial V/\\partial\\phi_a = 0$，确定群 $G$ 在真空 $\\langle\\phi\\rangle$ 下的稳定子群 $H$，读出真空流形 $G/H$ 与无质量模数 $\\dim G - \\dim H$。\n2. **选对非线性参数化**：放弃会隐藏导数耦合的直角平移 $\\vec{\\phi}=(v+h, \\vec{\\pi})$，改用==极坐标参数化 $\\vec{\\phi}(x) = (v + \\sigma(x))\\hat{n}(x)$ 且 $\\hat{n}^2 = 1$，或指数参数化 $\\Phi(x) = \\mathrm{e}^{i\\pi^a(x)T^a}\\Phi_0$==。\n3. **分离重模与轻模**：展开动能项得 $\\frac{1}{2}(\\partial\\sigma)^2 + \\frac{1}{2}(v+\\sigma)^2(\\partial\\hat{n})^2$，同时由势能二阶导读出径向重模质量 $m_\\sigma^2 = 2\\lambda v^2$。\n4. **积分掉重模得低能有效理论**：在 $E \\ll m_\\sigma$ 下，用 $\\sigma$ 的运动方程 $\\sigma \\approx \\frac{v}{m_\\sigma^2}(\\partial\\hat{n})^2$ 代回作用量，得前导阶非线性 $\\sigma$ 模型 ==$\\mathcal{L}_{\\text{eff}} = \\frac{v^2}{2}(\\partial_\\mu\\hat{n})^2 + \\frac{v^2}{2 m_\\sigma^2}[(\\partial_\\mu\\hat{n})^2]^2 + \\cdots$==。\n5. **校验 Adler 零点**：展开球面坐标 $\\hat{n}=(\\vec{\\pi}/v, \\sqrt{1-\\vec{\\pi}^2/v^2})$ 确认所有相互作用项均含导数，故软动量极限 $p\\to 0$ 下散射振幅严格归零。",
+      "pitfall": "若用直角平移展开计算 Goldstone 四点树图散射，必须同时加上重模 $\\sigma$ 交换图才能看到与四点接触项精确抵消 $O(p^0)$ 常数项；而极坐标参数化使该抵消在拉氏量层面一目了然！",
+      "tags": [
+        "自发对称性破缺",
+        "非线性sigma模型",
+        "有效场论",
+        "2025总决赛"
+      ],
+      "cardId": "kc-ch6-3",
+      "textbookRef": {
+        "bookTitle": "Mark Srednicki《Quantum Field Theory》",
+        "topic": "Ch.32 Spontaneous Symmetry Breaking & Goldstone Effective Action",
+        "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
+        "docFile": "srednicki-ucsb-qft.pdf",
+        "pageNum": 198,
+        "endPageNum": 208,
+        "totalPages": 616
+      }
+    },
+    {
+      "id": "cram-play-08",
+      "categoryId": "playbooks",
+      "chapterId": "ch6",
+      "tier": "S",
+      "title": "清华总决赛 40+30 分钟英文黑板口试高分框架",
+      "prompt": "清华总决赛 40 分钟独立演草加 30 分钟全英文黑板答辩中，如何组织板书、英文表达与极限自检以赢得评委高分？",
+      "answerMarkdown": "清华总决赛评委最反感照本宣科式背代数，最赏识**结构化物理推导加主动极限核验**：\n\n- **40 分钟演草三分区策略**：前 8 分钟通读全部小问、标定对称群与量纲；中 25 分钟完成核心方程主干并把冗长代数化简留出清晰跳步节点；末 7 分钟做特殊极限校验如 $M\\to\\infty$、$d=2,3,4$、弱场、低温或高温，并写好 3 句英文总括。\n- **30 分钟口试板书三步走**：\n  1. ==开场 60 秒锁定约定==：口述 “We work in natural units $\\hbar=c=1$ with metric signature $(-,+,+,+)$ and exploit the symmetry group $G$.” 并将核心拉氏量或哈密顿量居左置顶。\n  2. **阐述物理路线并板书关键一步**：每步只板书决定性变换如劳斯消元、横向投影与鞍点条件，边写边解释物理含义。\n  3. ==主动抛出自检与特例讨论==：结果落地后主动检验量纲、守恒律与极端极限；遇评委追问一时卡壳时，立刻切回量纲分析或小参数微扰展开推进，切忌沉默冷场。",
+      "pitfall": "团体赛 Team 同样限时 30 分钟，务必在 40 分钟演草末期就明确三位队员各自主讲哪一题及黑板交接节点，避免重复擦板与时间失衡。",
+      "tags": [
+        "英文口试",
+        "板书框架",
+        "清华总决赛",
+        "评委追问"
+      ],
+      "cardId": "kc-ch6-1",
+      "textbookRef": {
+        "bookTitle": "2025 清华总决赛团体赛原卷",
+        "topic": "Team Problems 1–3 · O(N) SSB / BH Thermo / Spherical Trap",
+        "pdfUrl": "materials/finals/yau-2025-finals-team.pdf",
+        "docFile": "yau-2025-finals-team.pdf",
+        "pageNum": 1,
+        "endPageNum": 1,
+        "totalPages": 1
+      }
+    }
+  ]
+}
