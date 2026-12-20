@@ -72,6 +72,33 @@ const YAU_PRINCIPLES: PrincipleChoice[] = [
   { id: 'qft', label: '对称破缺 / Wick 收缩 / 费曼图与 RG', keywords: ['Goldstone', '自发对称性破缺', 'O(N)', '库仑规范', '传播子', 'Wick', '费曼', '重整化', 'beta', '对易'], chapters: ['ch6'] },
 ];
 
+const ACM_PRINCIPLES: PrincipleChoice[] = [
+  { id: 'interp', label: '插值逼近 / Chebyshev / 样条与 FFT', keywords: ['插值', 'Chebyshev', '样条', 'spline', 'FFT', '最小二乘', '正交多项式', 'Gauss', '求积'], chapters: ['ch1'] },
+  { id: 'nonlin', label: '非线性方程 / Newton / 拟牛顿与不动点', keywords: ['Newton', '牛顿', '不动点', '压缩映射', '收敛阶', '割线', 'BFGS', '多项式求根'], chapters: ['ch2'] },
+  { id: 'nla', label: '数值线代 / SVD / 条件数与 Krylov 迭代', keywords: ['SVD', '奇异值', 'QR', '条件数', 'CG', '共轭梯度', 'GMRES', 'Jacobi', 'Gauss-Seidel', '特征值', '谱半径'], chapters: ['ch3'] },
+  { id: 'node', label: '常微数值解 / RK / 多步法与 A-稳定性', keywords: ['Runge-Kutta', 'Euler', '多步法', 'Dahlquist', 'A-稳定', '刚性', 'stiff', '辛积分', 'BDF', '零稳定'], chapters: ['ch4'] },
+  { id: 'npde', label: '偏微数值解 / CFL / Lax 等价与有限元', keywords: ['CFL', 'Von Neumann', 'Lax', '有限差分', '有限元', 'FEM', 'Galerkin', 'Cea', '谱方法', 'Crank-Nicolson'], chapters: ['ch5'] },
+  { id: 'opt', label: '最优化 / KKT 对偶 / 渐近与蒙特卡洛', keywords: ['KKT', '凸优化', '对偶', '单纯形', '内点法', '动态规划', '渐近', '边界层', '驻相法', 'Monte Carlo'], chapters: ['ch6'] },
+];
+
+const ANALYSIS_PRINCIPLES: PrincipleChoice[] = [
+  { id: 'meas', label: '测度积分 / 控制收敛 / Fubini 与 L^p 对偶', keywords: ['测度', 'Lebesgue', 'Fatou', '控制收敛', '单调收敛', 'Fubini', 'Tonelli', 'Radon-Nikodym', 'Holder', 'Riesz', 'L^p'], chapters: ['ch1'] },
+  { id: 'func', label: '泛函三大定理 / Hilbert 与紧算子谱理论', keywords: ['Hahn-Banach', '开映射', '一致有界', '闭图像', 'Hilbert', '紧算子', 'Fredholm', '谱', '自伴'], chapters: ['ch2'] },
+  { id: 'four', label: '傅里叶级数 / Fejer 核 / Plancherel 卷积', keywords: ['Fourier', '傅里叶', 'Dirichlet', 'Fejer', 'Parseval', 'Plancherel', '卷积', 'Poisson', 'Schwartz'], chapters: ['ch3'] },
+  { id: 'comp', label: '复分析 / Cauchy 留数 / Schwarz 引理与调和', keywords: ['全纯', '亚纯', 'Cauchy', '留数', '共形', 'Schwarz', '调和', '最大模', 'Laurent', 'Riemann', 'Picard', 'Gamma'], chapters: ['ch4'] },
+  { id: 'ode', label: '常微分方程 / 相平面 / Lyapunov 与 S-L 边值', keywords: ['Picard-Lindelof', 'Gronwall', '相平面', 'Poincare-Bendixson', 'Lyapunov', 'Sturm-Liouville', 'Floquet', 'Hamilton'], chapters: ['ch5'] },
+  { id: 'pde', label: '偏微分方程 / 极值原理 / 能量法与 Sobolev', keywords: ['特征线', 'Burgers', 'Hamilton-Jacobi', 'Green', '极值原理', '热方程', '波动方程', 'Sobolev', '广义函数', '分布'], chapters: ['ch6'] },
+];
+
+const PROBSTAT_PRINCIPLES: PrincipleChoice[] = [
+  { id: 'prob', label: '概率空间 / 特征函数 / 收敛模式与独立性', keywords: ['特征函数', '母函数', '依概率', '几乎必然', '依分布', 'Levy', '独立', '协方差', '矩'], chapters: ['ch1'] },
+  { id: 'clt', label: '条件期望 / Borel-Cantelli / LLN 与 CLT', keywords: ['条件期望', 'Borel-Cantelli', '大数定律', 'LLN', '中心极限定理', 'CLT', 'Lindeberg', 'Hoeffding', 'Chernoff'], chapters: ['ch2'] },
+  { id: 'proc', label: '鞅与停时 / 马尔可夫链 / 泊松与布朗运动', keywords: ['鞅', 'martingale', '停时', 'Optional Stopping', 'Markov', '平稳分布', '常返', 'Poisson', '布朗运动', 'Ito'], chapters: ['ch3'] },
+  { id: 'est', label: '抽样分布 / MLE / 充分统计量与 Fisher 信息', keywords: ['卡方', 't分布', 'MLE', '极大似然', '矩估计', '充分统计量', 'Rao-Blackwell', 'UMVUE', 'Cramer-Rao', 'Fisher'], chapters: ['ch4'] },
+  { id: 'test', label: '假设检验 / Neyman-Pearson / GLRT 与置信区间', keywords: ['Neyman-Pearson', '似然比', 'GLRT', 'UMP', '功效', '置信区间', '第一类错误', '枢轴量'], chapters: ['ch5'] },
+  { id: 'bayes', label: '贝叶斯共轭推断 / 大样本渐近与 Wilks 卡方', keywords: ['Bayes', '先验', '后验', '共轭', '相合性', '渐近正态', 'Delta', 'Wilks', 'Kalman', '滤波'], chapters: ['ch6'] },
+];
+
 function extractTargetFormula(markdown: string): string | undefined {
   const blocks = [...markdown.matchAll(/\$\$([^$]+)\$\$/g)].map((m) => m[1].trim());
   const inlines = [...markdown.matchAll(/\$([^$\n]+)\$/g)].map((m) => m[1].trim());
@@ -210,7 +237,12 @@ export function ProblemWalkthrough({
   const [fadingNotice, setFadingNotice] = useState<string | null>(null);
 
   const principleChoices = useMemo(
-    () => (SITE_CONFIG.appId.includes('yau') ? YAU_PRINCIPLES : ZPY_PRINCIPLES),
+    () => {
+      if (SITE_CONFIG.appId === 'yau-applied-studio') return ACM_PRINCIPLES;
+      if (SITE_CONFIG.appId === 'yau-analysis-studio') return ANALYSIS_PRINCIPLES;
+      if (SITE_CONFIG.appId === 'yau-probstat-studio') return PROBSTAT_PRINCIPLES;
+      return SITE_CONFIG.appId.includes('yau') ? YAU_PRINCIPLES : ZPY_PRINCIPLES;
+    },
     [],
   );
 

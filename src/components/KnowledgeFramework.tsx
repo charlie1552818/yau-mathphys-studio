@@ -45,6 +45,7 @@ import { EmptyState, ScrollStrip, SkeletonCards, UsageTipPopover } from './UiPri
 import { LAB_CATALOG } from './labs/labCatalog';
 import { DiagramRenderer } from './InteractiveDiagrams';
 import { BilingualGlossaryModal } from './BilingualGlossaryModal';
+import { YauTrackHeroBar } from './YauTrackSwitcher';
 
 /**
  * Splits a markdown/LaTeX cell at the first top-level `=` (depth 0 outside `{...}`)
@@ -301,6 +302,7 @@ export function KnowledgeFramework({
       <section className="hero-panel no-print" aria-label={`${SITE_CONFIG.courseName}备赛总览`}>
         <div className="hero-panel__top">
           <div className="hero-panel__copy">
+            <YauTrackHeroBar />
             <div className="hero-panel__eyebrow">
               <span className="badge badge--accent">{SITE_CONFIG.eyebrowBadge}</span>
               <div className="btn-group">

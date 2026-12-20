@@ -7,7 +7,57 @@ interface OralExamSimulatorProps {
   problemTitle?: string;
 }
 
-const RUBRIC_ITEMS = [
+import { SITE_CONFIG } from '../data/siteConfig';
+
+const ORAL_BY_APP: Record<string, { rubric: Array<{ id: string; label: string }>; templates: string[] }> = {
+  'yau-applied-studio': {
+    rubric: [
+      { id: 'assumptions', label: 'States problem formulation, matrix/grid dimensions, norms, and regularity assumptions upfront' },
+      { id: 'principle', label: 'Explicitly names key numerical theorem (Lax equivalence, Dahlquist, Céa lemma, KKT, SVD/Krylov)' },
+      { id: 'derivation', label: 'Presents clean stability, accuracy order, or convergence-rate proof without missing constants' },
+      { id: 'limits', label: 'Checks conditioning / stiffness / CFL / step-size limits and worst-case numerical blow-up' },
+      { id: 'dimensions', label: 'Summarizes algorithmic complexity (FLOPs / memory) and practical trade-offs' },
+    ],
+    templates: [
+      'Opening: "Let me specify the function space, discrete norm, and regularity hypotheses before proving convergence..."',
+      'Stability: "By the Lax Equivalence Theorem, since the scheme is consistent of order O(h^2), convergence reduces to proving L^2 stability..."',
+      'Optimization: "Notice the objective is convex and Slater’s condition holds, so strong duality and KKT conditions are both necessary and sufficient..."',
+      'Sanity check: "In the stiff limit hλ → −∞, the amplification factor satisfies |R(z)| → 0, confirming L-stability..."',
+    ],
+  },
+  'yau-analysis-studio': {
+    rubric: [
+      { id: 'assumptions', label: 'States measure/domain/boundary hypotheses and exact function spaces (L^p, H^1, holomorphic) upfront' },
+      { id: 'principle', label: 'Explicitly invokes governing theorem (DCT/Fubini, Hahn-Banach, Cauchy/Residue, Maximum Principle, Sobolev)' },
+      { id: 'derivation', label: 'Verifies integrability, interchange-of-limit justifications, and boundary/contour decay estimates rigorously' },
+      { id: 'limits', label: 'Constructs sharp counterexamples or checks boundary/critical exponent edge cases' },
+      { id: 'dimensions', label: 'Explains scaling / energy estimate intuition and uniqueness mechanism cleanly' },
+    ],
+    templates: [
+      'Opening: "First let me verify the hypotheses required to interchange the limit and integral via Dominated Convergence..."',
+      'Complex: "We deform the contour to the upper half-plane; by Jordan’s lemma the semicircular arc vanishes as R → ∞..."',
+      'PDE: "Multiplying the PDE by u and integrating by parts yields the energy identity d/dt E(t) ≤ 0, immediately giving uniqueness..."',
+      'Counterexample: "Without the compactness / uniform integrability hypothesis, the sequence of moving bumps shows the conclusion fails..."',
+    ],
+  },
+  'yau-probstat-studio': {
+    rubric: [
+      { id: 'assumptions', label: 'States probability space, filtration, independence/i.i.d. and moment/regularity assumptions upfront' },
+      { id: 'principle', label: 'Explicitly cites core theorem (Borel-Cantelli, CLT/Slutsky, Optional Stopping, Neyman-Pearson, Cramér-Rao)' },
+      { id: 'derivation', label: 'Justifies uniform integrability / stopping-time boundedness or score-function regularity step by step' },
+      { id: 'limits', label: 'Checks asymptotic n → ∞ scaling, tail decay rate, and boundary parameter regimes' },
+      { id: 'dimensions', label: 'Interprets statistical efficiency, bias-variance trade-off, or probabilistic intuition clearly' },
+    ],
+    templates: [
+      'Opening: "Let me specify the filtration F_n and verify that M_n is an integrable martingale before applying Optional Stopping..."',
+      'Asymptotics: "By the Central Limit Theorem together with Slutsky’s theorem and the Delta method, √n(g(X̄_n) − g(μ)) converges in distribution..."',
+      'Testing: "By the Neyman-Pearson lemma, the most powerful level-α test rejects when the likelihood ratio exceeds the threshold c_α..."',
+      'Sanity check: "Checking the Cramér-Rao lower bound, the asymptotic variance equals I(θ)^(-1), confirming efficiency..."',
+    ],
+  },
+};
+
+const DEFAULT_RUBRIC_ITEMS = [
   { id: 'assumptions', label: 'States coordinates, units/signature (−+++ vs +−−−), and physical assumptions upfront' },
   { id: 'principle', label: 'Explicitly names governing principle / symmetry (Lagrange, Noether, Gauss, Killing, Ward)' },
   { id: 'derivation', label: 'Presents clean step-by-step derivation without skipping sign/factor justifications' },
@@ -15,12 +65,16 @@ const RUBRIC_ITEMS = [
   { id: 'dimensions', label: 'Verifies dimensional consistency and order-of-magnitude physical intuition' },
 ];
 
-const ENGLISH_TEMPLATES = [
+const RUBRIC_ITEMS = ORAL_BY_APP[SITE_CONFIG.appId]?.rubric ?? DEFAULT_RUBRIC_ITEMS;
+
+const DEFAULT_ENGLISH_TEMPLATES = [
   'Opening: "Let me begin by stating our coordinate system, sign convention, and key assumptions..."',
   'Symmetry: "Notice that the Lagrangian is independent of x, so by Noether’s theorem the canonical momentum p_x is conserved..."',
   'Sanity check: "As a consistency check, in the limit M → ∞ this expression reduces smoothly to the standard fixed-pivot result..."',
   'Handling a pause: "Let me double-check the dimensional scaling of this term before writing the final prefactor..."',
 ];
+
+const ENGLISH_TEMPLATES = ORAL_BY_APP[SITE_CONFIG.appId]?.templates ?? DEFAULT_ENGLISH_TEMPLATES;
 
 function fmtClock(sec: number): string {
   const s = Math.max(0, Math.floor(sec));
