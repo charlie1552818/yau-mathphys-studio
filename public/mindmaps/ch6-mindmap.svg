@@ -19,37 +19,37 @@
 <path d="M 725.0 443.0 C 783.1 443.0, 796.0 485.0, 854.0 485.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
 <rect x="46" y="270.0" width="349.7" height="62" rx="12" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="220.9" y="307.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">Module 6 · Quantum Field Theory</text>
-<rect x="487" y="139.0" width="277.2" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
-<text x="502" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Classical Fields &amp; Quantization</text>
-<rect x="854" y="100.0" width="522.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="487" y="139.0" width="277.2" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Classical Fields &amp; Quantization"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Classical Fields &amp; Quantization" x="502" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Classical Fields &amp; Quantization</text>
+<rect x="854" y="100.0" width="522.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Lagrangian/Hamiltonian Field Density, Euler-Lagr"/>
 <circle cx="865" cy="117.0" r="3.2" fill="#1E40AF"/>
-<text x="875" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Lagrangian/Hamiltonian Field Density, Euler-Lagrange &amp; Noether Current $J^\mu$">Lagrangian/Hamiltonian Field Density, Euler-Lagrange &amp; Noether J^μ</text>
-<rect x="854" y="142.0" width="531.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Lagrangian/Hamiltonian Field Density, Euler-Lagr" x="875" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Lagrangian/Hamiltonian Field Density, Euler-Lagrange &amp; Noether Current $J^\mu$">Lagrangian/Hamiltonian Field Density, Euler-Lagrange &amp; Noether J^μ</text>
+<rect x="854" y="142.0" width="531.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Canonical Quantization of Klein-Gordon Scalar Fi"/>
 <circle cx="865" cy="159.0" r="3.2" fill="#1E40AF"/>
-<text x="875" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Canonical Quantization of Klein-Gordon Scalar Field &amp; Casimir/Vacuum</text>
-<rect x="854" y="184.0" width="575.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Canonical Quantization of Klein-Gordon Scalar Fi" x="875" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Canonical Quantization of Klein-Gordon Scalar Field &amp; Casimir/Vacuum</text>
+<rect x="854" y="184.0" width="575.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Path Integral Z[J] = ∫Dφ exp(iS), Generating Fun"/>
 <circle cx="865" cy="201.0" r="3.2" fill="#1E40AF"/>
-<text x="875" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Path Integral $Z[J] = \int\mathcal{D}\varphi\,\exp(iS)$, Generating Functionals &amp; Wick Rotation">Path Integral Z[J] = ∫Dφ exp(iS), Generating Functionals &amp; Wick Rotation</text>
-<rect x="487" y="281.0" width="230.2" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
-<text x="502" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Poincare Group &amp; Fermions</text>
-<rect x="854" y="242.0" width="560.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Path Integral Z[J] = ∫Dφ exp(iS), Generating Fun" x="875" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Path Integral $Z[J] = \int\mathcal{D}\varphi\,\exp(iS)$, Generating Functionals &amp; Wick Rotation">Path Integral Z[J] = ∫Dφ exp(iS), Generating Functionals &amp; Wick Rotation</text>
+<rect x="487" y="281.0" width="230.2" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Poincare Group &amp; Fermions"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Poincare Group &amp; Fermions" x="502" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Poincare Group &amp; Fermions</text>
+<rect x="854" y="242.0" width="560.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Lorentz/Poincare Little Group, Spin-0, Spin-1/2 "/>
 <circle cx="865" cy="259.0" r="3.2" fill="#0F766E"/>
-<text x="875" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Lorentz/Poincare Little Group, Spin-0, Spin-1/2 &amp; Spin-1 Representations</text>
-<rect x="854" y="284.0" width="579.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Lorentz/Poincare Little Group, Spin-0, Spin-1/2 " x="875" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Lorentz/Poincare Little Group, Spin-0, Spin-1/2 &amp; Spin-1 Representations</text>
+<rect x="854" y="284.0" width="579.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Clifford Algebra {γ^μ,γ^ν}=2η^μν, Weyl/Dirac Spi"/>
 <circle cx="865" cy="301.0" r="3.2" fill="#0F766E"/>
-<text x="875" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Clifford Algebra $\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$, Weyl/Dirac Spinors &amp; Dirac Equation">Clifford Algebra {γ^μ,γ^ν}=2η^μν, Weyl/Dirac Spinors &amp; Dirac Equation</text>
-<rect x="854" y="326.0" width="540.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Clifford Algebra {γ^μ,γ^ν}=2η^μν, Weyl/Dirac Spi" x="875" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Clifford Algebra $\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$, Weyl/Dirac Spinors &amp; Dirac Equation">Clifford Algebra {γ^μ,γ^ν}=2η^μν, Weyl/Dirac Spinors &amp; Dirac Equation</text>
+<rect x="854" y="326.0" width="540.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Anticommutation Relations, Spin-Statistics Theor"/>
 <circle cx="865" cy="343.0" r="3.2" fill="#0F766E"/>
-<text x="875" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Anticommutation Relations, Spin-Statistics Theorem &amp; C/P/T Symmetries</text>
-<rect x="487" y="423.0" width="238.0" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7"/>
-<text x="502" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">S-Matrix &amp; Renormalization</text>
-<rect x="854" y="384.0" width="557.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Anticommutation Relations, Spin-Statistics Theor" x="875" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Anticommutation Relations, Spin-Statistics Theorem &amp; C/P/T Symmetries</text>
+<rect x="487" y="423.0" width="238.0" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="S-Matrix &amp; Renormalization"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="S-Matrix &amp; Renormalization" x="502" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">S-Matrix &amp; Renormalization</text>
+<rect x="854" y="384.0" width="557.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="LSZ Reduction Formula, Time Ordering, Wick Theor"/>
 <circle cx="865" cy="401.0" r="3.2" fill="#B45309"/>
-<text x="875" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">LSZ Reduction Formula, Time Ordering, Wick Theorem &amp; Feynman Propagator</text>
-<rect x="854" y="426.0" width="509.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="LSZ Reduction Formula, Time Ordering, Wick Theor" x="875" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">LSZ Reduction Formula, Time Ordering, Wick Theorem &amp; Feynman Propagator</text>
+<rect x="854" y="426.0" width="509.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Feynman Rules in Momentum Space, Cross Sections "/>
 <circle cx="865" cy="443.0" r="3.2" fill="#B45309"/>
-<text x="875" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Feynman Rules in Momentum Space, Cross Sections &amp; Optical Theorem</text>
-<rect x="854" y="468.0" width="541.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="Feynman Rules in Momentum Space, Cross Sections " x="875" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Feynman Rules in Momentum Space, Cross Sections &amp; Optical Theorem</text>
+<rect x="854" y="468.0" width="541.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="1-Loop Divergences, Dim-Reg/Cutoff, Counterterms"/>
 <circle cx="865" cy="485.0" r="3.2" fill="#B45309"/>
-<text x="875" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">1-Loop Divergences, Dim-Reg/Cutoff, Counterterms &amp; Callan-Symanzik RG</text>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="1-Loop Divergences, Dim-Reg/Cutoff, Counterterms" x="875" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">1-Loop Divergences, Dim-Reg/Cutoff, Counterterms &amp; Callan-Symanzik RG</text>
 </svg>

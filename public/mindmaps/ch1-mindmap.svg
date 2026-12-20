@@ -19,37 +19,37 @@
 <path d="M 697.0 443.0 C 745.6 443.0, 756.4 485.0, 805.0 485.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
 <rect x="46" y="270.0" width="338.5" height="62" rx="12" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="215.3" y="307.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">Module 1 · Classical Mechanics</text>
-<rect x="476" y="139.0" width="189.6" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
-<text x="491" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Lagrangian Formalism</text>
-<rect x="805" y="100.0" width="510.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="476" y="139.0" width="189.6" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Lagrangian Formalism"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Lagrangian Formalism" x="491" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Lagrangian Formalism</text>
+<rect x="805" y="100.0" width="510.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Hamilton Principle δS = δ∫L(q,q̇,t)dt = 0 &amp; Eule"/>
 <circle cx="816" cy="117.0" r="3.2" fill="#1E40AF"/>
-<text x="826" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Hamilton Principle $\delta S = \delta\!\int L(q,\dot{q},t)\,\mathrm{d}t = 0$ &amp; Euler-Lagrange Eq.">Hamilton Principle δS = δ∫L(q,q̇,t)dt = 0 &amp; Euler-Lagrange Eq.</text>
-<rect x="805" y="142.0" width="524.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Hamilton Principle δS = δ∫L(q,q̇,t)dt = 0 &amp; Eule" x="826" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Hamilton Principle $\delta S = \delta\!\int L(q,\dot{q},t)\,\mathrm{d}t = 0$ &amp; Euler-Lagrange Eq.">Hamilton Principle δS = δ∫L(q,q̇,t)dt = 0 &amp; Euler-Lagrange Eq.</text>
+<rect x="805" y="142.0" width="524.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Noether Theorem: Cyclic Coordinates, Time/Space/"/>
 <circle cx="816" cy="159.0" r="3.2" fill="#1E40AF"/>
-<text x="826" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Noether Theorem: Cyclic Coordinates, Time/Space/Rotation Invariance</text>
-<rect x="805" y="184.0" width="508.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Noether Theorem: Cyclic Coordinates, Time/Space/" x="826" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Noether Theorem: Cyclic Coordinates, Time/Space/Rotation Invariance</text>
+<rect x="805" y="184.0" width="508.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Small Oscillations, Normal Modes &amp; Generalized E"/>
 <circle cx="816" cy="201.0" r="3.2" fill="#1E40AF"/>
-<text x="826" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Small Oscillations, Normal Modes &amp; Generalized Eigenvalue Problem</text>
-<rect x="476" y="281.0" width="239.4" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
-<text x="491" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Central Force &amp; Rigid Body</text>
-<rect x="805" y="242.0" width="495.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Small Oscillations, Normal Modes &amp; Generalized E" x="826" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Small Oscillations, Normal Modes &amp; Generalized Eigenvalue Problem</text>
+<rect x="476" y="281.0" width="239.4" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Central Force &amp; Rigid Body"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Central Force &amp; Rigid Body" x="491" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Central Force &amp; Rigid Body</text>
+<rect x="805" y="242.0" width="495.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Kepler Problem, Effective Potential &amp; Laplace-Ru"/>
 <circle cx="816" cy="259.0" r="3.2" fill="#0F766E"/>
-<text x="826" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Kepler Problem, Effective Potential &amp; Laplace-Runge-Lenz Vector</text>
-<rect x="805" y="284.0" width="452.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Kepler Problem, Effective Potential &amp; Laplace-Ru" x="826" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Kepler Problem, Effective Potential &amp; Laplace-Runge-Lenz Vector</text>
+<rect x="805" y="284.0" width="452.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Inertia Tensor, Principal Axes &amp; Euler Angles (θ"/>
 <circle cx="816" cy="301.0" r="3.2" fill="#0F766E"/>
-<text x="826" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Inertia Tensor, Principal Axes &amp; Euler Angles $(\theta, \varphi, \psi)$">Inertia Tensor, Principal Axes &amp; Euler Angles (θ, φ, ψ)</text>
-<rect x="805" y="326.0" width="451.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Inertia Tensor, Principal Axes &amp; Euler Angles (θ" x="826" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Inertia Tensor, Principal Axes &amp; Euler Angles $(\theta, \varphi, \psi)$">Inertia Tensor, Principal Axes &amp; Euler Angles (θ, φ, ψ)</text>
+<rect x="805" y="326.0" width="451.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Euler Equations for Torque-Free Top &amp; Heavy Symm"/>
 <circle cx="816" cy="343.0" r="3.2" fill="#0F766E"/>
-<text x="826" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Euler Equations for Torque-Free Top &amp; Heavy Symmetric Top</text>
-<rect x="476" y="423.0" width="221.0" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7"/>
-<text x="491" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">Hamiltonian &amp; Symplectic</text>
-<rect x="805" y="384.0" width="521.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Euler Equations for Torque-Free Top &amp; Heavy Symm" x="826" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Euler Equations for Torque-Free Top &amp; Heavy Symmetric Top</text>
+<rect x="476" y="423.0" width="221.0" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Hamiltonian &amp; Symplectic"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Hamiltonian &amp; Symplectic" x="491" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">Hamiltonian &amp; Symplectic</text>
+<rect x="805" y="384.0" width="521.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Legendre Transform H = p_i q̇^i - L &amp; Canonical "/>
 <circle cx="816" cy="401.0" r="3.2" fill="#B45309"/>
-<text x="826" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Legendre Transform $H = p_i \dot{q}^i - L$ &amp; Canonical Hamilton Equations">Legendre Transform H = p_i q̇^i - L &amp; Canonical Hamilton Equations</text>
-<rect x="805" y="426.0" width="558.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Legendre Transform H = p_i q̇^i - L &amp; Canonical " x="826" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Legendre Transform $H = p_i \dot{q}^i - L$ &amp; Canonical Hamilton Equations">Legendre Transform H = p_i q̇^i - L &amp; Canonical Hamilton Equations</text>
+<rect x="805" y="426.0" width="558.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Poisson Brackets {f,g}, Canonical Transformation"/>
 <circle cx="816" cy="443.0" r="3.2" fill="#B45309"/>
-<text x="826" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Poisson Brackets $\{f,g\}$, Canonical Transformations &amp; Generating Functions">Poisson Brackets {f,g}, Canonical Transformations &amp; Generating Functions</text>
-<rect x="805" y="468.0" width="531.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Poisson Brackets {f,g}, Canonical Transformation" x="826" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Poisson Brackets $\{f,g\}$, Canonical Transformations &amp; Generating Functions">Poisson Brackets {f,g}, Canonical Transformations &amp; Generating Functions</text>
+<rect x="805" y="468.0" width="531.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Liouville Theorem, Action-Angle Variables &amp; Hami"/>
 <circle cx="816" cy="485.0" r="3.2" fill="#B45309"/>
-<text x="826" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Liouville Theorem, Action-Angle Variables &amp; Hamilton-Jacobi Equation</text>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Liouville Theorem, Action-Angle Variables &amp; Hami" x="826" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Liouville Theorem, Action-Angle Variables &amp; Hamilton-Jacobi Equation</text>
 </svg>

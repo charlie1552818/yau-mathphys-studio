@@ -19,37 +19,37 @@
 <path d="M 693.6 443.0 C 733.9 443.0, 742.8 485.0, 783.0 485.0" fill="none" stroke="#B45309" stroke-width="1.4" stroke-opacity="0.48"/>
 <rect x="46" y="270.0" width="319.5" height="62" rx="12" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="205.7" y="307.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">Module 4 · Quantum Mechanics</text>
-<rect x="457" y="139.0" width="189.6" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
-<text x="472" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Formalism &amp; Pictures</text>
-<rect x="783" y="100.0" width="502.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="457" y="139.0" width="189.6" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Formalism &amp; Pictures"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Formalism &amp; Pictures" x="472" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">Formalism &amp; Pictures</text>
+<rect x="783" y="100.0" width="502.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Dirac Bra-Ket Hilbert Space, Hermitian Observabl"/>
 <circle cx="794" cy="117.0" r="3.2" fill="#1E40AF"/>
-<text x="804" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Dirac Bra-Ket Hilbert Space, Hermitian Observables &amp; Uncertainty</text>
-<rect x="783" y="142.0" width="519.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Dirac Bra-Ket Hilbert Space, Hermitian Observabl" x="804" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Dirac Bra-Ket Hilbert Space, Hermitian Observables &amp; Uncertainty</text>
+<rect x="783" y="142.0" width="519.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Schrodinger, Heisenberg &amp; Interaction Pictures; "/>
 <circle cx="794" cy="159.0" r="3.2" fill="#1E40AF"/>
-<text x="804" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Schrödinger, Heisenberg &amp; Interaction Pictures; Canonical $[x,p]=i\hbar$">Schrodinger, Heisenberg &amp; Interaction Pictures; Canonical [x,p]=iℏ</text>
-<rect x="783" y="184.0" width="559.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Schrodinger, Heisenberg &amp; Interaction Pictures; " x="804" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Schrödinger, Heisenberg &amp; Interaction Pictures; Canonical $[x,p]=i\hbar$">Schrodinger, Heisenberg &amp; Interaction Pictures; Canonical [x,p]=iℏ</text>
+<rect x="783" y="184.0" width="559.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Pure vs Mixed States, Density Matrix ρ &amp; Entangl"/>
 <circle cx="794" cy="201.0" r="3.2" fill="#1E40AF"/>
-<text x="804" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Pure vs Mixed States, Density Matrix $\rho$ &amp; Entanglement / Bell Inequality">Pure vs Mixed States, Density Matrix ρ &amp; Entanglement / Bell Inequality</text>
-<rect x="457" y="281.0" width="214.5" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
-<text x="472" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Exact Models &amp; Symmetry</text>
-<rect x="783" y="242.0" width="479.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Pure vs Mixed States, Density Matrix ρ &amp; Entangl" x="804" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18" data-latex="Pure vs Mixed States, Density Matrix $\rho$ &amp; Entanglement / Bell Inequality">Pure vs Mixed States, Density Matrix ρ &amp; Entanglement / Bell Inequality</text>
+<rect x="457" y="281.0" width="214.5" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Exact Models &amp; Symmetry"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Exact Models &amp; Symmetry" x="472" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">Exact Models &amp; Symmetry</text>
+<rect x="783" y="242.0" width="479.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="1D Wells, Tunneling, Ladder Operators for Harmon"/>
 <circle cx="794" cy="259.0" r="3.2" fill="#0F766E"/>
-<text x="804" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">1D Wells, Tunneling, Ladder Operators for Harmonic Oscillator</text>
-<rect x="783" y="284.0" width="467.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="1D Wells, Tunneling, Ladder Operators for Harmon" x="804" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">1D Wells, Tunneling, Ladder Operators for Harmonic Oscillator</text>
+<rect x="783" y="284.0" width="467.2" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Hydrogen Atom, SO(4) Lenz Symmetry &amp; Zeeman / St"/>
 <circle cx="794" cy="301.0" r="3.2" fill="#0F766E"/>
-<text x="804" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hydrogen Atom, SO(4) Lenz Symmetry &amp; Zeeman / Stark Effects</text>
-<rect x="783" y="326.0" width="549.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Hydrogen Atom, SO(4) Lenz Symmetry &amp; Zeeman / St" x="804" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hydrogen Atom, SO(4) Lenz Symmetry &amp; Zeeman / Stark Effects</text>
+<rect x="783" y="326.0" width="549.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="SO(3)/SU(2) Angular Momentum, Spin-1/2, Clebsch-"/>
 <circle cx="794" cy="343.0" r="3.2" fill="#0F766E"/>
-<text x="804" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">SO(3)/SU(2) Angular Momentum, Spin-1/2, Clebsch-Gordan &amp; Wigner-Eckart</text>
-<rect x="457" y="423.0" width="236.6" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7"/>
-<text x="472" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">Approximation &amp; Scattering</text>
-<rect x="783" y="384.0" width="501.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="SO(3)/SU(2) Angular Momentum, Spin-1/2, Clebsch-" x="804" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">SO(3)/SU(2) Angular Momentum, Spin-1/2, Clebsch-Gordan &amp; Wigner-Eckart</text>
+<rect x="457" y="423.0" width="236.6" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Approximation &amp; Scattering"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Approximation &amp; Scattering" x="472" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">Approximation &amp; Scattering</text>
+<rect x="783" y="384.0" width="501.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Time-Independent Non-Degenerate &amp; Degenerate Per"/>
 <circle cx="794" cy="401.0" r="3.2" fill="#B45309"/>
-<text x="804" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Time-Independent Non-Degenerate &amp; Degenerate Perturbation Theory</text>
-<rect x="783" y="426.0" width="586.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Time-Independent Non-Degenerate &amp; Degenerate Per" x="804" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Time-Independent Non-Degenerate &amp; Degenerate Perturbation Theory</text>
+<rect x="783" y="426.0" width="586.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Variational Principle, WKB Semiclassical &amp; Time-"/>
 <circle cx="794" cy="443.0" r="3.2" fill="#B45309"/>
-<text x="804" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Variational Principle, WKB Semiclassical &amp; Time-Dependent Fermi Golden Rule</text>
-<rect x="783" y="468.0" width="553.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Variational Principle, WKB Semiclassical &amp; Time-" x="804" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Variational Principle, WKB Semiclassical &amp; Time-Dependent Fermi Golden Rule</text>
+<rect x="783" y="468.0" width="553.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Lippmann-Schwinger, Born Approximation, Partial "/>
 <circle cx="794" cy="485.0" r="3.2" fill="#B45309"/>
-<text x="804" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Lippmann-Schwinger, Born Approximation, Partial Waves &amp; Optical Theorem</text>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Lippmann-Schwinger, Born Approximation, Partial " x="804" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Lippmann-Schwinger, Born Approximation, Partial Waves &amp; Optical Theorem</text>
 </svg>

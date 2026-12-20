@@ -31,70 +31,70 @@
 <path d="M 740.5 869.0 C 780.8 869.0, 789.7 911.0, 830.0 911.0" fill="none" stroke="#0369A1" stroke-width="1.4" stroke-opacity="0.48"/>
 <rect x="46" y="483.0" width="388.5" height="62" rx="12" fill="#1B365D" stroke="#0F172A" stroke-width="1.2"/>
 <text x="240.2" y="520.0" text-anchor="middle" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFDF9">丘成桐大学生数学竞赛 · 数学物理全景图谱</text>
-<rect x="526" y="139.0" width="205.3" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7"/>
-<text x="541" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">1. Classical Mechanics</text>
-<rect x="830" y="100.0" width="464.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<rect x="526" y="139.0" width="205.3" height="40" rx="9" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="1. Classical Mechanics"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="1. Classical Mechanics" x="541" y="164.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1E40AF">1. Classical Mechanics</text>
+<rect x="830" y="100.0" width="464.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Principle of Least Action, Euler-Lagrange &amp; Noet"/>
 <circle cx="841" cy="117.0" r="3.2" fill="#1E40AF"/>
-<text x="851" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Principle of Least Action, Euler-Lagrange &amp; Noether Theorem</text>
-<rect x="830" y="142.0" width="458.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-1" data-node-label="Principle of Least Action, Euler-Lagrange &amp; Noet" x="851" y="121.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Principle of Least Action, Euler-Lagrange &amp; Noether Theorem</text>
+<rect x="830" y="142.0" width="458.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Kepler Problem, Central Force &amp; Rigid Body Euler"/>
 <circle cx="841" cy="159.0" r="3.2" fill="#1E40AF"/>
-<text x="851" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Kepler Problem, Central Force &amp; Rigid Body Euler Equations</text>
-<rect x="830" y="184.0" width="456.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-2" data-node-label="Kepler Problem, Central Force &amp; Rigid Body Euler" x="851" y="163.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Kepler Problem, Central Force &amp; Rigid Body Euler Equations</text>
+<rect x="830" y="184.0" width="456.0" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Hamiltonian, Poisson Brackets, Liouville &amp; Hamil"/>
 <circle cx="841" cy="201.0" r="3.2" fill="#1E40AF"/>
-<text x="851" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hamiltonian, Poisson Brackets, Liouville &amp; Hamilton-Jacobi</text>
-<rect x="526" y="281.0" width="172.5" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7"/>
-<text x="541" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">2. Electrodynamics</text>
-<rect x="830" y="242.0" width="536.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch1" data-card-id="kc-ch1-3" data-node-label="Hamiltonian, Poisson Brackets, Liouville &amp; Hamil" x="851" y="205.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hamiltonian, Poisson Brackets, Liouville &amp; Hamilton-Jacobi</text>
+<rect x="526" y="281.0" width="172.5" height="40" rx="9" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="2. Electrodynamics"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="2. Electrodynamics" x="541" y="306.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F766E">2. Electrodynamics</text>
+<rect x="830" y="242.0" width="536.1" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="Electrostatics/Magnetostatics, Fields in Matter "/>
 <circle cx="841" cy="259.0" r="3.2" fill="#0F766E"/>
-<text x="851" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Electrostatics/Magnetostatics, Fields in Matter &amp; Boundary Conditions</text>
-<rect x="830" y="284.0" width="492.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-1" data-node-label="Electrostatics/Magnetostatics, Fields in Matter " x="851" y="263.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Electrostatics/Magnetostatics, Fields in Matter &amp; Boundary Conditions</text>
+<rect x="830" y="284.0" width="492.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-2" data-node-label="Method of Images, Separation of Variables &amp; Mult"/>
 <circle cx="841" cy="301.0" r="3.2" fill="#0F766E"/>
-<text x="851" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Method of Images, Separation of Variables &amp; Multipole Expansion</text>
-<rect x="830" y="326.0" width="458.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-2" data-node-label="Method of Images, Separation of Variables &amp; Mult" x="851" y="305.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Method of Images, Separation of Variables &amp; Multipole Expansion</text>
+<rect x="830" y="326.0" width="458.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-3" data-node-label="Maxwell Equations, Conservation Laws, EM Waves &amp;"/>
 <circle cx="841" cy="343.0" r="3.2" fill="#0F766E"/>
-<text x="851" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Maxwell Equations, Conservation Laws, EM Waves &amp; Radiation</text>
-<rect x="526" y="423.0" width="198.8" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7"/>
-<text x="541" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">3. Thermo &amp; Stat Phys</text>
-<rect x="830" y="384.0" width="573.8" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch2" data-card-id="kc-ch2-3" data-node-label="Maxwell Equations, Conservation Laws, EM Waves &amp;" x="851" y="347.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Maxwell Equations, Conservation Laws, EM Waves &amp; Radiation</text>
+<rect x="526" y="423.0" width="198.8" height="40" rx="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="3. Thermo &amp; Stat Phys"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="3. Thermo &amp; Stat Phys" x="541" y="448.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">3. Thermo &amp; Stat Phys</text>
+<rect x="830" y="384.0" width="573.8" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="Laws of Thermodynamics, Potentials, Phase Transi"/>
 <circle cx="841" cy="401.0" r="3.2" fill="#B45309"/>
-<text x="851" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Laws of Thermodynamics, Potentials, Phase Transitions &amp; Clausius-Clapeyron</text>
-<rect x="830" y="426.0" width="418.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-1" data-node-label="Laws of Thermodynamics, Potentials, Phase Transi" x="851" y="405.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Laws of Thermodynamics, Potentials, Phase Transitions &amp; Clausius-Clapeyron</text>
+<rect x="830" y="426.0" width="418.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Microcanonical, Canonical &amp; Grand-Canonical Ense"/>
 <circle cx="841" cy="443.0" r="3.2" fill="#B45309"/>
-<text x="851" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Microcanonical, Canonical &amp; Grand-Canonical Ensembles</text>
-<rect x="830" y="468.0" width="401.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-2" data-node-label="Microcanonical, Canonical &amp; Grand-Canonical Ense" x="851" y="447.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Microcanonical, Canonical &amp; Grand-Canonical Ensembles</text>
+<rect x="830" y="468.0" width="401.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Boltzmann/Bose/Fermi Gases, Photons, Phonons &amp; B"/>
 <circle cx="841" cy="485.0" r="3.2" fill="#B45309"/>
-<text x="851" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Boltzmann/Bose/Fermi Gases, Photons, Phonons &amp; BEC</text>
-<rect x="526" y="565.0" width="189.6" height="40" rx="9" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.7"/>
-<text x="541" y="590.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#6D28D9">4. Quantum Mechanics</text>
-<rect x="830" y="526.0" width="493.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch3" data-card-id="kc-ch3-3" data-node-label="Boltzmann/Bose/Fermi Gases, Photons, Phonons &amp; B" x="851" y="489.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Boltzmann/Bose/Fermi Gases, Photons, Phonons &amp; BEC</text>
+<rect x="526" y="565.0" width="189.6" height="40" rx="9" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="4. Quantum Mechanics"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="4. Quantum Mechanics" x="541" y="590.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#6D28D9">4. Quantum Mechanics</text>
+<rect x="830" y="526.0" width="493.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Hilbert Space, Schrodinger/Heisenberg Pictures &amp;"/>
 <circle cx="841" cy="543.0" r="3.2" fill="#6D28D9"/>
-<text x="851" y="547.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hilbert Space, Schrodinger/Heisenberg Pictures &amp; Density Matrix</text>
-<rect x="830" y="568.0" width="486.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-1" data-node-label="Hilbert Space, Schrodinger/Heisenberg Pictures &amp;" x="851" y="547.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Hilbert Space, Schrodinger/Heisenberg Pictures &amp; Density Matrix</text>
+<rect x="830" y="568.0" width="486.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Harmonic Oscillator, Hydrogen Atom, Potential We"/>
 <circle cx="841" cy="585.0" r="3.2" fill="#6D28D9"/>
-<text x="851" y="589.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Harmonic Oscillator, Hydrogen Atom, Potential Wells &amp; Symmetry</text>
-<rect x="830" y="610.0" width="544.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-2" data-node-label="Harmonic Oscillator, Hydrogen Atom, Potential We" x="851" y="589.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Harmonic Oscillator, Hydrogen Atom, Potential Wells &amp; Symmetry</text>
+<rect x="830" y="610.0" width="544.7" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Angular Momentum, Spin, Identical Particles, Per"/>
 <circle cx="841" cy="627.0" r="3.2" fill="#6D28D9"/>
-<text x="851" y="631.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Angular Momentum, Spin, Identical Particles, Perturbation &amp; Scattering</text>
-<rect x="526" y="707.0" width="197.4" height="40" rx="9" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.7"/>
-<text x="541" y="732.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#BE123C">5. General Relativity</text>
-<rect x="830" y="668.0" width="492.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch4" data-card-id="kc-ch4-3" data-node-label="Angular Momentum, Spin, Identical Particles, Per" x="851" y="631.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Angular Momentum, Spin, Identical Particles, Perturbation &amp; Scattering</text>
+<rect x="526" y="707.0" width="197.4" height="40" rx="9" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="5. General Relativity"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="5. General Relativity" x="541" y="732.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#BE123C">5. General Relativity</text>
+<rect x="830" y="668.0" width="492.4" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Manifolds, Tensors, Differential Forms, Connecti"/>
 <circle cx="841" cy="685.0" r="3.2" fill="#BE123C"/>
-<text x="851" y="689.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Manifolds, Tensors, Differential Forms, Connections &amp; Curvature</text>
-<rect x="830" y="710.0" width="508.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-1" data-node-label="Manifolds, Tensors, Differential Forms, Connecti" x="851" y="689.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Manifolds, Tensors, Differential Forms, Connections &amp; Curvature</text>
+<rect x="830" y="710.0" width="508.3" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="Geodesics, Tetrads, Lie Derivatives, Isometries "/>
 <circle cx="841" cy="727.0" r="3.2" fill="#BE123C"/>
-<text x="851" y="731.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Geodesics, Tetrads, Lie Derivatives, Isometries &amp; Killing Vectors</text>
-<rect x="830" y="752.0" width="548.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-2" data-node-label="Geodesics, Tetrads, Lie Derivatives, Isometries " x="851" y="731.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Geodesics, Tetrads, Lie Derivatives, Isometries &amp; Killing Vectors</text>
+<rect x="830" y="752.0" width="548.6" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Einstein-Hilbert Action, Schwarzschild/Kerr, dS/"/>
 <circle cx="841" cy="769.0" r="3.2" fill="#BE123C"/>
-<text x="851" y="773.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Einstein-Hilbert Action, Schwarzschild/Kerr, dS/AdS &amp; Causal Structure</text>
-<rect x="526" y="849.0" width="214.5" height="40" rx="9" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.7"/>
-<text x="541" y="874.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0369A1">6. Quantum Field Theory</text>
-<rect x="830" y="810.0" width="516.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch5" data-card-id="kc-ch5-3" data-node-label="Einstein-Hilbert Action, Schwarzschild/Kerr, dS/" x="851" y="773.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Einstein-Hilbert Action, Schwarzschild/Kerr, dS/AdS &amp; Causal Structure</text>
+<rect x="526" y="849.0" width="214.5" height="40" rx="9" fill="#F0F9FF" stroke="#0369A1" stroke-width="1.7" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="6. Quantum Field Theory"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="6. Quantum Field Theory" x="541" y="874.0" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0369A1">6. Quantum Field Theory</text>
+<rect x="830" y="810.0" width="516.9" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Classical Field Theory, Noether Current, Canonic"/>
 <circle cx="841" cy="827.0" r="3.2" fill="#0369A1"/>
-<text x="851" y="831.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Classical Field Theory, Noether Current, Canonical &amp; Path Integral</text>
-<rect x="830" y="852.0" width="396.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-1" data-node-label="Classical Field Theory, Noether Current, Canonic" x="851" y="831.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Classical Field Theory, Noether Current, Canonical &amp; Path Integral</text>
+<rect x="830" y="852.0" width="396.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Poincare Representations, Spinors &amp; Dirac Equati"/>
 <circle cx="841" cy="869.0" r="3.2" fill="#0369A1"/>
-<text x="851" y="873.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Poincare Representations, Spinors &amp; Dirac Equation</text>
-<rect x="830" y="894.0" width="507.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05"/>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-2" data-node-label="Poincare Representations, Spinors &amp; Dirac Equati" x="851" y="873.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">Poincare Representations, Spinors &amp; Dirac Equation</text>
+<rect x="830" y="894.0" width="507.5" height="34" rx="7" fill="#FFFFFF" stroke="#D6CEC0" stroke-width="1.05" class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="LSZ Reduction, Wick Theorem, Feynman Rules, Opti"/>
 <circle cx="841" cy="911.0" r="3.2" fill="#0369A1"/>
-<text x="851" y="915.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">LSZ Reduction, Wick Theorem, Feynman Rules, Optical Theorem &amp; RG</text>
+<text class="mm-node-hit" data-chapter-id="ch6" data-card-id="kc-ch6-3" data-node-label="LSZ Reduction, Wick Theorem, Feynman Rules, Opti" x="851" y="915.5" font-family="PingFang Local, PingFang SC, 苹方, Microsoft YaHei, sans-serif" font-size="12.8" fill="#1E1B18">LSZ Reduction, Wick Theorem, Feynman Rules, Optical Theorem &amp; RG</text>
 </svg>
