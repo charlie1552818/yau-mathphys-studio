@@ -1,5 +1,5 @@
-const SHELL_CACHE = 'yau-mathphys-studio-shell-v28';
-const RUNTIME_CACHE = 'yau-mathphys-studio-runtime-v28';
+const SHELL_CACHE = 'yau-mathphys-studio-shell-v29';
+const RUNTIME_CACHE = 'yau-mathphys-studio-runtime-v29';
 const MAX_RUNTIME_ENTRIES = 56;
 
 const BASE = self.registration.scope;

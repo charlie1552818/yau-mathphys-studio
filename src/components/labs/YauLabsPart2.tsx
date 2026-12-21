@@ -3918,7 +3918,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
   const stateSummary =
     mode === '1d'
       ? `一维 RG 流 | g₀ = ${fmt(g0, 2)}, ln(μ/μ₀) = ${fmtSigned(logMu, 2)} | QED/φ⁴ (红外自由): g(μ)=${Number.isFinite(gIRAtMu) ? fmt(gIRAtMu, 2) : '朗道极点发散!'} | QCD (渐近自由): g(μ)=${Number.isFinite(gAFAtMu) ? fmt(gAFAtMu, 2) : '红外禁闭强耦合!'}`
-      : `二维 Wilson–Fisher 相图 (d = ${fmt(4 - eps, 2)}, ε = ${fmt(eps, 2)}) | WF 不动点 (r*, u*) = (${fmt(rWF, 3)}, ${fmt(uWF, 3)}) | 关联长度指数 ν ≈ ${fmt(nuExp, 3)} | 探针流向：${wfPortrait.probePhase}`;
+      : `二维 Wilson–Fisher 相图 (d = ${fmt(4 - eps, 2)}, ε = ${fmt(eps, 2)}) | WF 不动点 (r*, u*) = (${fmt(rWF, 3)}, ${fmt(uWF, 3)}) | 关联长度指数 ν ≈ ${fmt(nuExp, 3)} | 演化终态：${wfPortrait.probePhase}`;
 
   const equations =
     mode === '1d'
@@ -3969,7 +3969,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
           </label>
           <label className="lab-slider">
             <div className="lab-slider__top">
-              <span>UV 探针初值质量参量 r₀（固定 u₀ = 0.24，调至临界超面！）</span>
+              <span>UV 初值质量参量 r₀（固定 u₀ = 0.24，调至临界超面！）</span>
               <span className="lab-slider__val">{fmtSigned(rSeed, 3)}</span>
             </div>
             <input type="range" min={-0.32} max={0.14} step={0.005} value={rSeed} onChange={(e) => setRSeed(parseFloat(e.target.value))} />
@@ -3997,7 +3997,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '在 $d = 4 - \\varepsilon$ 维，四次耦合量纲 $[u] = \\varepsilon > 0$ 变为相关方向，把临界流从高斯点 $(0,0)$ 推向非平凡鞍点 $(r^*,u^*) \\approx (-\\frac{\\varepsilon}{6}, \\frac{\\varepsilon}{3})$。WF 点仅剩 $1$ 个相关方向（温度 $r$），临界超面沿无关方向被吸引过去，由此解释相变临界指数的普适性！',
       }}
-      experimentPrompt="在「二维 Wilson–Fisher 相图」中将 $\\varepsilon$ 从 $0$ 缓推到 $1.0$，亲眼看非平凡红点从高斯原点分裂而出；再微调探针初值 $r_0$ 穿过绿色临界超面，观察红色轨迹如何戏剧性分叉至高温无序相 vs 破缺有序相！最后切换一维模式对比 QCD 渐近自由！"
+      experimentPrompt="在「二维 Wilson–Fisher 相图」中将 $\\varepsilon$ 从 $0$ 缓推到 $1.0$，亲眼看非平凡红点从高斯原点分裂而出；再微调初值点 $r_0$ 穿过绿色临界超面，观察红色轨迹如何戏剧性分叉至高温无序相 vs 破缺有序相！最后切换一维模式对比 QCD 渐近自由！"
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-25-on"
@@ -4255,7 +4255,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
 
               <line x1={12} y1={134} x2={30} y2={134} stroke={PAL.rust} strokeWidth={2.4} />
               <text x={36} y={138} fontSize={10} fontFamily={FONT_SANS} fill={PAL.rust}>
-                探针轨迹（初值 r₀={fmt(rSeed, 3)}）
+                演化轨迹（初值 r₀={fmt(rSeed, 3)}）
               </text>
 
               <line x1={12} y1={154} x2={216} y2={154} stroke={PAL.grid} />
@@ -4266,7 +4266,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
                 （d=4 平均场 ν=0.500；3D 伊辛 ≈0.630）
               </text>
               <text x={12} y={222} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
-                探针终态：{wfPortrait.probePhase}
+                终态相区：{wfPortrait.probePhase}
               </text>
             </g>
           </g>
