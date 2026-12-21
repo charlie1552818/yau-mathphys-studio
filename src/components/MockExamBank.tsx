@@ -202,8 +202,20 @@ function formatTime(ts: number): string {
   return `${mm}/${dd} ${hh}:${mi}`;
 }
 
+function isUniQualExam(q: MockQuestion): boolean {
+  return /名校博资考/.test(q.sourceLabel ?? '') || q.id.includes('-uniqual-');
+}
+
+function isLemmaDecomposed(q: MockQuestion): boolean {
+  return /引理步骤拆解/.test(q.sourceLabel ?? '') || q.id.includes('-lemma-');
+}
+
 function isPhdBeyondSyllabus(q: MockQuestion): boolean {
-  return /博士资格考|研究级超纲|研究前沿/.test(q.sourceLabel ?? '') || q.id.includes('-phd-');
+  return (
+    !isUniQualExam(q) &&
+    !isLemmaDecomposed(q) &&
+    (/博士资格考|研究级超纲|研究前沿/.test(q.sourceLabel ?? '') || q.id.includes('-phd-'))
+  );
 }
 
 function isExactMatch(selected: string[], answerKeys?: string[]): boolean {
@@ -616,11 +628,18 @@ export function MockExamBank({
 
   // Single-question focused drill from browse + browse quick filters
   const [singleDrillId, setSingleDrillId] = useState<string | null>(null);
+  const [singleDrillReturn, setSingleDrillReturn] = useState<{
+    tab: BankTab;
+    index: number;
+    label: string;
+  } | null>(null);
   const [browseOnlyDiagram, setBrowseOnlyDiagram] = useState<boolean>(false);
   const [browseOnlyBookmarked, setBrowseOnlyBookmarked] = useState<boolean>(false);
   const [browseOnlyWalkthrough, setBrowseOnlyWalkthrough] = useState<boolean>(false);
   const [browseOnlyHighFreq, setBrowseOnlyHighFreq] = useState<boolean>(false);
   const [browseOnlyPhd, setBrowseOnlyPhd] = useState<boolean>(false);
+  const [browseOnlyUniQual, setBrowseOnlyUniQual] = useState<boolean>(false);
+  const [browseOnlyLemma, setBrowseOnlyLemma] = useState<boolean>(false);
   const [browseOpenAnsMap, setBrowseOpenAnsMap] = useState<Record<string, boolean>>({});
   const [activeMethodId, setActiveMethodId] = useState<string | null>(() => {
     try {
@@ -793,6 +812,33 @@ export function MockExamBank({
   const phdBeyondCount = useMemo(() => {
     if (!dataset) return 0;
     return dataset.questions.filter((q) => isPhdBeyondSyllabus(q)).length;
+  }, [dataset]);
+
+  const uniQualCount = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.questions.filter((q) => isUniQualExam(q)).length;
+  }, [dataset]);
+
+  const lemmaDecompCount = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.questions.filter((q) => isLemmaDecomposed(q)).length;
+  }, [dataset]);
+
+  const decomposedByParentId = useMemo(() => {
+    const map = new Map<string, MockQuestion[]>();
+    if (!dataset) return map;
+    for (const q of dataset.questions) {
+      if (!isLemmaDecomposed(q)) continue;
+      for (const ref of q.crossRefs ?? []) {
+        if (!ref.targetQuestionId) continue;
+        const arr = map.get(ref.targetQuestionId) ?? [];
+        if (!arr.some((x) => x.id === q.id)) {
+          arr.push(q);
+          map.set(ref.targetQuestionId, arr);
+        }
+      }
+    }
+    return map;
   }, [dataset]);
 
   const bookmarkedQuestions = useMemo(() => {
@@ -1810,6 +1856,8 @@ export function MockExamBank({
       if (browseOnlyWalkthrough && !item.relatedProblemId) continue;
       if (browseOnlyHighFreq && !isHighFreqQuestion(item)) continue;
       if (browseOnlyPhd && !isPhdBeyondSyllabus(item)) continue;
+      if (browseOnlyUniQual && !isUniQualExam(item)) continue;
+      if (browseOnlyLemma && !isLemmaDecomposed(item)) continue;
       const sc = scoreSmartText(
         `${item.stemMarkdown} ${item.answerMarkdown} ${item.options.map((o) => o.text).join(' ')}`,
         browseExpanded,
@@ -1828,6 +1876,8 @@ export function MockExamBank({
     browseOnlyWalkthrough,
     browseOnlyHighFreq,
     browseOnlyPhd,
+    browseOnlyUniQual,
+    browseOnlyLemma,
     practiceState.bookmarkedKeys,
     browseExpanded,
   ]);
@@ -3451,18 +3501,27 @@ export function MockExamBank({
                     <div className="reinforce-banner" role="status">
                       <div className="reinforce-banner__main">
                         <span className="badge badge--ink">单题精刷模式</span>
-                        <span>当前正在精刷来自全库检索的题目 [{singleDrillQuestion.id}]</span>
+                        <span>
+                          当前正在精刷 [{singleDrillQuestion.id}]
+                          {singleDrillQuestion.sourceLabel ? ` · ${singleDrillQuestion.sourceLabel}` : ''}
+                        </span>
                       </div>
                       <button
                         type="button"
                         className="btn btn--secondary btn--xs"
                         onClick={() => {
                           setSingleDrillId(null);
-                          setBankTab('browse');
+                          if (singleDrillReturn) {
+                            setBankTab(singleDrillReturn.tab);
+                            setCurIndex(singleDrillReturn.index);
+                            setSingleDrillReturn(null);
+                          } else {
+                            setBankTab('browse');
+                          }
                         }}
                       >
                         <ArrowLeft size={13} aria-hidden="true" />
-                        <span>返回全库检索</span>
+                        <span>{singleDrillReturn?.label ?? '返回全库检索'}</span>
                       </button>
                     </div>
                   )}
@@ -3540,6 +3599,12 @@ export function MockExamBank({
                       )}
                       <span className="badge num">{currentQ.score}</span>
                       {currentQ.sourceLabel && <span className="badge">{currentQ.sourceLabel}</span>}
+                      {isUniQualExam(currentQ) && (
+                        <span className="badge badge--accent">名校博资考原卷</span>
+                      )}
+                      {isLemmaDecomposed(currentQ) && (
+                        <span className="badge badge--success">引理步骤拆解</span>
+                      )}
                       {isPhdBeyondSyllabus(currentQ) && (
                         <span className="badge badge--warning">博士研究级超纲</span>
                       )}
@@ -3634,6 +3699,13 @@ export function MockExamBank({
                                       type="button"
                                       className="btn btn--ghost btn--xs"
                                       onClick={() => {
+                                        if (!singleDrillQuestion) {
+                                          setSingleDrillReturn({
+                                            tab: bankTab,
+                                            index: safeIndex,
+                                            label: isLemmaDecomposed(currentQ) ? '返回拆解小题' : '返回原刷题队列',
+                                          });
+                                        }
                                         setSingleDrillId(ref.targetQuestionId!);
                                         setCurIndex(0);
                                         setActiveMethodId(null);
@@ -3671,6 +3743,52 @@ export function MockExamBank({
                                 </div>
                               )}
                             </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Decomposed Standalone Lemma MCQs & Mini-Proofs extracted from this Big Problem */}
+                    {!isLemmaDecomposed(currentQ) && (decomposedByParentId.get(currentQ.id)?.length ?? 0) > 0 && (
+                      <div className="crossref-embed-box" role="region" aria-label="该大题拆解出的独立引理与关键步骤小题">
+                        <div className="crossref-embed-box__head">
+                          <div className="crossref-embed-box__title">
+                            <Layers size={14} aria-hidden="true" />
+                            <strong>
+                              核心引理与步骤拆解专练 · {decomposedByParentId.get(currentQ.id)!.length} 题
+                            </strong>
+                            <span className="crossref-embed-box__sub">
+                              点击单步击破独立选择题或小步证明，刷完可一键返回当前大题
+                            </span>
+                          </div>
+                        </div>
+                        <div className="btn-group" style={{ flexWrap: 'wrap', gap: '8px', marginTop: '8px' }}>
+                          {decomposedByParentId.get(currentQ.id)!.map((subQ, sIdx) => (
+                            <button
+                              key={subQ.id}
+                              type="button"
+                              className={subQ.answerKeys?.length ? 'btn btn--secondary btn--xs' : 'btn btn--ghost btn--xs'}
+                              onClick={() => {
+                                if (!singleDrillQuestion) {
+                                  setSingleDrillReturn({
+                                    tab: bankTab,
+                                    index: safeIndex,
+                                    label: '返回所属大题',
+                                  });
+                                }
+                                setSingleDrillId(subQ.id);
+                                setCurIndex(0);
+                                setActiveMethodId(null);
+                                window.scrollTo({ top: 0, behavior: 'smooth' });
+                              }}
+                              title={stripMarkdownPlain(subQ.stemMarkdown).slice(0, 110)}
+                            >
+                              <Play size={12} aria-hidden="true" />
+                              <span>
+                                {subQ.answerKeys?.length ? `引理单选 #${sIdx + 1}` : `引理短证 #${sIdx + 1}`} ·{' '}
+                                {stripMarkdownPlain(subQ.stemMarkdown).slice(0, 26)}…
+                              </span>
+                            </button>
                           ))}
                         </div>
                       </div>
@@ -4681,6 +4799,32 @@ export function MockExamBank({
             >
               高频母题
             </button>
+            {uniQualCount > 0 && (
+              <button
+                type="button"
+                className={browseOnlyUniQual ? 'chip chip--active chip--sm' : 'chip chip--sm'}
+                aria-pressed={browseOnlyUniQual}
+                onClick={() => {
+                  setBrowseOnlyUniQual((v) => !v);
+                  setBrowsePage(1);
+                }}
+              >
+                仅看名校博资考 · {uniQualCount}
+              </button>
+            )}
+            {lemmaDecompCount > 0 && (
+              <button
+                type="button"
+                className={browseOnlyLemma ? 'chip chip--active chip--sm' : 'chip chip--sm'}
+                aria-pressed={browseOnlyLemma}
+                onClick={() => {
+                  setBrowseOnlyLemma((v) => !v);
+                  setBrowsePage(1);
+                }}
+              >
+                仅看引理步骤拆解 · {lemmaDecompCount}
+              </button>
+            )}
             {phdBeyondCount > 0 && (
               <button
                 type="button"
@@ -4768,6 +4912,8 @@ export function MockExamBank({
                     setBrowseOnlyWalkthrough(false);
                     setBrowseOnlyHighFreq(false);
                     setBrowseOnlyPhd(false);
+                    setBrowseOnlyUniQual(false);
+                    setBrowseOnlyLemma(false);
                     setBrowsePage(1);
                   }}
                 >
@@ -4786,6 +4932,12 @@ export function MockExamBank({
                         <span className="badge badge--accent num">{q.id}</span>
                         <span className="badge">{q.type}</span>
                         <span className="badge">{q.sourceLabel}</span>
+                        {isUniQualExam(q) && (
+                          <span className="badge badge--accent">名校博资考原卷</span>
+                        )}
+                        {isLemmaDecomposed(q) && (
+                          <span className="badge badge--success">引理步骤拆解</span>
+                        )}
                         {isPhdBeyondSyllabus(q) && (
                           <span className="badge badge--warning">博士研究级超纲</span>
                         )}
@@ -4801,6 +4953,7 @@ export function MockExamBank({
                           type="button"
                           className="btn btn--primary btn--xs"
                           onClick={() => {
+                            setSingleDrillReturn({ tab: 'browse', index: 0, label: '返回全库检索' });
                             setSingleDrillId(q.id);
                             setCurIndex(0);
                             setActiveMethodId(null);

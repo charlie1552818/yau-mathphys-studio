@@ -68,44 +68,44 @@ const RAW = {
   },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立演草，总决赛阶段按「40 分钟演草 + 30 分钟英文黑板口述」演练物理图像、对称性与极限检验。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 数学物理方向（赫尔曼·外尔奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线 175 份权威教材、15 部博士与研究级前沿专著、剑桥/MIT/Caltech/ETH/伯克利高阶研究生讲义与官方习题卷，以及 2022–2026 全部 16 套真题与 7 套博士资格考超纲卷。",
-  "heroDetails": "汇集 175 份官方真题、经典教材与博士研究专著，总计 326.76 MB：包含 David Tong Part III 规范场论、统计场论、量子霍尔与弦论、Witten 光线奇点与场论纠缠、Ginsparg 与 Qualls 共形场论、Simmons-Duffin 共形自举、Bilal 反常、Townsend 与 Hartman 黑洞量子引力、Teschl 量子谱论与 McGreevy 广义对称性等 15 部研究级专著，以及 29 套精排试卷共 176 题和 1,485 道名著课后习题。",
-  "heroUsageTip": "页面集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 175 份站内阅读资料；按 Ctrl/⌘ K 可检索全部 3,584 条经典教材、博士研究专著与真题正文。",
+  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线 203 份权威教材、15 部博士与研究级专著、28 份 MIT 物理博士资格考含解答与剑桥 Part III 官方考卷，以及 2022–2026 全部 16 套丘赛真题与核心引理拆解专卷。",
+  "heroDetails": "汇集 203 份官方真题、名校博资考原卷与博士研究专著，总计 336.95 MB：包含 28 份 MIT Physics PhD General Exam Part II 与 Cambridge Part III 2023–2024 考卷、15 部研究级专著，以及 36 套精排试卷共 240 题（含 120 道自动判分与 40 道大题引理拆解小题）和 1,485 道名著习题。",
+  "heroUsageTip": "页面集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 203 份站内阅读资料；按 Ctrl/⌘ K 可检索全部 3,797 条经典教材、博士专著与名校博资考正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 数学物理 6 大模块核心公式速查纸（A4 双栏打印版）",
   "printHeaderSub": "Classical Mechanics · Electrodynamics · Stat Phys · QM · General Relativity · QFT · 丘赛数学物理工作台",
-  "kpiQuizVal": "176",
-  "kpiQuizLabel": "题库总题 · 90 自动判分",
+  "kpiQuizVal": "240",
+  "kpiQuizLabel": "题库总题 · 120 自动判分",
   "moduleBadges": {
     "knowledge": "18 卡 · 6 模块",
     "problems": "18 道精讲 · 含 6 博士旗舰",
-    "mockbank": "29 卷 · 176 题",
-    "reader": "3,584 单元"
+    "mockbank": "36 卷 · 240 题",
+    "reader": "3,797 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、David Tong / Carroll 页码锚点与旁批注",
     "problems": "2022–2026 真题大题 12 道与博士资格考研究前沿旗舰精讲 6 道，配分步推导与英文口试模板",
-    "mockbank": "2022–2026 全 16 套真题、7 套博士研究超纲卷共 54 题，另含 9 部名著习题 1,485 题",
-    "reader": "检索真题、Feynman 全 3 卷、剑桥 Tong 全套、15 部博士研究专著与名校深水讲义"
+    "mockbank": "丘赛 16 套真题 · MIT 与剑桥 Part III 博资考 24 题 · 引理拆解 40 题 · 名著习题 1,485 题",
+    "reader": "检索真题、Feynman 全 3 卷、剑桥 Tong 全套、15 部博士专著与 28 份 MIT/剑桥考卷"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块蓝图与 175 份教材、博士专著、名校讲义和真题资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图与 203 份教材、博士专著、名校博资考与真题资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
     "problems": "18 道 2022–2026 真题与博士研究前沿旗舰大题精讲",
-    "mockbank": "29 套卷共 176 题，含 54 道博士研究级超纲题，另含 1,485 道名著习题",
-    "reader": "跨 3,584 条专业教材、15 部博士研究专著、名校讲义与真题全文检索"
+    "mockbank": "36 套卷共 240 题，含 24 道名校博资考真题与 40 道核心引理拆解题",
+    "reader": "跨 3,797 条专业教材、博士专著、名校博资考与真题全文检索"
   },
   "problemsPageSub": "精选 18 道代表性大题，含 2022–2026 丘赛数学物理半决赛与清华总决赛真题 12 道，以及对标博士资格考与研究前沿的旗舰精讲 6 道，每模块各 3 道，配双语审题、KaTeX 推导、博士专著页码与 30 分钟英文口试要点。",
-  "readerPageSub": "跨经典教材与名校深度讲义正文 1,175 节、剑桥 Tong 与 MIT 8.333 讲义 1,589 页、官方真题、名校习题卷与 15 部博士研究专著 820 页全文检索。",
+  "readerPageSub": "跨经典教材与名校深度讲义正文 1,175 节、剑桥 Tong 与 MIT 8.333 讲义 1,589 页、官方真题、博士专著与 MIT/剑桥博资考原卷 1,033 页全文检索。",
   "readerUsageTip": "支持中英双语物理术语与常见缩写互搜：qft 对应量子场论与 feynman，gr 对应广义相对论与 killing，cft 对应共形场论与 virasoro，ssb 对应对称性破缺与 goldstone，bkt 对应涡旋相变；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（Born-Infeld、Killing、时间反演、O(N)、霍金辐射、滑移单摆）…",
   "readerSearchPlaceholder": "输入中英文物理概念或高校讲义（如 Killing vector、Black Holes、Time Reversal、Golwala、Beisert、2026）…",
-  "paletteCorpusHint": "跨 3,584 条提取正文 · 经典教材 · 15 部博士研究专著 · 剑桥 Tong/Reall · Caltech · ETH · 伯克利 · MIT",
+  "paletteCorpusHint": "跨 3,797 条提取正文 · 经典教材 · 15 部博士专著 · 28 份 MIT/剑桥 Part III 博资考 · 名校讲义",
   "readerTabLabels": {
     "textbook": "经典教材与名校深度讲义正文",
     "ppt": "剑桥 Tong 全7册 + MIT 8.333",
     "notesPdf": "官方真题与剑桥/MIT/ETH 习题卷"
   },
-  "materialsSub": "收录 175 份资料共 326.76 MB，含 15 部博士与研究级前沿专著、Landau/Goldstein/Arnold/Griffiths/Feynman 全 3 卷经典教材、剑桥/MIT/Caltech/ETH/伯克利研究生讲义与习题卷，以及 2022–2026 全 16 套真题，均支持站内翻页与下载。",
+  "materialsSub": "收录 203 份资料共 336.95 MB，含 28 份 MIT 物理博资考与剑桥 Part III 考卷、15 部博士与研究级前沿专著、经典教材与 2022–2026 全 16 套真题，均支持站内翻页与下载。",
   "cheatSheetTitle": "丘赛数学物理 6 大模块核心公式与大纲教材对照表",
   "cheatSheetSub": "汇总官方 9 本指定书目与站内合法开源替代、核心方程与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -168,11 +168,18 @@ const RAW = {
       "meta": "6 题全英文 · 滑移单摆 / 线圈磁场 / 场论推导"
     },
     {
-      "paperId": 5,
-      "badge": "含官方解答",
+      "paperId": 30,
+      "badge": "名校博资考",
+      "tone": "accent",
+      "title": "MIT 物理系博士资格考 Part II · 2021",
+      "meta": "6 题含 MIT 官方解答 · 四大力学高阶综合"
+    },
+    {
+      "paperId": 34,
+      "badge": "引理拆解单选",
       "tone": "success",
-      "title": "2022 第 13 届半决赛 + 官方 8 页解答",
-      "meta": "含时间反演 / Killing 矢量官方标准证法"
+      "title": "大题核心引理与步骤拆解 · 客观精练 I",
+      "meta": "15 题即时判分 · 一键直达所属压轴大题"
     },
     {
       "paperId": 23,
@@ -180,13 +187,6 @@ const RAW = {
       "tone": "warning",
       "title": "博士资格考与研究前沿超纲卷 I",
       "meta": "6 题多问深度推导 · 辛几何 / 拓扑规范场 / 孤子瞬子"
-    },
-    {
-      "paperId": 27,
-      "badge": "超纲自动判分",
-      "tone": "success",
-      "title": "博士资格考超纲客观精测 I",
-      "meta": "10 题即时判分 · 分析力学 / 拓扑电磁 / 严格量子谱"
     }
   ],
   "quickResources": [
@@ -365,7 +365,14 @@ const RAW = {
     "CFT",
     "Anomaly",
     "BKT",
-    "Soliton"
+    "Soliton",
+    "MIT Part II",
+    "Cambridge Part III",
+    "Proca",
+    "Furry",
+    "Majorana",
+    "Painleve-Gullstrand",
+    "Kapitza"
   ],
   "synonymMap": {
     "qft": [
@@ -496,6 +503,8 @@ const RAW = {
   "paperGroupOrder": [
     "半决赛笔试原卷 · 2022–2026",
     "清华总决赛面试原卷 · Individual / Overall / Team",
+    "名校博士资格考与 Part III 真题卷",
+    "大题核心引理与关键步骤拆解 · 客观与短证",
     "博士资格考与研究前沿超纲卷",
     "博士资格考超纲客观精测 · 自动判分",
     "6 大模块概念公式速测 · 自动判分"
@@ -576,6 +585,34 @@ const RAW = {
     {
       "id": 29,
       "title": "博士资格考超纲客观精测 III · 非阿贝尔规范、反常、孤子与二维 CFT"
+    },
+    {
+      "id": 30,
+      "title": "MIT 物理系博士资格考 Part II 真题卷 · 2021（含官方解答精排）"
+    },
+    {
+      "id": 31,
+      "title": "剑桥 Part III 数学物理真题卷 I · 量子场论、高级 QFT 与孤子瞬子（2024 原卷精解）"
+    },
+    {
+      "id": 32,
+      "title": "剑桥 Part III 数学物理真题卷 II · 广义相对论、黑洞、统计场论与拓扑量子物态（2024 原卷精解）"
+    },
+    {
+      "id": 33,
+      "title": "MIT 物理系博士资格考 Part II 经典真题卷 · 2015–2016（含官方解答精排）"
+    },
+    {
+      "id": 34,
+      "title": "大题核心引理与关键步骤拆解 · 客观精练 I（15 题自动判分）"
+    },
+    {
+      "id": 35,
+      "title": "大题核心引理与关键步骤拆解 · 客观精练 II（15 题自动判分）"
+    },
+    {
+      "id": 36,
+      "title": "大题核心引理独立证明专练（10 题短证拆解）"
     }
   ],
   "pptPdfMap": {
@@ -1212,6 +1249,12 @@ export const SITE_CONFIG: SiteConfig = {
     status: RAW.examSchedule.status as 'projected' | 'official',
   },
   classifyPaperGroup(p: MockPaper) {
+    if (p.title.includes('大题核心引理') || p.title.includes('引理独立证明') || p.title.includes('步骤拆解')) {
+      return '大题核心引理与关键步骤拆解 · 客观与短证';
+    }
+    if (/(MIT|剑桥 Part III|UC 伯克利|哈佛数学系|CU Boulder|UIowa)/.test(p.title)) {
+      return '名校博士资格考与 Part III 真题卷';
+    }
     if (p.title.includes('超纲客观精测')) {
       return '博士资格考超纲客观精测 · 自动判分';
     }
