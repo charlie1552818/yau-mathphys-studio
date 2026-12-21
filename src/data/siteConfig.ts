@@ -68,44 +68,44 @@ const RAW = {
   },
   "examSprintTip": "冲刺建议：每套半决赛笔试严格限时 2 小时全英文独立演草，总决赛阶段按「40 分钟演草 + 30 分钟英文黑板口述」演练物理图像、对称性与极限检验。",
   "eyebrowBadge": "丘成桐大学生数学竞赛 · 数学物理方向（赫尔曼·外尔奖）备考工作台",
-  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线本地 160 份权威教材、剑桥/MIT/Caltech/ETH/伯克利高阶研究生讲义与官方习题卷（Landau / Goldstein / Arnold / Griffiths / Feynman 全 3 卷 / David Tong 全 7 册+19 份习题卷 / Harvey Reall 黑洞 / Caltech Golwala / ETH Beisert QFT / UC Berkeley Littlejohn / MIT 8.333+8.334+8.07+8.06+8.962）以及 2022–2026 全部 16 套真题。",
-  "heroDetails": "一站汇聚本地 160 份官方真题与全球顶尖高校深水教材讲义（301.24 MB）：含经典教材全本与 73 份剑桥 DAMTP、加州理工、ETH Zürich、UC Berkeley 与 MIT 高阶研究生讲义及深度习题/详答（全部支持站内 PDF.js 高清翻页、精确起止页精读提示与全文检索）、2022–2026 全部 5 套半决赛与 11 套清华总决赛 LaTeX 精排原卷。",
-  "heroUsageTip": "本页集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 160 份可在线阅读资料；按 Ctrl/⌘ K 可秒搜全部 3,153 条教材、名校深水讲义与真题正文。",
+  "heroLead": "严格对照官方《Syllabus on Mathematical Physics》6 大模块，全本上线 175 份权威教材、15 部博士与研究级前沿专著、剑桥/MIT/Caltech/ETH/伯克利高阶研究生讲义与官方习题卷，以及 2022–2026 全部 16 套真题与 7 套博士资格考超纲卷。",
+  "heroDetails": "汇集 175 份官方真题、经典教材与博士研究专著，总计 326.76 MB：包含 David Tong Part III 规范场论、统计场论、量子霍尔与弦论、Witten 光线奇点与场论纠缠、Ginsparg 与 Qualls 共形场论、Simmons-Duffin 共形自举、Bilal 反常、Townsend 与 Hartman 黑洞量子引力、Teschl 量子谱论与 McGreevy 广义对称性等 15 部研究级专著，以及 29 套精排试卷共 176 题和 1,485 道名著课后习题。",
+  "heroUsageTip": "页面集成 7 张纯矢量思维导图、6 模块官方考纲蓝图、KaTeX 公式速查表与 175 份站内阅读资料；按 Ctrl/⌘ K 可检索全部 3,584 条经典教材、博士研究专著与真题正文。",
   "printHeaderTitle": "丘成桐大学生数学竞赛 · 数学物理 6 大模块核心公式速查纸（A4 双栏打印版）",
   "printHeaderSub": "Classical Mechanics · Electrodynamics · Stat Phys · QM · General Relativity · QFT · 丘赛数学物理工作台",
-  "kpiQuizVal": "122",
-  "kpiQuizLabel": "题库总题（60 自动判分）",
+  "kpiQuizVal": "176",
+  "kpiQuizLabel": "题库总题 · 90 自动判分",
   "moduleBadges": {
     "knowledge": "18 卡 · 6 模块",
-    "problems": "12 道真题精讲",
-    "mockbank": "22 卷 · 122 题",
-    "reader": "3,153 单元"
+    "problems": "18 道精讲 · 含 6 博士旗舰",
+    "mockbank": "29 卷 · 176 题",
+    "reader": "3,584 单元"
   },
   "moduleDescs": {
     "knowledge": "官方 6 模块双语考纲提炼、David Tong / Carroll 页码锚点与旁批注",
-    "problems": "2022–2026 半决赛与总决赛经典大题分步推导 + 英文口试答辩模板",
-    "mockbank": "2022–2026 全部 16 套真题 + 9 部名著/名校深水习题共 1,485 题",
-    "reader": "秒搜真题、Feynman 全 3 卷、剑桥 Tong+Reall、Caltech/ETH/伯克利/MIT 深水讲义"
+    "problems": "2022–2026 真题大题 12 道与博士资格考研究前沿旗舰精讲 6 道，配分步推导与英文口试模板",
+    "mockbank": "2022–2026 全 16 套真题、7 套博士研究超纲卷共 54 题，另含 9 部名著习题 1,485 题",
+    "reader": "检索真题、Feynman 全 3 卷、剑桥 Tong 全套、15 部博士研究专著与名校深水讲义"
   },
   "navTooltips": {
-    "framework": "7 张矢量导图、6 模块蓝图与 160 份顶尖高校教材/讲义/真题资料中心",
+    "framework": "7 张矢量导图、6 模块蓝图与 175 份教材、博士专著、名校讲义和真题资料中心",
     "knowledge": "18 张 6 大模块中英考纲精读卡与批注打卡",
-    "problems": "12 道 2022–2026 丘赛代表性真题与口试精讲",
-    "mockbank": "22 套卷共 122 题 + 9 部经典教材与剑桥/ETH/MIT 习题共 1,485 题",
-    "reader": "跨 3,153 条专业教材、剑桥/MIT/Caltech/ETH/伯克利深水讲义与真题全文检索"
+    "problems": "18 道 2022–2026 真题与博士研究前沿旗舰大题精讲",
+    "mockbank": "29 套卷共 176 题，含 54 道博士研究级超纲题，另含 1,485 道名著习题",
+    "reader": "跨 3,584 条专业教材、15 部博士研究专著、名校讲义与真题全文检索"
   },
-  "problemsPageSub": "精选 2022–2026 丘赛数学物理半决赛与清华总决赛代表性题目共 12 道（每模块 2 道），含双语审题触发器、KaTeX 严谨推导与 30 分钟英文口试答辩要点。",
-  "readerPageSub": "跨核心经典教材与名校深度讲义正文（1175 节）、剑桥 Tong 全 7 册 + MIT 8.333 讲义（1589 页）、官方真题与剑桥/MIT/ETH 高难度习题卷（389 页）智能检索。",
-  "readerUsageTip": "支持中英双语物理术语与常见缩写互搜（qft→量子场论/feynman、gr→广义相对论/killing/schwarzschild、ssb→goldstone/symmetry breaking、bec→bose-einstein、ising→伊辛）；按 Ctrl/⌘ K 全局直达。",
+  "problemsPageSub": "精选 18 道代表性大题，含 2022–2026 丘赛数学物理半决赛与清华总决赛真题 12 道，以及对标博士资格考与研究前沿的旗舰精讲 6 道，每模块各 3 道，配双语审题、KaTeX 推导、博士专著页码与 30 分钟英文口试要点。",
+  "readerPageSub": "跨经典教材与名校深度讲义正文 1,175 节、剑桥 Tong 与 MIT 8.333 讲义 1,589 页、官方真题、名校习题卷与 15 部博士研究专著 820 页全文检索。",
+  "readerUsageTip": "支持中英双语物理术语与常见缩写互搜：qft 对应量子场论与 feynman，gr 对应广义相对论与 killing，cft 对应共形场论与 virasoro，ssb 对应对称性破缺与 goldstone，bkt 对应涡旋相变；按 Ctrl/⌘ K 全局直达。",
   "problemSearchPlaceholder": "搜真题（Born-Infeld、Killing、时间反演、O(N)、霍金辐射、滑移单摆）…",
   "readerSearchPlaceholder": "输入中英文物理概念或高校讲义（如 Killing vector、Black Holes、Time Reversal、Golwala、Beisert、2026）…",
-  "paletteCorpusHint": "跨 3,153 条提取正文（经典教材 · 剑桥 Reall/Tong · Caltech Golwala · ETH Beisert · 伯克利 Littlejohn · MIT 8.333/8.334/8.07/8.06/8.962）",
+  "paletteCorpusHint": "跨 3,584 条提取正文 · 经典教材 · 15 部博士研究专著 · 剑桥 Tong/Reall · Caltech · ETH · 伯克利 · MIT",
   "readerTabLabels": {
     "textbook": "经典教材与名校深度讲义正文",
     "ppt": "剑桥 Tong 全7册 + MIT 8.333",
     "notesPdf": "官方真题与剑桥/MIT/ETH 习题卷"
   },
-  "materialsSub": "本地全部 160 份核心教材、全球顶尖高校深度研究生讲义与官方习题卷（Landau/Goldstein/Arnold/Griffiths/Feynman 全3卷/剑桥 Tong+Reall/Caltech Golwala/ETH Beisert/伯克利 Littlejohn/MIT 8.333+8.334+8.07+8.06+8.962）与 2022–2026 全 16 套真题均支持站内翻页与下载。",
+  "materialsSub": "收录 175 份资料共 326.76 MB，含 15 部博士与研究级前沿专著、Landau/Goldstein/Arnold/Griffiths/Feynman 全 3 卷经典教材、剑桥/MIT/Caltech/ETH/伯克利研究生讲义与习题卷，以及 2022–2026 全 16 套真题，均支持站内翻页与下载。",
   "cheatSheetTitle": "丘赛数学物理 6 大模块核心公式与大纲教材对照表",
   "cheatSheetSub": "汇总官方 9 本指定书目与站内合法开源替代、核心方程与高频考题（支持 A4 双栏打印）。",
   "mindMaps": [
@@ -164,29 +164,29 @@ const RAW = {
       "paperId": 1,
       "badge": "2026 最新",
       "tone": "accent",
-      "title": "2026（第17届）半决赛笔试原卷",
-      "meta": "6 题全英文 · 滑移单摆 / 线圈磁场等"
+      "title": "2026 第 17 届半决赛笔试原卷",
+      "meta": "6 题全英文 · 滑移单摆 / 线圈磁场 / 场论推导"
     },
     {
       "paperId": 5,
       "badge": "含官方解答",
       "tone": "success",
-      "title": "2022（第13届）半决赛 + 官方 8 页解答",
+      "title": "2022 第 13 届半决赛 + 官方 8 页解答",
       "meta": "含时间反演 / Killing 矢量官方标准证法"
     },
     {
-      "paperId": 6,
-      "badge": "清华总决赛",
-      "tone": "accent",
-      "title": "2025 总决赛 · 个人单项（Individual）",
-      "meta": "Born-Infeld / 长程 Ising / d维 Maxwell"
+      "paperId": 23,
+      "badge": "博士研究超纲",
+      "tone": "warning",
+      "title": "博士资格考与研究前沿超纲卷 I",
+      "meta": "6 题多问深度推导 · 辛几何 / 拓扑规范场 / 孤子瞬子"
     },
     {
-      "paperId": 22,
-      "badge": "自动判分",
+      "paperId": 27,
+      "badge": "超纲自动判分",
       "tone": "success",
-      "title": "模块6 量子场论概念公式速测",
-      "meta": "10 题即时判分 · Goldstone/Dirac/Wick"
+      "title": "博士资格考超纲客观精测 I",
+      "meta": "10 题即时判分 · 分析力学 / 拓扑电磁 / 严格量子谱"
     }
   ],
   "quickResources": [
@@ -336,7 +336,7 @@ const RAW = {
           "量子场论",
           "$[A_i,\\Pi^j]=i\\delta_{ij}^\\perp,\\; \\tilde D_F(p)=\\frac{i}{p^2-m^2+i\\epsilon}$",
           "$[\\phi]=\\frac{d-2}{2},\\; [\\lambda]=4-d,\\; N_{\\text{GB}}=\\dim(G/H)$",
-          "库仑规范必投影 $\\delta^\\perp$；费米闭环乘 $(-1)$"
+          "库仑规范必投影 $\\delta^\\perp$；费米子闭合圈乘 $(-1)$"
         ]
       ]
     }
@@ -359,7 +359,13 @@ const RAW = {
     "Feynman",
     "Goldstone",
     "Path Integral",
-    "2026"
+    "2026",
+    "Witten",
+    "Chern-Simons",
+    "CFT",
+    "Anomaly",
+    "BKT",
+    "Soliton"
   ],
   "synonymMap": {
     "qft": [
@@ -488,9 +494,11 @@ const RAW = {
     ]
   },
   "paperGroupOrder": [
-    "半决赛笔试原卷（2022–2026）",
-    "清华总决赛面试原卷（Individual / Overall / Team）",
-    "6 大模块概念公式速测（自动判分）"
+    "半决赛笔试原卷 · 2022–2026",
+    "清华总决赛面试原卷 · Individual / Overall / Team",
+    "博士资格考与研究前沿超纲卷",
+    "博士资格考超纲客观精测 · 自动判分",
+    "6 大模块概念公式速测 · 自动判分"
   ],
   "staticPaperShortcuts": [
     {
@@ -540,6 +548,34 @@ const RAW = {
     {
       "id": 12,
       "title": "2023 总决赛 · 数学物理个人全能赛（Overall）"
+    },
+    {
+      "id": 23,
+      "title": "博士资格考与研究前沿超纲卷 I · 辛几何、拓扑规范场与孤子瞬子"
+    },
+    {
+      "id": 24,
+      "title": "博士资格考与研究前沿超纲卷 II · 统计场论、Wilson 重整化群与量子霍尔拓扑"
+    },
+    {
+      "id": 25,
+      "title": "博士资格考与研究前沿超纲卷 III · 广义相对论奇点、Kerr 超辐射与量子引力"
+    },
+    {
+      "id": 26,
+      "title": "博士资格考与研究前沿超纲卷 IV · 规范量子化、手征反常与二维共形场论"
+    },
+    {
+      "id": 27,
+      "title": "博士资格考超纲客观精测 I · 分析力学、拓扑电磁与严格量子谱"
+    },
+    {
+      "id": 28,
+      "title": "博士资格考超纲客观精测 II · 统计场论、临界现象与黑洞几何"
+    },
+    {
+      "id": 29,
+      "title": "博士资格考超纲客观精测 III · 非阿贝尔规范、反常、孤子与二维 CFT"
     }
   ],
   "pptPdfMap": {
@@ -792,8 +828,7 @@ const RAW = {
       "pdfUrl": "materials/textbooks/feynman-lectures-vol3.pdf",
       "totalSlides": 688,
       "displayName": "Feynman Lectures on Physics, Vol. III"
-    }
-,
+    },
     "caltech-golwala-ph106ab-cm.pdf": {
       "pdfUrl": "materials/uni-deep/caltech-golwala-ph106ab-cm.pdf",
       "totalSlides": 396,
@@ -1177,12 +1212,18 @@ export const SITE_CONFIG: SiteConfig = {
     status: RAW.examSchedule.status as 'projected' | 'official',
   },
   classifyPaperGroup(p: MockPaper) {
+    if (p.title.includes('超纲客观精测')) {
+      return '博士资格考超纲客观精测 · 自动判分';
+    }
+    if (p.title.includes('博士资格考与研究前沿') || p.title.includes('研究前沿超纲')) {
+      return '博士资格考与研究前沿超纲卷';
+    }
     if (p.title.includes('专项速测') || p.title.includes('自动判分')) {
-      return '6 大模块概念公式速测（自动判分）';
+      return '6 大模块概念公式速测 · 自动判分';
     }
     if (p.title.includes('总决赛')) {
-      return '清华总决赛面试原卷（Individual / Overall / Team）';
+      return '清华总决赛面试原卷 · Individual / Overall / Team';
     }
-    return '半决赛笔试原卷（2022–2026）';
+    return '半决赛笔试原卷 · 2022–2026';
   },
 };

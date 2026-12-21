@@ -113,7 +113,8 @@
       ],
       "linkedProblems": [
         "yau-w-26-1",
-        "yau-w-25-1"
+        "yau-w-25-1",
+        "yau-phd-ch1"
       ],
       "diagramType": "yau-kepler"
     },
@@ -215,7 +216,8 @@
       ],
       "linkedProblems": [
         "yau-w-25-bi",
-        "yau-w-26-2"
+        "yau-w-26-2",
+        "yau-phd-ch2"
       ],
       "diagramType": "yau-images"
     },
@@ -317,7 +319,8 @@
       ],
       "linkedProblems": [
         "yau-w-23-4",
-        "yau-w-25-bh"
+        "yau-w-25-bh",
+        "yau-phd-ch3"
       ],
       "diagramType": "yau-partition"
     },
@@ -419,7 +422,8 @@
       ],
       "linkedProblems": [
         "yau-w-22-1",
-        "yau-w-23-2"
+        "yau-w-23-2",
+        "yau-phd-ch4"
       ],
       "diagramType": "yau-wavepacket"
     },
@@ -521,7 +525,8 @@
       ],
       "linkedProblems": [
         "yau-w-22-3",
-        "yau-w-24-hr"
+        "yau-w-24-hr",
+        "yau-phd-ch5"
       ],
       "diagramType": "yau-killing"
     },
@@ -623,7 +628,8 @@
       ],
       "linkedProblems": [
         "yau-w-25-on",
-        "yau-w-25-mx"
+        "yau-w-25-mx",
+        "yau-phd-ch6"
       ],
       "diagramType": "yau-feynman"
     },
@@ -1982,6 +1988,657 @@
           "docFile": "tong-electromagnetism.pdf",
           "pageNum": 103,
           "totalPages": 236
+        }
+      ],
+      "diagramType": "yau-feynman"
+    },
+    {
+      "id": "yau-phd-ch1",
+      "chapterId": "ch1",
+      "sourceBadge": "博士资格考 · CH1 旗舰精讲",
+      "type": "comprehensive",
+      "typeLabel": "分析力学·辛几何与 Hannay 几何相",
+      "pptRef": "tong-classical-dynamics.pdf",
+      "title": "博士资格考旗舰题：Liouville-Arnold 环面可积性、作用量绝热不变量与 Hannay 几何角",
+      "stem": "设 $2n$ 维辛流形 $(M^{2n}, \\omega)$ 上的哈密顿系统存在 $n$ 个对合独立首次积分 $\\{F_i, F_j\\} = 0$，且等值面 $M_f$ 紧致连通；当外参数 $\\mathbf{R}(t)$ 沿闭合回路 $C$ 缓慢演化一周时，试完成：(1) 证明 $M_f \\cong \\mathbb{T}^n$ 并建立作用量变量 $I_k = \\frac{1}{2\\pi}\\oint_{\\gamma_k} p_i\\,\\mathrm{d}q^i$ 的同调不变性；(2) 用含参正则生成函数证明 $\\langle\\dot{I}_k\\rangle_{\\mathbb{T}^n} = 0$；(3) 导出 Hannay 几何角曲率面积分并求解广义谐振子 $H = \\frac{1}{2}(Xp^2 + 2Yqp + Zq^2)$ 的精确 Hannay 角及半经典 Berry 对应。",
+      "triggers": [
+        {
+          "stemClause": "n 个对合独立首次积分 {F_i, F_j} = 0 且等值面 M_f 紧致连通",
+          "knowledgePoint": "拉格朗日子流形与 Liouville-Arnold 环面定理",
+          "why": "由 $\\omega(X_{F_i}, X_{F_j}) = \\{F_i, F_j\\} = 0$ 得出 $\\omega|_{M_f} = 0$，可交换流将紧致连通 $M_f$ 实现为商环面 $\\mathbb{R}^n/\\Gamma \\cong \\mathbb{T}^n$。",
+          "locator": {
+            "corpusId": "tb-core-03",
+            "sourceKind": "word_textbook",
+            "docFile": "goldstein-classical-mechanics.pdf",
+            "paraIndex": 3,
+            "chapter": "H. Goldstein, Classical Mechanics",
+            "section": "Ch. 9–10 · Canonical Transformations & Hamilton-Jacobi",
+            "subHeading": "Poisson Brackets & HJ",
+            "page": "P388/665",
+            "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. "
+          }
+        },
+        {
+          "stemClause": "外参数 R(t) 沿闭合回路 C 缓慢演化一周",
+          "knowledgePoint": "含参正则变换与环面平均分离 Hannay 几何相",
+          "why": "生成函数显含时间产生附加项 $\\dot{\\mathbf{R}}\\cdot\\mathbf{G}(\\theta, I; \\mathbf{R})$，对快角平均立即消去作用量漂移并分离出 Hannay 联络 $1$-形式。",
+          "locator": {
+            "corpusId": "tb-core-03",
+            "sourceKind": "word_textbook",
+            "docFile": "goldstein-classical-mechanics.pdf",
+            "paraIndex": 3,
+            "chapter": "H. Goldstein, Classical Mechanics",
+            "section": "Ch. 9–10 · Canonical Transformations & Hamilton-Jacobi",
+            "subHeading": "Poisson Brackets & HJ",
+            "page": "P388/665",
+            "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "辛几何与同调不变性",
+          "title": "Step 1 · 证明 $M_f$ 为拉格朗日环面 $\\mathbb{T}^n$ 与作用量 $I_k$ 拓扑不变",
+          "citations": [],
+          "teacherWalkthrough": "每个首次积分生成哈密顿矢量场 $\\iota_{X_{F_i}}\\omega = -\\mathrm{d}F_i$。因 $\\{F_i, F_j\\} = 0$，一方面 $\\omega|_{T M_f} \\equiv 0$（拉格朗日流形），另一方面 $[X_{F_i}, X_{F_j}] = -X_{\\{F_i, F_j\\}} = 0$，生成可交换的 $\\mathbb{R}^n$ 传递群作用。紧致连通性强制稳定子群 $\\Gamma$ 为满秩离散格 $\\mathbb{Z}^n$，故 $M_f \\cong \\mathbb{T}^n$。沿同调基底 $\\gamma_k \\in H_1(\\mathbb{T}^n, \\mathbb{Z})$ 定义 $I_k = \\frac{1}{2\\pi}\\oint_{\\gamma_k} p_i\\,\\mathrm{d}q^i$；若 $\\gamma_k' - \\gamma_k = \\partial\\Sigma \\subset M_f$，由 Stokes 定理得 $\\Delta I_k = \\frac{1}{2\\pi}\\iint_\\Sigma \\omega|_{M_f} = 0$，证毕同调不变性。",
+          "marginNote": "紧致连通 + $n$ 个对合首次积分直接锁定环面 $\\mathbb{T}^n$；拉格朗日条件 $\\omega|_{M_f} = 0$ 是 $I_k$ 与路径细节无关的几何根基。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "含时正则生成函数",
+          "title": "Step 2 · 构造含参新哈密顿量 $K(\\theta, I, t)$ 并证明绝热不变量",
+          "citations": [],
+          "teacherWalkthrough": "利用瞬时第二类生成函数 $S(q, I; \\mathbf{R})$ 与单值周期函数 $\\Phi(\\theta, I; \\mathbf{R}) = S - \\sum_k I_k\\theta^k$，新哈密顿量为 $K = H(I; \\mathbf{R}) + \\dot{\\mathbf{R}}\\cdot\\mathbf{G}(\\theta, I; \\mathbf{R})$，其中 $\\mathbf{G} = \\left(\\frac{\\partial\\Phi}{\\partial\\mathbf{R}} - \\sum_i p_i\\frac{\\partial q^i}{\\partial\\mathbf{R}}\\right)_{\\theta, I}$。由正则方程 $\\dot{I}_k = -\\dot{\\mathbf{R}}\\cdot\\frac{\\partial\\mathbf{G}}{\\partial\\theta^k}$，因 $\\mathbf{G}$ 对角变量 $2\\pi$ 周期单值，对 $\\mathbb{T}^n$ 取快角平均后全导数积分为零，立得 $\\langle\\dot{I}_k\\rangle_{\\mathbb{T}^n} = 0$。",
+          "marginNote": "引入单值函数 $\\Phi = S - I\\cdot\\theta$ 消去多值跳跃，才能正确对 $\\mathbb{T}^n$ 周期平均。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Hannay 曲率与半经典对应",
+          "title": "Step 3 · 推导 Hannay 几何角、求解广义谐振子并核对 Berry 对应",
+          "citations": [],
+          "teacherWalkthrough": "对 $\\dot{\\theta}^k = \\frac{\\partial K}{\\partial I_k}$ 取快角平均并绕参数闭合回路 $C$ 积分一周，单值梯度 $\\langle\\Phi\\rangle$ 环路积分为零，仅剩几何角 $\\Delta\\theta_H^k(C) = -\\oint_C \\frac{\\partial}{\\partial I_k}\\langle p_i\\,\\mathrm{d}_{\\mathbf{R}} q^i \\rangle = -\\iint_\\Sigma \\frac{\\partial}{\\partial I_k}\\langle \\mathrm{d}_{\\mathbf{R}} p_i \\wedge \\mathrm{d}_{\\mathbf{R}} q^i \\rangle$。对广义谐振子 $H = \\frac{1}{2}(Xp^2 + 2Yqp + Zq^2)$（$XZ - Y^2 = \\Omega^2$），代入 $q = \\sqrt{\\frac{2IX}{\\Omega}}\\cos\\theta, p = -\\sqrt{\\frac{2I}{\\Omega X}}(Y\\cos\\theta + \\Omega\\sin\\theta)$ 得 Hannay 曲率 $\\mathcal{F}_H = \\frac{X\\mathrm{d}Y\\wedge\\mathrm{d}Z + Y\\mathrm{d}Z\\wedge\\mathrm{d}X + Z\\mathrm{d}X\\wedge\\mathrm{d}Y}{4\\Omega^3}$（双曲立体角之半），精确验证半经典对应 $\\Delta\\theta_H = -\\frac{\\partial\\gamma_n}{\\partial n}$。",
+          "marginNote": "牢记符号与量纲：$\\Delta\\theta_H = -\\hbar\\partial\\gamma_n/\\partial I = -\\partial\\gamma_n/\\partial n$，当交叉项 $Y \\equiv 0$ 时几何角自动归零。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "yau-phd-ch1-ab-1",
+          "sourceTag": "博士资格考 · CH1",
+          "locationLabel": "辛几何与绝热几何相",
+          "corpusId": "tb-core-03",
+          "searchPrefix": "From H. Goldstein, Classical Mechanics (Ch. ",
+          "note": "Liouville-Arnold 环面 $\\mathbb{T}^n$ 拓扑不变性、单值函数 $\\Phi = S - I\\cdot\\theta$ 消除多值性，以及半经典 Hannay-Berry 导数关系 $\\Delta\\theta_H = -\\partial\\gamma_n/\\partial n$。"
+        }
+      ],
+      "examReadyAnswer": "完整作答三段式：(1) 由对合条件 $\\{F_i, F_j\\} = 0$ 证 $\\omega|_{M_f} = 0$ 及可交换流导出 $M_f \\cong \\mathbb{T}^n$，再以 Stokes 定理证 $I_k = \\frac{1}{2\\pi}\\oint_{\\gamma_k} p\\cdot\\mathrm{d}q$ 同调不变；(2) 经含参生成函数得 $K = H(I;\\mathbf{R}) + \\dot{\\mathbf{R}}\\cdot(\\partial_{\\mathbf{R}}\\Phi - p\\partial_{\\mathbf{R}}q)$，环面周期平均立即证 $\\langle\\dot{I}_k\\rangle = 0$；(3) 分离 Hannay 曲率 $\\mathcal{F}_H^k = -\\frac{\\partial}{\\partial I_k}\\langle \\mathrm{d}_{\\mathbf{R}}p\\wedge\\mathrm{d}_{\\mathbf{R}}q\\rangle$，算出广义谐振子双曲立体角半值并与量子 Berry 相 $\\gamma_n = -(n+\\frac{1}{2})\\Delta\\theta_H$ 互验。",
+      "closingRecap": {
+        "oneSentenceCore": "对合首次积分给出拉格朗日环面 $\\mathbb{T}^n$，单值环面平均一举确立作用量绝热不变与 Hannay 几何角。",
+        "keyConditions": "必须验证等值面紧致连通，且作参数微商时改用单值周期函数 $\\Phi = S - I\\cdot\\theta$。",
+        "whyTriggered": "题目出现对合首次积分、辛 $2$-形式、参数闭合绝热演化或经典几何相位。"
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong ·《Lectures on the Quantum Hall Effect》",
+          "topic": "Ch.1.5 Berry Phase & Adiabatic Holonomy",
+          "pdfUrl": "materials/phd-monographs/tong-part3-quantum-hall-effect.pdf",
+          "docFile": "tong-part3-quantum-hall-effect.pdf",
+          "pageNum": 29,
+          "endPageNum": 40,
+          "totalPages": 235
+        },
+        {
+          "bookTitle": "Gerald Teschl · Vienna《Mathematical Methods in Quantum Mechanics》2e",
+          "topic": "Ch.5 Quantum Dynamics & Semiclassical Evolution",
+          "pdfUrl": "materials/phd-monographs/teschl-math-methods-qm.pdf",
+          "docFile": "teschl-math-methods-qm.pdf",
+          "pageNum": 135,
+          "endPageNum": 144,
+          "totalPages": 317
+        }
+      ],
+      "diagramType": "yau-poincare"
+    },
+    {
+      "id": "yau-phd-ch2",
+      "chapterId": "ch2",
+      "sourceBadge": "博士资格考 · CH2 旗舰精讲",
+      "type": "comprehensive",
+      "typeLabel": "电动力学·拓扑规范丛与陈-西蒙斯",
+      "pptRef": "tong-electromagnetism.pdf",
+      "title": "博士资格考旗舰题：狄拉克磁单极 Wu-Yang 纤维丛量子化与 $(2+1)$ 维陈-西蒙斯拓扑光子质量",
+      "stem": "围绕拓扑电动力学两大核心范式完成严格推导：(1) 在 $\\mathbb{R}^3\\setminus\\{0\\}$ 中对磁荷 $g$ 的点磁单极构造 Wu-Yang 南北两片光滑规范势 $A_N, A_S$ 与赤道 $U(1)$ 转移函数 $g_{NS}(\\phi)$，导出狄拉克量子化条件与第一陈数 $c_1 = \\frac{2eg}{\\hbar} \\in \\mathbb{Z}$；(2) 构造规范不变总角动量 $\\mathbf{J} = \\mathbf{r}\\times(\\mathbf{p} - e\\mathbf{A}) - eg\\hat{\\mathbf{r}}$，说明电磁场角动量来源及 $eg/\\hbar = 1/2$ 时的自旋统计转化；(3) 对比 $(2+1)$ 维 Maxwell-Chern-Simons 理论，导出修正高斯定律 $\\nabla\\cdot\\mathbf{E} + \\mu B = \\rho$、规范不变拓扑光子质量 $m_\\gamma = |\\mu|$ 与点源磁通绑定 $\\Phi_B = Q/\\mu$。",
+      "triggers": [
+        {
+          "stemClause": "点状磁单极总磁通 4pi g 与 Wu-Yang 双片覆盖",
+          "knowledgePoint": "$U(1)$ 主丛转移函数单值性与第一陈数",
+          "why": "由 $\\int_{S^2} F = 4\\pi g \\neq 0$ 排除全局光滑势，赤道重叠区 $A_N - A_S = 2g\\,\\mathrm{d}\\phi$ 的单值性强制 $2eg/\\hbar \\in \\mathbb{Z}$。",
+          "locator": {
+            "corpusId": "tb-core-06",
+            "sourceKind": "word_textbook",
+            "docFile": "fitzpatrick-electromagnetism.pdf",
+            "paraIndex": 6,
+            "chapter": "Fitzpatrick (UT Austin) · Classical Electromagnetism",
+            "section": "Ch. 10 · Covariant Electrodynamics & Field Tensor",
+            "subHeading": "Field Tensor F_munu",
+            "page": "P228/307",
+            "searchPrefix": "From R. Fitzpatrick, Classical Electromagnet"
+          }
+        },
+        {
+          "stemClause": "2+1 维 Chern-Simons 项 (mu/2) epsilon A dA",
+          "knowledgePoint": "拓扑规范质量与电荷-磁通绑定",
+          "why": "全散度变分保持规范不变，修正场方程通过 $\\epsilon^{\\mu\\alpha\\beta}\\partial_\\alpha {}^*F_\\beta + \\mu {}^*F^\\mu = 0$ 导出单一有质量螺旋度光子。",
+          "locator": {
+            "corpusId": "tb-core-06",
+            "sourceKind": "word_textbook",
+            "docFile": "fitzpatrick-electromagnetism.pdf",
+            "paraIndex": 6,
+            "chapter": "Fitzpatrick (UT Austin) · Classical Electromagnetism",
+            "section": "Ch. 10 · Covariant Electrodynamics & Field Tensor",
+            "subHeading": "Field Tensor F_munu",
+            "page": "P228/307",
+            "searchPrefix": "From R. Fitzpatrick, Classical Electromagnet"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Wu-Yang 主丛构造",
+          "title": "Step 1 · 构造 Wu-Yang 南北规范片并导出第一陈数 $c_1 = \\frac{2eg}{\\hbar}$",
+          "citations": [],
+          "teacherWalkthrough": "若存在全局势 $A$ 则由 Stokes 定理 $\\int_{S^2} \\mathrm{d}A = 0$ 与 $4\\pi g \\neq 0$ 矛盾。在北片 $U_N = S^2\\setminus\\{\\pi\\}$ 取 $A_N = g(1-\\cos\\theta)\\,\\mathrm{d}\\phi$、南片 $U_S = S^2\\setminus\\{0\\}$ 取 $A_S = -g(1+\\cos\\theta)\\,\\mathrm{d}\\phi$，两片均处处无弦奇点且满足 $\\mathrm{d}A_{N,S} = g\\sin\\theta\\,\\mathrm{d}\\theta\\wedge\\mathrm{d}\\phi$。赤道重叠区 $A_N - A_S = 2g\\,\\mathrm{d}\\phi$ 对应波函数相位转移 $\\psi_N = e^{i(2eg/\\hbar)\\phi}\\psi_S$；单值性要求 $\\frac{2eg}{\\hbar} = n \\in \\mathbb{Z}$，恰好等于 $U(1)$ 线丛第一陈数 $c_1 = \\frac{e}{2\\pi\\hbar}\\int_{S^2} F = n$。",
+          "marginNote": "区分规范片分片定义与单极弦视角：两者给出同一条件 $eg/\\hbar \\in \\frac{1}{2}\\mathbb{Z}$，而纤维丛表述完全消除奇异弦。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "规范不变角动量代数",
+          "title": "Step 2 · 验证总角动量 $\\mathbf{J}$ 的 $\\mathfrak{su}(2)$ 代数与半整数自旋涌现",
+          "citations": [],
+          "teacherWalkthrough": "利用 $[\\pi_i, \\pi_j] = i\\hbar e\\epsilon_{ijk}B_k$，机械角动量 $\\mathbf{r}\\times\\boldsymbol{\\pi}$ 对易子多出 $+i\\hbar\\epsilon_{ijk}eg\\hat{r}_k$。补入静电磁场坡印廷角动量积分 $\\mathbf{L}_{\\text{em}} = \\int \\mathbf{x}\\times(\\mathbf{E}\\times\\mathbf{B})\\,\\mathrm{d}^3x = -eg\\hat{\\mathbf{r}}$，构造 $\\mathbf{J} = \\mathbf{r}\\times\\boldsymbol{\\pi} - eg\\hat{\\mathbf{r}}$，精确满足 $[J_i, J_j] = i\\hbar\\epsilon_{ijk}J_k$ 与 $[J_i, H] = 0$。因 $\\mathbf{J}\\cdot\\hat{\\mathbf{r}} = -eg = -\\frac{n}{2}\\hbar$，允许量子数为 $j = |n|/2, |n|/2+1, \\dots$；当 $n=1$ 时无自旋电荷与无自旋磁单极的复合体具半整数自旋 $j_{\\min} = 1/2$ 并服从费米统计。",
+          "marginNote": "记住总角动量减号：$\\mathbf{J} = \\mathbf{r}\\times\\boldsymbol{\\pi} - eg\\hat{\\mathbf{r}}$，对应单极最低球谐简并度 $2j_{\\min}+1 = |n|+1$。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "2+1 维拓扑质量与屏蔽",
+          "title": "Step 3 · 求解 $(2+1)$ 维 Maxwell-Chern-Simons 拓扑质量与磁通绑定",
+          "citations": [],
+          "teacherWalkthrough": "变分 $\\mathcal{L} = -\\frac{1}{4}F_{\\mu\\nu}^2 + \\frac{\\mu}{2}\\epsilon^{\\mu\\nu\\rho}A_\\mu\\partial_\\nu A_\\rho - A_\\mu J^\\mu$ 得 $\\partial_\\nu F^{\\nu\\mu} + \\frac{\\mu}{2}\\epsilon^{\\mu\\nu\\rho}F_{\\nu\\rho} = J^\\mu$，其中时间分量给出修正高斯定律 $\\nabla\\cdot\\mathbf{E} + \\mu B = \\rho$。无源对偶场强 ${}^*F^\\mu = \\frac{1}{2}\\epsilon^{\\mu\\nu\\rho}F_{\\nu\\rho}$ 满足一阶方程 $\\epsilon^{\\mu\\alpha\\beta}\\partial_\\alpha {}^*F_\\beta + \\mu {}^*F^\\mu = 0$，再作用旋度立得 $(\\Box + \\mu^2){}^*F^\\mu = 0$，给出 $1$ 个规范不变的拓扑有质量单圆偏振光子（$m_\\gamma = |\\mu|, s = \\operatorname{sgn}\\mu$）。静止点源解为 $\\phi(r) = \\frac{Q}{2\\pi}K_0(|\\mu|r)$ 与 $B = \\mu\\phi$，全平面积分得精确磁通绑定 $\\Phi_B = Q/\\mu$。",
+          "marginNote": "Chern-Simons 项不增加自由度（仍为 $d-2=1$），却靠破坏 $P, T$ 赋予唯一偏振光子以规范不变质量 $|\\mu|$。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "yau-phd-ch2-ab-1",
+          "sourceTag": "博士资格考 · CH2",
+          "locationLabel": "拓扑电动力学核心链",
+          "corpusId": "tb-core-06",
+          "searchPrefix": "From R. Fitzpatrick, Classical Electromagnet",
+          "note": "Wu-Yang 第一陈数 $c_1 = 2eg/\\hbar \\in \\mathbb{Z}$、电磁场储存角动量 $-eg\\hat{\\mathbf{r}}$，以及 $(2+1)$ 维 Chern-Simons 拓扑质量 $m_\\gamma = |\\mu|$ 与磁通绑定 $\\Phi_B = Q/\\mu$。"
+        }
+      ],
+      "examReadyAnswer": "三步标准答案：(1) Wu-Yang 双片势 $A_{N,S} = g(\\pm 1 - \\cos\\theta)\\,\\mathrm{d}\\phi$ 与赤道转移函数 $e^{i(2eg/\\hbar)\\phi}$ 单值性确立 $c_1 = 2eg/\\hbar \\in \\mathbb{Z}$；(2) 总角动量 $\\mathbf{J} = \\mathbf{r}\\times\\boldsymbol{\\pi} - eg\\hat{\\mathbf{r}}$ 恢复 $\\mathfrak{su}(2)$ 代数并由 $j \\ge |eg|/\\hbar$ 导出 $n=1$ 半整数自旋；(3) $(2+1)$ 维 MCS 场方程推出 $(\\Box+\\mu^2){}^*F^\\mu = 0$（单偏振质量 $|\\mu|$）及静点源屏蔽解 $K_0(|\\mu|r)$ 与总磁通 $\\Phi_B = Q/\\mu$。",
+      "closingRecap": {
+        "oneSentenceCore": "规范场拓扑结构一方面通过纤维丛陈数锁死电荷量子化，另一方面在 $(2+1)$ 维通过 Chern-Simons 项实现规范不变质量与磁通绑定。",
+        "keyConditions": "分片势在对应极点必须严格正则无奇点；MCS 场方程推导时注意 $(2+1)$ 维 $\\epsilon$ 缩并符号。",
+        "whyTriggered": "题目涉及磁单极规范势、电荷量子化、总角动量附加项或 $(2+1)$ 维 Chern-Simons 项。"
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong · Cambridge Part III《Gauge Theory》",
+          "topic": "Ch.1.1 Magnetic Monopoles, Wu-Yang & Angular Momentum",
+          "pdfUrl": "materials/phd-monographs/tong-part3-gauge-theory.pdf",
+          "docFile": "tong-part3-gauge-theory.pdf",
+          "pageNum": 14,
+          "endPageNum": 21,
+          "totalPages": 457
+        },
+        {
+          "bookTitle": "David Tong · Cambridge Part III《Gauge Theory》",
+          "topic": "Ch.8.4–8.6 Chern-Simons Theory & Flux Attachment",
+          "pdfUrl": "materials/phd-monographs/tong-part3-gauge-theory.pdf",
+          "docFile": "tong-part3-gauge-theory.pdf",
+          "pageNum": 416,
+          "endPageNum": 434,
+          "totalPages": 457
+        }
+      ],
+      "diagramType": "yau-multipole"
+    },
+    {
+      "id": "yau-phd-ch3",
+      "chapterId": "ch3",
+      "sourceBadge": "博士资格考 · CH3 旗舰精讲",
+      "type": "comprehensive",
+      "typeLabel": "统计场论·BKT 涡旋相变与 RG 流",
+      "pptRef": "tong-statistical-physics.pdf",
+      "title": "博士资格考旗舰题：二维 XY 模型 BKT 涡旋解绑、Kosterlitz 重整化群方程与普适刚度跳变 $2/\\pi$",
+      "stem": "针对二维经典 XY 模型有效哈密顿量 $\\beta H_{\\text{eff}} = \\frac{K}{2}\\int \\mathrm{d}^2x\\,|\\nabla\\theta|^2$，系统推导：(1) 低温自旋波幂律关联 $G(r) \\sim (a/r)^{\\eta(T)}$（$\\eta = \\frac{1}{2\\pi K}$）与单涡旋自由能 $F_v = (\\pi J - 2k_B T)\\ln(L/a)$；(2) 二维中性库仑气体映射与偶极极化屏蔽导出的 Kosterlitz 一圈 RG 流方程 $\\frac{\\mathrm{d}K^{-1}}{\\mathrm{d}\\ell} = 4\\pi^3 y^2,\\; \\frac{\\mathrm{d}y}{\\mathrm{d}\\ell} = (2 - \\pi K)y$；(3) 临界点普适刚度跳变 $K_R(T_{\\text{BKT}}^-) = \\frac{2}{\\pi}$、临界反常维数 $\\eta = \\frac{1}{4}$ 以及高温侧本质奇异关联长度 $\\xi \\sim a\\exp(b/\\sqrt{T - T_{\\text{BKT}}})$。",
+      "triggers": [
+        {
+          "stemClause": "二维 XY 模型相位场与拓扑涡旋解绑",
+          "knowledgePoint": "Helmholtz 分解退耦自旋波与二维库仑气体",
+          "why": "光滑自旋波仅贡献代数准长程序而不产生相变，拓扑奇异涡旋对的介电屏蔽驱动无穷阶 BKT 相变。",
+          "locator": {
+            "corpusId": "tb-core-09",
+            "sourceKind": "word_textbook",
+            "docFile": "tong-statistical-physics.pdf",
+            "paraIndex": 9,
+            "chapter": "David Tong (Cambridge) · Statistical Physics",
+            "section": "Ch. 4 · Ising Model, Landau Theory & Peierls Argument",
+            "subHeading": "Ising & Landau Theory",
+            "page": "P144/191",
+            "searchPrefix": "From D. Tong, Statistical Physics (Ch. 4): S"
+          }
+        },
+        {
+          "stemClause": "Kosterlitz 流方程与普适跳变 2/pi",
+          "knowledgePoint": "双曲分界线首次积分 $x^2 - \\tilde{y}^2 = C$",
+          "why": "在 $(K^{-1}, y) = (\\pi/2, 0)$ 邻域线性化与二次化得到精确双曲流，直接锁定跳变值 $2/\\pi$ 与本质奇异发散 $\\xi \\sim e^{b/\\sqrt{t}}$。",
+          "locator": {
+            "corpusId": "tb-core-09",
+            "sourceKind": "word_textbook",
+            "docFile": "tong-statistical-physics.pdf",
+            "paraIndex": 9,
+            "chapter": "David Tong (Cambridge) · Statistical Physics",
+            "section": "Ch. 4 · Ising Model, Landau Theory & Peierls Argument",
+            "subHeading": "Ising & Landau Theory",
+            "page": "P144/191",
+            "searchPrefix": "From D. Tong, Statistical Physics (Ch. 4): S"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "高斯自旋波与单涡旋估算",
+          "title": "Step 1 · 算出自旋波幂律衰减 $\\eta(T) = \\frac{1}{2\\pi K}$ 与单涡旋能量-熵竞争",
+          "citations": [],
+          "teacherWalkthrough": "高斯累积量给出 $G(\\mathbf{r}) = \\exp(-\\frac{1}{2}\\langle[\\theta(\\mathbf{r}) - \\theta(\\mathbf{0})]^2\\rangle)$，二维动量积分 $\\frac{2}{K}\\int\\frac{\\mathrm{d}^2k}{(2\\pi)^2}\\frac{1-\\cos(\\mathbf{k}\\cdot\\mathbf{r})}{k^2} \\approx \\frac{1}{\\pi K}\\ln(r/a)$，立即得 $G(r) \\sim (a/r)^{\\eta(T)}$ 且 $\\eta(T) = \\frac{1}{2\\pi K}$，无自发磁化却呈准长程序。对绕数 $q = \\pm 1$ 孤立涡旋，弹性能 $\\frac{J}{2}\\int_a^L r^{-2}(2\\pi r\\,\\mathrm{d}r) = \\pi J\\ln(L/a)$ 与位置构型熵 $k_B\\ln(L/a)^2 = 2 k_B\\ln(L/a)$ 同为对数标度，自由能 $F_v = E_c + (\\pi J - 2k_B T)\\ln(L/a)$ 在 $k_B T \\approx \\frac{\\pi}{2}J$ 处翻号触发涡旋解绑。",
+          "marginNote": "二维中弹性能与熵同按 $\\ln(L/a)$ 增长，这是 BKT 相变独有的维度巧合。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "偶极屏蔽与动量壳重整化",
+          "title": "Step 2 · 映射到二维库仑气体并推导 Kosterlitz 一圈 RG 方程",
+          "citations": [],
+          "teacherWalkthrough": "将 $\\nabla\\theta = \\nabla\\theta_{\\text{sw}} + \\mathbf{u}$ 分解后两项严格正交退耦，中性涡旋集化为二维库仑气体 $\\beta H_{\\text{CG}} = -2\\pi K\\sum_{\\alpha<\\beta}q_\\alpha q_\\beta\\ln(|\\mathbf{x}_\\alpha - \\mathbf{x}_\\beta|/a) + \\beta E_c\\sum q_\\alpha^2$。低逸度 $y = e^{-\\beta E_c} \\ll 1$ 下计算短程偶极对极化屏蔽得 $K_{\\text{eff}}^{-1} = K^{-1} + 4\\pi^3 y^2\\int_a^\\infty \\frac{\\mathrm{d}r}{a}(r/a)^{3 - 2\\pi K}$。将截断 $a \\mapsto a e^{\\mathrm{d}\\ell}$ 粗粒化并把薄壳极化吸收进 $K(\\ell)$、把下限重标吸收进 $y(\\ell)$，即得 $\\frac{\\mathrm{d}K^{-1}}{\\mathrm{d}\\ell} = 4\\pi^3 y^2$ 与 $\\frac{\\mathrm{d}y}{\\mathrm{d}\\ell} = (2 - \\pi K)y$。",
+          "marginNote": "可用 Sine-Gordon 对偶交叉校验：顶点算符 $\\cos(2\\pi\\varphi)$ 的标度维数 $\\Delta = \\pi K$ 一步给出 $y$ 的流指数 $2 - \\pi K$。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "分界线首次积分与本质奇异性",
+          "title": "Step 3 · 导出 Nelson-Kosterlitz 跳变 $2/\\pi$、$\\eta = 1/4$ 与 $\\xi \\sim e^{b/\\sqrt{t}}$",
+          "citations": [],
+          "teacherWalkthrough": "引入小量 $x = \\frac{2}{\\pi K} - 1$ 与 $\\tilde{y} = 2\\pi y$，RG 流化为 $\\frac{\\mathrm{d}x}{\\mathrm{d}\\ell} = 2\\tilde{y}^2$、$\\frac{\\mathrm{d}\\tilde{y}}{\\mathrm{d}\\ell} = 2x\\tilde{y}$，拥有精确首次积分 $x^2 - \\tilde{y}^2 = C$。沿入流分界线 $\\tilde{y} = -x$（$x < 0$），低温临界极限 $T \\to T_{\\text{BKT}}^-$ 的所有轨迹终结于 $(x=0, \\tilde{y}=0)$，从而普适锁定 $K_R(T_{\\text{BKT}}^-) = \\frac{2}{\\pi}$ 与 $\\eta(T_{\\text{BKT}}) = \\frac{1}{2\\pi K_R} = \\frac{1}{4}$。在高温侧 $C = -A^2 \\propto -(T - T_{\\text{BKT}}) < 0$，积分 $\\ell^* = \\int \\frac{\\mathrm{d}x}{2(x^2 + A^2)} \\approx \\frac{\\pi}{2A}$ 立即给出本质奇异关联长度 $\\xi(T) \\sim a e^{\\ell^*} = a\\exp(b/\\sqrt{T - T_{\\text{BKT}}})$。",
+          "marginNote": "三个核心数字务必倒背如流：$K_R(T_{\\text{BKT}}^-) = 2/\\pi$、$\\eta_c = 1/4$、$\\xi \\sim \\exp(b/\\sqrt{t})$。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "yau-phd-ch3-ab-1",
+          "sourceTag": "博士资格考 · CH3",
+          "locationLabel": "BKT 拓扑相变全流程",
+          "corpusId": "tb-core-09",
+          "searchPrefix": "From D. Tong, Statistical Physics (Ch. 4): S",
+          "note": "二维 XY 模型的自旋波-涡旋退耦、Kosterlitz RG 双曲首次积分 $x^2 - \\tilde{y}^2 = C$，以及普适刚度跳变 $2/\\pi$ 与本质奇异关联长度。"
+        }
+      ],
+      "examReadyAnswer": "三段满分框架：(1) 高斯自旋波得代数准长程序 $\\eta(T) = (2\\pi K)^{-1}$，单涡旋能量-熵竞争得 $F_v = (\\pi J - 2k_B T)\\ln(L/a)$；(2) 二维库仑气体偶极屏蔽粗粒化导出 $\\frac{\\mathrm{d}K^{-1}}{\\mathrm{d}\\ell} = 4\\pi^3 y^2, \\frac{\\mathrm{d}y}{\\mathrm{d}\\ell} = (2 - \\pi K)y$；(3) 局部变量 $x = \\frac{2}{\\pi K} - 1, \\tilde{y} = 2\\pi y$ 给出首次积分 $x^2 - \\tilde{y}^2 = C$，确立普适跳变 $K_R(T_{\\text{BKT}}^-) = 2/\\pi$、$\\eta_c = 1/4$ 与高温本质奇异发散 $\\xi \\sim a\\exp(b/\\sqrt{T - T_{\\text{BKT}}})$。",
+      "closingRecap": {
+        "oneSentenceCore": "BKT 相变不伴随局域序参量自发破缺，而是由二维涡旋偶极对解绑经由 Kosterlitz 双曲 RG 流触发普适刚度跳变 $2/\\pi$。",
+        "keyConditions": "必须说明裸刚度 $K$ 与重整化刚度 $K_R$ 的区别：普适等于 $2/\\pi$ 的是重整化长波刚度 $K_R(T_{\\text{BKT}}^-)$。",
+        "whyTriggered": "题目出现二维 XY 模型、超流薄膜、涡旋解绑、准长程序或本质奇异关联长度。"
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong · Cambridge Part III《Statistical Field Theory》",
+          "topic": "Ch.4.4 The Kosterlitz-Thouless Transition & RG Flows",
+          "pdfUrl": "materials/phd-monographs/tong-part3-statistical-field-theory.pdf",
+          "docFile": "tong-part3-statistical-field-theory.pdf",
+          "pageNum": 130,
+          "endPageNum": 144,
+          "totalPages": 144
+        },
+        {
+          "bookTitle": "David Tong ·《Lectures on the Quantum Hall Effect》",
+          "topic": "Ch.5.3.1 XY-Model & Particle-Vortex Duality",
+          "pdfUrl": "materials/phd-monographs/tong-part3-quantum-hall-effect.pdf",
+          "docFile": "tong-part3-quantum-hall-effect.pdf",
+          "pageNum": 170,
+          "endPageNum": 174,
+          "totalPages": 235
+        }
+      ],
+      "diagramType": "yau-rgflow"
+    },
+    {
+      "id": "yau-phd-ch4",
+      "chapterId": "ch4",
+      "sourceBadge": "博士资格考 · CH4 旗舰精讲",
+      "type": "comprehensive",
+      "typeLabel": "量子力学·量子霍尔拓扑与 Laughlin 态",
+      "pptRef": "tong-topics-qm.pdf",
+      "title": "博士资格考旗舰题：朗道能级、TKNN 第一陈数与 Laughlin $\\nu = 1/m$ 分数量子霍尔等离子体类比",
+      "stem": "在垂直强匀强磁场 $\\mathbf{B} = B\\hat{\\mathbf{z}}$ 下的二维电子气中，按由浅入深逻辑完成：(1) 对称规范双升降算符构造最低朗道能级全纯波函数 $\\psi_m(z) \\propto z^m e^{-|z|^2/(4\\ell_B^2)}$ 与单位面积简并度 $\\frac{eB}{h}$；(2) 由线性响应 Kubo 公式与磁布洛赫态 Hellmann-Feynman 恒等式导出 TKNN 拓扑霍尔电导 $\\sigma_{xy} = -\\frac{e^2}{h}\\sum_\\alpha C_1^{(\\alpha)}$；(3) 将 $\\nu = 1/m$ Laughlin 多体波函数 $|\\Psi_m|^2$ 精确映射为二维单组分库仑等离子体，导出填充因子 $\\nu = 1/m$、准空穴分数电荷 $e^* = +e/m$ 与任意子交换统计角 $\\theta = \\pi/m$。",
+      "triggers": [
+        {
+          "stemClause": "对称规范最低朗道能级全纯波函数与简并度",
+          "knowledgePoint": "回旋算符 $a$ 与导心算符 $b$ 对易退耦",
+          "why": "$[a, b] = [a, b^\\dagger] = 0$ 使 $a\\psi = 0$ 唯一锁定全纯乘高斯包络 $f(z)e^{-|z|^2/(4\\ell_B^2)}$，最概然半径 $r_m = \\sqrt{2m}\\ell_B$ 直接给出磁通简并度。",
+          "locator": {
+            "corpusId": "tb-core-11",
+            "sourceKind": "word_textbook",
+            "docFile": "binney-skinner-oxford-qm.pdf",
+            "paraIndex": 11,
+            "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+            "section": "Ch. 7 & Ch. 10 · 2D Harmonic Oscillator, Landau Levels & Berry Phase",
+            "subHeading": "Landau Levels & Berry Phase",
+            "page": "P186/310",
+            "searchPrefix": "From Binney & Skinner, Quantum Mechanics & T"
+          }
+        },
+        {
+          "stemClause": "Laughlin 多体波函数、等离子体类比与分数任意子",
+          "knowledgePoint": "$|\\Psi_m|^2 = e^{-(2/m)U_{\\text{plasma}}}$ 局部电中性屏蔽",
+          "why": "等离子体自由粒子带荷 $q_{\\text{pl}} = m$ 屏蔽均匀背景与 $q_{\\text{imp}} = +1$ 杂质，一步锁死宏观填充 $1/m$ 与准空穴分数电荷 $+e/m$。",
+          "locator": {
+            "corpusId": "tb-core-11",
+            "sourceKind": "word_textbook",
+            "docFile": "binney-skinner-oxford-qm.pdf",
+            "paraIndex": 11,
+            "chapter": "Binney & Skinner (Oxford) · Quantum Mechanics",
+            "section": "Ch. 7 & Ch. 10 · 2D Harmonic Oscillator, Landau Levels & Berry Phase",
+            "subHeading": "Landau Levels & Berry Phase",
+            "page": "P186/310",
+            "searchPrefix": "From Binney & Skinner, Quantum Mechanics & T"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "双玻色算符与 LLL 基底",
+          "title": "Step 1 · 对称规范构造回旋/导心升降算符与 LLL 全纯波函数",
+          "citations": [],
+          "teacherWalkthrough": "对电子电荷 $-e$ 与机械动量 $[\\pi_x, \\pi_y] = -i\\hbar^2/\\ell_B^2$，构造回旋算符 $a = \\frac{\\ell_B}{\\sqrt{2}\\hbar}(\\pi_x - i\\pi_y)$ 与导心坐标 $X = x - \\frac{\\ell_B^2}{\\hbar}\\pi_y, Y = y + \\frac{\\ell_B^2}{\\hbar}\\pi_x$ 组成的导心算符 $b = \\frac{1}{\\sqrt{2}\\ell_B}(X + iY)$。对称规范下 $a\\psi = 0$ 化为 $(\\bar{\\partial} + \\frac{z}{4\\ell_B^2})\\psi = 0$，得基底 $\\psi_m \\propto z^m e^{-|z|^2/(4\\ell_B^2)}$（角动量 $m\\hbar$，最概然半径 $r_m = \\sqrt{2m}\\,\\ell_B$）。半径 $R$ 圆盘容纳 $m_{\\max} \\approx R^2/(2\\ell_B^2)$ 个态，单位面积简并度严格等于 $n_{\\text{LLL}} = \\frac{1}{2\\pi\\ell_B^2} = \\frac{eB}{h}$。",
+          "marginNote": "对称规范把 LLL 归结为解析函数空间（Bargmann 空间），直接为多体 Laughlin 多项式搭台。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Kubo 公式到第一陈数",
+          "title": "Step 2 · 从 Kubo 公式与 Hellmann-Feynman 恒等式导出 TKNN 陈数",
+          "citations": [],
+          "teacherWalkthrough": "把布洛赫电流算符 $J_i(\\mathbf{k}) = -\\frac{e}{\\hbar}\\partial_{k_i} H(\\mathbf{k})$ 代入零温直流霍尔电导 Kubo 公式 $\\sigma_{xy} = \\frac{i\\hbar}{A}\\sum_{E_m<E_F<E_n}\\frac{J_{x,mn}J_{y,nm} - (x\\leftrightarrow y)}{(E_n - E_m)^2}$。利用 Hellmann-Feynman 恒等式 $\\langle u_\\alpha | \\partial_{k_i} H | u_\\beta \\rangle = (E_\\beta - E_\\alpha)\\langle u_\\alpha | \\partial_{k_i} u_\\beta \\rangle$，能量分母 $(E_\\beta - E_\\alpha)^2$ 精确消去！由完备性收束即得 $\\sigma_{xy} = -\\frac{e^2}{h}\\sum_{\\alpha\\in\\text{occ}}\\frac{1}{2\\pi}\\int_{T^2_{\\text{MBZ}}} \\mathcal{F}_{xy}^{(\\alpha)}(\\mathbf{k})\\,\\mathrm{d}^2k = -\\frac{e^2}{h}\\sum_\\alpha C_1^{(\\alpha)}$。闭合环面 $T^2$ 上 $U(1)$ 线丛转移函数单值性强制 $C_1^{(\\alpha)} \\in \\mathbb{Z}$。",
+          "marginNote": "能量分母被 Hellmann-Feynman 恒等式精准消掉，这是霍尔平台对能带色散细节与弱无序完全免疫的数学核心。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "二维库仑等离子体映射",
+          "title": "Step 3 · Laughlin $\\nu = 1/m$ 等离子体电中性与任意子分数荷/统计",
+          "citations": [],
+          "teacherWalkthrough": "对奇数 $m$ 的反对称 LLL 波函数 $\\Psi_m = \\prod_{i<j}(z_i - z_j)^m \\exp(-\\sum_k |z_k|^2/(4\\ell_B^2))$，令 $|\\Psi_m|^2 = e^{-(2/m)U_{\\text{plasma}}}$，读出二维库仑势 $U_{\\text{plasma}} = -m^2\\sum_{i<j}\\ln|z_i-z_j| + \\frac{m}{4\\ell_B^2}\\sum_i |z_i|^2$。有效粒子带电荷 $q_{\\text{pl}} = m$，均匀负背景密度由 $\\nabla^2(\\frac{m}{4\\ell_B^2}|z|^2) = 2\\pi m\\rho_{\\text{bg}}$ 定出 $\\rho_{\\text{bg}} = \\frac{1}{2\\pi\\ell_B^2}$。宏观电中性 $m n_e = \\rho_{\\text{bg}}$ 立锁 $\\nu = 1/m$。准空穴因子 $\\prod_i (z_i - \\eta)$ 等价于插入 $q_{\\text{imp}} = +1$ 杂质，周围粒子排开 $\\Delta N = -1/m$ 个电子，净聚电荷 $e^* = +e/m$；双准空穴绝热交换半周的 Berry 相位给出任意子统计角 $\\theta_{\\text{ex}} = \\pi/m$。",
+          "marginNote": "验算特例 $m = 1$：回归整数量子霍尔 $\\nu = 1$，$e^* = +e$ 且 $\\theta_{\\text{ex}} = \\pi$ 精确还原普通费米空穴。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "yau-phd-ch4-ab-1",
+          "sourceTag": "博士资格考 · CH4",
+          "locationLabel": "量子霍尔拓扑与分数态",
+          "corpusId": "tb-core-11",
+          "searchPrefix": "From Binney & Skinner, Quantum Mechanics & T",
+          "note": "对称规范 LLL 全纯结构、Kubo-TKNN 第一陈数量子化 $\\sigma_{xy} = -\\frac{e^2}{h}C_1$，以及 Laughlin 等离子体电中性导出 $\\nu = 1/m, e^* = e/m, \\theta = \\pi/m$。"
+        }
+      ],
+      "examReadyAnswer": "三段完整答案：(1) 构造对易升降算符 $a, b$ 得 LLL 全纯基 $\\psi_m \\propto z^m e^{-|z|^2/(4\\ell_B^2)}$ 与密度 $n_{\\text{LLL}} = \\frac{1}{2\\pi\\ell_B^2} = \\frac{eB}{h}$；(2) 用 Hellmann-Feynman 恒等式消去 Kubo 公式能量分母得 TKNN 第一陈数公式 $\\sigma_{xy} = -\\frac{e^2}{h}\\sum_\\alpha C_1^{(\\alpha)}$；(3) 借 $|\\Psi_m|^2 = e^{-(2/m)U_{\\text{plasma}}}$ 映射至 $q_{\\text{pl}} = m$ 二维等离子体，由电中性锁死 $\\nu = 1/m$，准空穴杂质 $q_{\\text{imp}} = +1$ 导出分数荷 $e^* = +e/m$ 与交换角 $\\theta = \\pi/m$。",
+      "closingRecap": {
+        "oneSentenceCore": "整数量子霍尔由单粒子动量空间第一陈数保护，分数量子霍尔由 Laughlin 多体关联的等离子体屏蔽催生分数电荷与任意子统计。",
+        "keyConditions": "Laughlin 电子波函数反对称性强制 $m$ 为正奇数；Kubo-TKNN 推导依赖费米能位于体能隙之中。",
+        "whyTriggered": "题目出现朗道能级对称规范、TKNN 陈数、量子霍尔平台、Laughlin 波函数或任意子分数统计。"
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "David Tong ·《Lectures on the Quantum Hall Effect》",
+          "topic": "Ch.1.4 & Ch.2.2–2.3 Landau Levels, Kubo & TKNN Invariants",
+          "pdfUrl": "materials/phd-monographs/tong-part3-quantum-hall-effect.pdf",
+          "docFile": "tong-part3-quantum-hall-effect.pdf",
+          "pageNum": 24,
+          "endPageNum": 67,
+          "totalPages": 235
+        },
+        {
+          "bookTitle": "David Tong ·《Lectures on the Quantum Hall Effect》",
+          "topic": "Ch.3.1–3.2 Laughlin Wavefunction, Plasma Analogy & Anyons",
+          "pdfUrl": "materials/phd-monographs/tong-part3-quantum-hall-effect.pdf",
+          "docFile": "tong-part3-quantum-hall-effect.pdf",
+          "pageNum": 78,
+          "endPageNum": 99,
+          "totalPages": 235
+        }
+      ],
+      "diagramType": "yau-bloch"
+    },
+    {
+      "id": "yau-phd-ch5",
+      "chapterId": "ch5",
+      "sourceBadge": "博士资格考 · CH5 旗舰精讲",
+      "type": "comprehensive",
+      "typeLabel": "广义相对论·奇点定理与黑洞几何",
+      "pptRef": "tong-general-relativity.pdf",
+      "title": "博士资格考旗舰题：类光 Raychaudhuri 聚焦、Penrose 奇点定理、Smarr 恒等式与 Kerr 超辐射",
+      "stem": "贯通现代广义相对论全局因果几何与黑洞物理三大核心支柱：(1) 推导四维类光 Raychaudhuri 方程 $\\frac{\\mathrm{d}\\theta}{\\mathrm{d}\\lambda} = -\\frac{1}{2}\\theta^2 - \\hat{\\sigma}^2 + \\hat{\\omega}^2 - R_{\\mu\\nu}k^\\mu k^\\nu$，在 NEC 与超曲面正交条件下证有限仿射焦散 $\\lambda \\le 2/|\\theta_0|$，并完整阐述 Penrose 1965 奇点定理的紧致性矛盾；(2) 用 Komar 面积分与 Stokes 定理导出真空旋转黑洞精确 Smarr 公式 $M = \\frac{\\kappa A}{4\\pi G} + 2\\Omega_H J$；(3) 导出 Kerr 能层中 Penrose 能量提取上限 $\\delta M \\ge \\Omega_H\\delta J$（极端提取效率 $1 - 1/\\sqrt{2}$）与标量波超辐射判据 $0 < \\omega < m\\Omega_H$。",
+      "triggers": [
+        {
+          "stemClause": "类光测地线汇膨胀标量、零能量条件与封闭捕获面",
+          "knowledgePoint": "类光 Raychaudhuri 聚焦与 Penrose 紧致性矛盾",
+          "why": "二维横向投影给出系数 $-1/2$，NEC 使 $\\mathrm{d}(1/\\theta)/\\mathrm{d}\\lambda \\ge 1/2$ 强制有限焦散，使 $\\partial J^+(\\mathcal{T})$ 紧致而无法嵌入非紧柯西面。",
+          "locator": {
+            "corpusId": "tb-core-13",
+            "sourceKind": "word_textbook",
+            "docFile": "carroll-gr-arxiv-9712019.pdf",
+            "paraIndex": 13,
+            "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+            "section": "Ch. 3 · Curvature, Geodesics & Killing Vector Fields",
+            "subHeading": "Killing Vectors & Curvature",
+            "page": "P84/238",
+            "searchPrefix": "From Sean Carroll, Lecture Notes on General "
+          }
+        },
+        {
+          "stemClause": "视界 Killing 生成元 chi = xi + Omega_H psi 与 Kerr 能层",
+          "knowledgePoint": "Komar-Smarr 恒等式与超辐射负能通量",
+          "why": "在视界上 $\\chi^\\mu$ 未来类光且 $\\xi^\\mu$ 在能层内类空，一方面由 Stokes 定理导出 Smarr 公式，另一方面由视界能流 $\\omega(\\omega - m\\Omega_H)|\\Phi|^2$ 锁死超辐射区间。",
+          "locator": {
+            "corpusId": "tb-core-14",
+            "sourceKind": "word_textbook",
+            "docFile": "carroll-gr-arxiv-9712019.pdf",
+            "paraIndex": 14,
+            "chapter": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR",
+            "section": "Ch. 4 & Ch. 7 · Einstein Equation & Schwarzschild Spacetime",
+            "subHeading": "Schwarzschild & ISCO",
+            "page": "P158/238",
+            "searchPrefix": "From Sean Carroll, Lecture Notes on General "
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "类光聚焦与 Penrose 定理",
+          "title": "Step 1 · 推导四维类光 Raychaudhuri 方程并梳理 Penrose 奇点定理",
+          "citations": [],
+          "teacherWalkthrough": "引入横向二维投影度规 $h_{\\mu\\nu} = g_{\\mu\\nu} + k_\\mu l_\\nu + l_\\mu k_\\nu$（迹 $h^\\mu_{\\;\\mu} = 2$），把 $k^\\rho\\nabla_\\rho(\\nabla_\\nu k_\\mu) = -B_{\\mu\\rho}B^\\rho_{\\;\\nu} - R_{\\sigma\\mu\\rho\\nu}k^\\sigma k^\\rho$ 取迹并按 $\\hat{B}_{\\mu\\nu} = \\frac{1}{2}\\theta h_{\\mu\\nu} + \\hat{\\sigma}_{\\mu\\nu} + \\hat{\\omega}_{\\mu\\nu}$ 分解，立得 $\\frac{\\mathrm{d}\\theta}{\\mathrm{d}\\lambda} = -\\frac{1}{2}\\theta^2 - \\hat{\\sigma}^2 + \\hat{\\omega}^2 - R_{\\mu\\nu}k^\\mu k^\\nu$。对超曲面正交（$\\hat{\\omega} = 0$）且满足 NEC（$R_{\\mu\\nu}k^\\mu k^\\nu = 8\\pi G T_{\\mu\\nu}k^\\mu k^\\nu \\ge 0$）的捕获面（$\\theta_\\pm < 0$），积分 $\\frac{\\mathrm{d}}{\\mathrm{d}\\lambda}(1/\\theta) \\ge \\frac{1}{2}$ 强制在 $\\lambda \\le 2/|\\theta_0|$ 内聚焦。若所有类光测地线完备，则捕获面因果未来边缘 $\\partial J^+(\\mathcal{T})$ 必为紧致无边缘三维流形，无法通过类时流单射同胚嵌入非紧致柯西面 $\\Sigma$，由此反证出类光测地线不完备性。",
+          "marginNote": "切记类光横向维数为 $D - 2$（四维取 $-1/2$）且 NEC 不受宇宙学常数 $\\Lambda$ 影响。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Komar 积分与 Stokes 定理",
+          "title": "Step 2 · 经由 Komar 荷与真空 Stokes 定理证明精确 Smarr 公式",
+          "citations": [],
+          "teacherWalkthrough": "利用 Killing 矢量二阶导数恒等式 $\\nabla_\\mu\\nabla^\\mu k^\\nu = -R^\\nu_{\\;\\rho}k^\\rho = 0$（真空），将质量与角动量 Komar 积分按视界生成元 $\\chi^\\mu = \\xi^\\mu + \\Omega_H\\psi^\\mu$ 线性组合得 $M - 2\\Omega_H J = -\\frac{1}{8\\pi G}\\oint_{S^2_\\infty}\\nabla^\\mu\\chi^\\nu\\,\\mathrm{d}S_{\\mu\\nu}$。在连接无穷远与视界截面 $\\mathcal{H}_0$ 的类空超曲面 $\\Sigma$ 上用 Stokes 定理把积分搬至 $\\mathcal{H}_0$，代入表面引力定义 $\\chi^\\mu\\nabla_\\mu\\chi^\\nu = \\kappa\\chi^\\nu$（第零定律保证 $\\kappa$ 为常数）即得 $M = \\frac{\\kappa A}{4\\pi G} + 2\\Omega_H J$；此结果亦可直接由量纲齐次关系 $M(\\lambda^2 A, \\lambda^2 J) = \\lambda M$ 配合热力学第一定律一步验算。",
+          "marginNote": "Komar 质量与角动量系数相差因子 $-2$，高维中 Euler 齐次定理立得 $(D-3)M = (D-2)(\\frac{\\kappa A}{8\\pi G_D} + \\sum_a \\Omega_a J_a)$。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Kerr 能层与超辐射散射",
+          "title": "Step 3 · 导出 Kerr 不可约质量上限与标量波超辐射放大条件",
+          "citations": [],
+          "teacherWalkthrough": "在 Kerr 能层 $r_+ < r < r_{\\text{erg}}(\\theta)$ 中 $g_{tt} > 0$，渐近类时矢量 $\\xi^\\mu$ 变为类空，允许局部未来指向四动量携带负能量 $E = -p_\\mu\\xi^\\mu < 0$。被视界吸收的碎片满足未来类光约束 $-p_\\mu\\chi^\\mu = \\delta M - \\Omega_H\\delta J \\ge 0$，等价于面积不减 $\\delta M_{\\text{irr}} \\ge 0$（其中 $M^2 = M_{\\text{irr}}^2 + \\frac{J^2}{4 M_{\\text{irr}}^2}$），对极端 Kerr 黑洞（$J = M^2$）给出最大转动能提取比例 $1 - \\frac{1}{\\sqrt{2}} \\approx 29.3\\%$。对单色标量波 $\\Phi \\sim e^{-i\\omega t + im\\phi}e^{-i(\\omega - m\\Omega_H)r_*}$，穿过视界的净能通量密度为 $T_{\\mu\\nu}\\xi^\\mu\\chi^\\nu|_{\\mathcal{H}} = \\omega(\\omega - m\\Omega_H)|\\Phi|^2$，故在 $0 < \\omega < m\\Omega_H$ 区间净能量从黑洞流出，实现反射波放大 $|R|^2 > 1$。",
+          "marginNote": "牢记对比：玻色波在 $0 < \\omega < m\\Omega_H$ 发生经典超辐射，而狄拉克费米子场因粒子流正定与泡利原理不发生经典超辐射。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "yau-phd-ch5-ab-1",
+          "sourceTag": "博士资格考 · CH5",
+          "locationLabel": "广相全局因果与黑洞热力学",
+          "corpusId": "tb-core-13",
+          "searchPrefix": "From Sean Carroll, Lecture Notes on General ",
+          "note": "四维类光 Raychaudhuri 聚焦（$-1/2$ 系数 + NEC）、Penrose 紧致边缘矛盾、Komar-Smarr 恒等式，以及 Kerr 超辐射判据 $0 < \\omega < m\\Omega_H$。"
+        }
+      ],
+      "examReadyAnswer": "三模块完整结构：(1) 横向二维投影得类光 Raychaudhuri 方程，NEC 与捕获面强制 $\\lambda \\le 2/|\\theta_0|$ 焦散，从而由 $\\partial J^+(\\mathcal{T})$ 紧致与柯西面非紧矛盾证 Penrose 定理；(2) 真空 Stokes 定理把 Komar 组合 $M - 2\\Omega_H J$ 化为视界表面引力积分得 $M = \\frac{\\kappa A}{4\\pi G} + 2\\Omega_H J$；(3) 视界未来类光约束给 $\\delta M \\ge \\Omega_H\\delta J$（$M_{\\text{irr}}$ 最大提取 $29.3\\%$），视界向内波能流 $\\omega(\\omega - m\\Omega_H)|\\Phi|^2 < 0$ 锁定标量超辐射区间 $0 < \\omega < m\\Omega_H$。",
+      "closingRecap": {
+        "oneSentenceCore": "类光聚焦统治奇点形成与面积不减，视界 Killing 生成元 $\\chi^\\mu = \\xi^\\mu + \\Omega_H\\psi^\\mu$ 统一了 Smarr 恒等式、Penrose 提取与超辐射放大。",
+        "keyConditions": "Penrose 定理需显式列出全局双曲非紧柯西面、NEC、封闭捕获面三前提；超辐射要求玻色场且顺向角动量 $m > 0$。",
+        "whyTriggered": "题目出现 Raychaudhuri 方程、捕获面、奇点定理、Komar 荷、Smarr 公式、Kerr 能层或超辐射。"
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Edward Witten · IAS《Light Rays, Singularities, and All That》",
+          "topic": "Sec.3–4 Null Raychaudhuri, Trapped Surfaces & Penrose Theorem",
+          "pdfUrl": "materials/phd-monographs/witten-light-rays-singularities.pdf",
+          "docFile": "witten-light-rays-singularities.pdf",
+          "pageNum": 50,
+          "endPageNum": 59,
+          "totalPages": 107
+        },
+        {
+          "bookTitle": "Paul Townsend · Cambridge《Black Holes》",
+          "topic": "Ch.4–6 Kerr Superradiance, Komar Integrals & Smarr Formula",
+          "pdfUrl": "materials/phd-monographs/townsend-black-holes.pdf",
+          "docFile": "townsend-black-holes.pdf",
+          "pageNum": 78,
+          "endPageNum": 114,
+          "totalPages": 145
+        }
+      ],
+      "diagramType": "yau-penrose"
+    },
+    {
+      "id": "yau-phd-ch6",
+      "chapterId": "ch6",
+      "sourceBadge": "博士资格考 · CH6 旗舰精讲",
+      "type": "comprehensive",
+      "typeLabel": "量子场论·手征反常与二维共形场论",
+      "pptRef": "tong-qft.pdf",
+      "title": "博士资格考旗舰题：Fujikawa 路径积分手征反常、Atiyah-Singer 指标与二维 CFT 中心荷 / Cardy 熵",
+      "stem": "贯通高能理论物理两大核心非微扰结构：(1) 用 Fujikawa 路径积分法与规范不变热核正规化 $e^{-(i\\gamma^\\mu D_\\mu)^2/M^2}$ 严格导出四维 ABJ 轴矢反常 $\\partial_\\mu j_5^\\mu = -\\frac{e^2}{16\\pi^2}\\epsilon^{\\mu\\nu\\rho\\sigma}F_{\\mu\\nu}F_{\\rho\\sigma}$，联系 Atiyah-Singer 指标定理 $n_+ - n_- = \\operatorname{Ind}(\\mathcal{D})$ 并核算 $\\pi^0 \\to \\gamma\\gamma$ 证实 $N_c = 3$；(2) 从二维 CFT 能动张量 OPE 经围道形变导出 Virasoro 代数 $[L_m, L_n] = (m-n)L_{m+n} + \\frac{c}{12}m(m^2-1)\\delta_{m+n,0}$、Schwarzian 柱面 Casimir 能 $E_0 = -\\frac{\\pi c}{6L}$，再由环面 $S$-模不变性导出 Cardy 渐近熵公式。",
+      "triggers": [
+        {
+          "stemClause": "局域手征变换、费米子路径积分测度雅可比与热核正规化",
+          "knowledgePoint": "Fujikawa 逆雅可比 $(\\det C)^{-2}$ 与二阶 $\\sigma^{\\mu\\nu}F_{\\mu\\nu}$ 迹",
+          "why": "Grassmann 测度雅可比取行列式倒数，热核截断中仅有 $(F\\sigma)^2 / M^4$ 一项在 $M\\to\\infty$ 存活，精准输出反常系数 $-e^2/(16\\pi^2)$。",
+          "locator": {
+            "corpusId": "tb-core-17",
+            "sourceKind": "word_textbook",
+            "docFile": "coleman-harvard-qft.pdf",
+            "paraIndex": 17,
+            "chapter": "Sidney Coleman (Harvard arXiv 1110.5013) · QFT",
+            "section": "Lectures 12–21 · Dirac Spinors, Wick Theorem & LSZ Reduction",
+            "subHeading": "Dirac, Wick & LSZ",
+            "page": "P164/335",
+            "searchPrefix": "From Sidney Coleman, Lectures on Quantum Fie"
+          }
+        },
+        {
+          "stemClause": "二维 CFT 能动张量 OPE、Schwarzian 与环面 S-模不变性",
+          "knowledgePoint": "Virasoro 中心扩展、Casimir 真空能与 Cardy 鞍点熵",
+          "why": "$T(z)T(w)$ 四阶极点 $c/2$ 控制 Virasoro 中心项、柱面真空能 $-\\pi c/(6L)$，并通过 $S$-变换 $\\tau \\mapsto -1/\\tau$ 锁死高能态密度。",
+          "locator": {
+            "corpusId": "tb-core-18",
+            "sourceKind": "word_textbook",
+            "docFile": "srednicki-ucsb-qft.pdf",
+            "paraIndex": 18,
+            "chapter": "Mark Srednicki (UCSB) · Quantum Field Theory",
+            "section": "Ch. 32 · Path Integrals, SSB & Goldstone Effective Action",
+            "subHeading": "O(N) SSB & Goldstone",
+            "page": "P198/616",
+            "searchPrefix": "From Mark Srednicki, Quantum Field Theory (C"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Fujikawa 测度雅可比与热核",
+          "title": "Step 1 · 计算 Fujikawa 费米测度雅可比并导出 ABJ 手征反常",
+          "citations": [],
+          "teacherWalkthrough": "在欧氏厄米狄拉克本征基 $\\mathcal{D}\\varphi_n = \\lambda_n\\varphi_n$（$\\mathcal{D} = i\\gamma^\\mu D_\\mu$）中展开 Grassmann 场，局域手征旋转 $\\delta\\psi = i\\alpha\\gamma_5\\psi$ 使测度乘上逆雅可比 $J[\\alpha] = \\exp(-2i\\int\\alpha\\mathcal{A}\\,\\mathrm{d}^4x)$。施加保持规范不变性的热核正规化 $\\mathcal{A}(x) = \\lim_{M\\to\\infty}\\operatorname{tr}\\langle x | \\gamma_5 e^{-\\mathcal{D}^2/M^2} | x \\rangle$，代入 $\\mathcal{D}^2 = -D^2 + \\frac{e}{2}\\sigma^{\\mu\\nu}F_{\\mu\\nu}$ 并在平面波基重标 $k = M\\tilde{k}$。因 $\\operatorname{tr}(\\gamma_5) = \\operatorname{tr}(\\gamma_5\\sigma^{\\mu\\nu}) = 0$ 而 $\\operatorname{tr}(\\gamma_5\\sigma^{\\mu\\nu}\\sigma^{\\rho\\sigma}) = -4\\epsilon^{\\mu\\nu\\rho\\sigma}$，唯有二阶展开项精确消去 $M^4$，结合 $\\int \\frac{\\mathrm{d}^4\\tilde{k}}{(2\\pi)^4}e^{-\\tilde{k}^2} = \\frac{1}{16\\pi^2}$ 立得 $\\partial_\\mu j_5^\\mu = -\\frac{e^2}{16\\pi^2}\\epsilon^{\\mu\\nu\\rho\\sigma}F_{\\mu\\nu}F_{\\rho\\sigma} = \\frac{e^2}{2\\pi^2}\\mathbf{E}\\cdot\\mathbf{B}$。",
+          "marginNote": "切勿遗漏 Grassmann 雅可比取倒数以及 $\\psi, \\bar{\\psi}$ 各自贡献一次形成的因子 $-2$。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "指标定理与介子双光子衰变",
+          "title": "Step 2 · 积分得出 Atiyah-Singer 指标定理与 $\\pi^0 \\to \\gamma\\gamma$ 味色因子",
+          "citations": [],
+          "teacherWalkthrough": "对全流形积分 $\\int\\mathcal{A}(x)\\,\\mathrm{d}^4x$ 时，由于 $\\{\\mathcal{D}, \\gamma_5\\} = 0$，任意非零模 $\\lambda_n \\neq 0$ 与 $\\gamma_5\\varphi_n$（本征值 $-\\lambda_n$）严格正交，故 $\\int\\varphi_n^\\dagger\\gamma_5\\varphi_n = 0$，仅零模存活得出 Atiyah-Singer 指标 $n_+ - n_- = \\int\\mathcal{A}\\,\\mathrm{d}^4x$。将其应用于 QCD 轴矢流 $j_5^{3\\mu}$ 与 $\\pi^0 \\to \\gamma\\gamma$ 衰变，计算味色因子 $S_{\\text{anom}} = N_c\\operatorname{Tr}(T^3 Q_{\\text{em}}^2) = N_c[\\frac{1}{2}(\\frac{2}{3})^2 - \\frac{1}{2}(-\\frac{1}{3})^2] = \\frac{N_c}{6}$，衰变宽度 $\\Gamma \\propto N_c^2$，代入 $N_c = 3$ 精确吻合实验值 $7.7\\,\\text{eV}$。",
+          "marginNote": "$\\pi^0 \\to \\gamma\\gamma$ 振幅正比于 $N_c$、宽度正比于 $N_c^2$，是证实夸克三色与手征反常的经典里程碑。"
+        },
+        {
+          "kind": "derivation",
+          "derivedFromDefinition": "Virasoro 代数与 Cardy 熵",
+          "title": "Step 3 · 围道形变导出 Virasoro 代数、Casimir 真空能与 Cardy 渐近熵",
+          "citations": [],
+          "teacherWalkthrough": "将 $T(z)T(w) \\sim \\frac{c/2}{(z-w)^4} + \\frac{2T(w)}{(z-w)^2} + \\frac{\\partial T(w)}{z-w}$ 代入径向编序围道对易子 $[L_m, L_n] = \\oint_{C_0}\\frac{\\mathrm{d}w}{2\\pi i}w^{n+1}\\oint_{C_w}\\frac{\\mathrm{d}z}{2\\pi i}z^{m+1}T(z)T(w)$，按泰勒留数即证 $[L_m, L_n] = (m-n)L_{m+n} + \\frac{c}{12}m(m^2-1)\\delta_{m+n,0}$。指数映射 $z = e^{2\\pi w/L}$ 的 Schwarzian 导数 $\\{z, w\\} = -\\frac{2\\pi^2}{L^2}$ 给出柱面 Casimir 基态能 $E_0 = -\\frac{\\pi c}{6 L}$。在环面上对 $S$-变换对偶真空主导式 $Z(\\beta_L, \\beta_R) \\approx \\exp(\\frac{\\pi^2 c}{6\\beta_L} + \\frac{\\pi^2 c}{6\\beta_R})$ 做逆拉普拉斯鞍点极值，立得 Cardy 熵 $S(\\Delta, \\bar{\\Delta}) = 2\\pi\\sqrt{\\frac{c}{6}(\\Delta - \\frac{c}{24})} + 2\\pi\\sqrt{\\frac{c}{6}(\\bar{\\Delta} - \\frac{c}{24})}$。",
+          "marginNote": "全套系数一脉相承：OPE 四阶极点 $c/2$ 导出 Virasoro 系数 $c/12$、柱面移位 $-c/24$、热熵 $\\frac{\\pi c}{3}T$ 与 Cardy 根号内 $\\frac{c}{6}$。"
+        }
+      ],
+      "annotationBundle": [
+        {
+          "id": "yau-phd-ch6-ab-1",
+          "sourceTag": "博士资格考 · CH6",
+          "locationLabel": "反常与二维 CFT 桥梁",
+          "corpusId": "tb-core-17",
+          "searchPrefix": "From Sidney Coleman, Lectures on Quantum Fie",
+          "note": "Fujikawa 热核雅可比导出 ABJ 反常与 Atiyah-Singer 指标，以及二维 CFT 从 $T(z)T(w)$ OPE、Schwarzian 导数直达 Cardy 微观熵的完整链条。"
+        }
+      ],
+      "examReadyAnswer": "两部分核心模板：(1) Fujikawa 测度逆雅可比配热核 $e^{-\\mathcal{D}^2/M^2}$ 与 $\\operatorname{tr}(\\gamma_5\\sigma\\sigma) = -4\\epsilon$ 证 ABJ 反常 $\\partial_\\mu j_5^\\mu = -\\frac{e^2}{16\\pi^2}\\epsilon F F$，非零模正交相消证指标定理 $n_+ - n_- = \\operatorname{Ind}(\\mathcal{D})$，核算 $S_{\\text{anom}} = N_c/6$ 验证 $\\pi^0 \\to \\gamma\\gamma$；(2) 围道留数由 $TT$ OPE 得 Virasoro 代数，由 $z = e^{2\\pi w/L}$ Schwarzian 得 $E_0 = -\\frac{\\pi c}{6L}$，再借环面 $S$-对偶鞍点导出 Cardy 公式 $S = 2\\pi\\sqrt{\\frac{c}{6}(\\Delta - \\frac{c}{24})} + 2\\pi\\sqrt{\\frac{c}{6}(\\bar{\\Delta} - \\frac{c}{24})}$。",
+      "closingRecap": {
+        "oneSentenceCore": "四维量子反常源自路径积分测度正规化并受拓扑指标锁死，二维共形中心荷 $c$ 通过 Schwarzian 导数与模 $S$-不变性统一了 Casimir 真空能与高能态密度。",
+        "keyConditions": "Fujikawa 正规化必须用规范协变算符 $(i\\gamma^\\mu D_\\mu)^2$ 以保矢量流守恒；Cardy 公式要求幺正紧致理论（非幺正时替换为 $c_{\\text{eff}} = c - 24\\Delta_{\\min}$）。",
+        "whyTriggered": "题目出现手征反常、Fujikawa 雅可比、指标定理、$\\pi^0$ 衰变、Virasoro 代数、Schwarzian 导数或 Cardy 熵。"
+      },
+      "textbookRefs": [
+        {
+          "bookTitle": "Adel Bilal · ENS《Lectures on Anomalies》",
+          "topic": "Sec.3 & Sec.10 Fujikawa Chiral Anomaly & Atiyah-Singer Index",
+          "pdfUrl": "materials/phd-monographs/bilal-lectures-on-anomalies.pdf",
+          "docFile": "bilal-lectures-on-anomalies.pdf",
+          "pageNum": 7,
+          "endPageNum": 87,
+          "totalPages": 108
+        },
+        {
+          "bookTitle": "David Tong · Cambridge Part III《Gauge Theory》",
+          "topic": "Ch.3.2 & Ch.5.4.3 Chiral Anomaly & Pion Decay",
+          "pdfUrl": "materials/phd-monographs/tong-part3-gauge-theory.pdf",
+          "docFile": "tong-part3-gauge-theory.pdf",
+          "pageNum": 140,
+          "endPageNum": 281,
+          "totalPages": 457
+        },
+        {
+          "bookTitle": "Thomas Hartman · Cornell PhD《Quantum Gravity and Black Holes》",
+          "topic": "Ch.23 & Ch.25–26 2d CFT Stress Tensor, Modular Invariance & Cardy",
+          "pdfUrl": "materials/phd-monographs/hartman-quantum-gravity-black-holes.pdf",
+          "docFile": "hartman-quantum-gravity-black-holes.pdf",
+          "pageNum": 198,
+          "endPageNum": 222,
+          "totalPages": 222
         }
       ],
       "diagramType": "yau-feynman"

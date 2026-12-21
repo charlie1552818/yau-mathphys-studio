@@ -392,6 +392,175 @@ const T = {
     targetTitle: '周培源高阶真题专题：大挠度弹性压杆 Elastica 与非线性材料力学分析',
     relationBadge: '竞赛力学对照题',
   },
+  // === PhD / Research-Frontier Deep Walkthroughs (24 cross-track targets) ===
+  mp_phd_ch1: {
+    targetSite: MP,
+    targetKind: 'problem' as const,
+    targetId: 'yau-phd-ch1',
+    targetTitle: '博士资格考旗舰题：Liouville-Arnold 环面可积性、作用量绝热不变量与 Hannay 几何角',
+    relationBadge: '博士研究精讲',
+  },
+  mp_phd_ch2: {
+    targetSite: MP,
+    targetKind: 'problem' as const,
+    targetId: 'yau-phd-ch2',
+    targetTitle: '博士资格考旗舰题：狄拉克磁单极 Wu-Yang 纤维丛量子化与 $(2+1)$ 维陈-西蒙斯拓扑光子质量',
+    relationBadge: '博士研究精讲',
+  },
+  mp_phd_ch3: {
+    targetSite: MP,
+    targetKind: 'problem' as const,
+    targetId: 'yau-phd-ch3',
+    targetTitle: '博士资格考旗舰题：二维 XY 模型 BKT 涡旋解绑、Kosterlitz 重整化群方程与普适刚度跳变 $2/\\pi$',
+    relationBadge: '博士研究精讲',
+  },
+  mp_phd_ch4: {
+    targetSite: MP,
+    targetKind: 'problem' as const,
+    targetId: 'yau-phd-ch4',
+    targetTitle: '博士资格考旗舰题：朗道能级、TKNN 第一陈数与 Laughlin $\\nu = 1/m$ 分数量子霍尔等离子体类比',
+    relationBadge: '博士研究精讲',
+  },
+  mp_phd_ch5: {
+    targetSite: MP,
+    targetKind: 'problem' as const,
+    targetId: 'yau-phd-ch5',
+    targetTitle: '博士资格考旗舰题：类光 Raychaudhuri 聚焦、Penrose 奇点定理、Smarr 恒等式与 Kerr 超辐射',
+    relationBadge: '博士研究精讲',
+  },
+  mp_phd_ch6: {
+    targetSite: MP,
+    targetKind: 'problem' as const,
+    targetId: 'yau-phd-ch6',
+    targetTitle: '博士资格考旗舰题：Fujikawa 路径积分手征反常、Atiyah-Singer 指标与二维 CFT 中心荷 / Cardy 熵',
+    relationBadge: '博士研究精讲',
+  },
+  ana_phd_ch1: {
+    targetSite: ANA,
+    targetKind: 'problem' as const,
+    targetId: 'ana-phd-ch1',
+    targetTitle: '最优传输 Brenier 极分解、Kantorovich 对偶与 Talagrand / 对数 Sobolev 不等式',
+    relationBadge: '博士研究精讲',
+  },
+  ana_phd_ch2: {
+    targetSite: ANA,
+    targetKind: 'problem' as const,
+    targetId: 'ana-phd-ch2',
+    targetTitle: 'Kato–Rellich 自伴扰动、Weyl 本质谱不变性与 Birman–Schwinger 负特征值计数',
+    relationBadge: '博士研究精讲',
+  },
+  ana_phd_ch3: {
+    targetSite: ANA,
+    targetKind: 'problem' as const,
+    targetId: 'ana-phd-ch3',
+    targetTitle: '驻相展开、单位球面 $S^{n-1}$ 傅里叶限制性与 Tomas–Stein $TT^*$ 估计',
+    relationBadge: '博士研究精讲',
+  },
+  ana_phd_ch4: {
+    targetSite: ANA,
+    targetKind: 'problem' as const,
+    targetId: 'ana-phd-ch4',
+    targetTitle: 'Hörmander 加权 $L^2$ $\\bar\\partial$-估计、奇异对数权与 Bergman 核正性 / Ohsawa–Takegoshi 延拓原型',
+    relationBadge: '博士研究精讲',
+  },
+  ana_phd_ch5: {
+    targetSite: ANA,
+    targetKind: 'problem' as const,
+    targetId: 'ana-phd-ch5',
+    targetTitle: '半经典 Weyl 渐近律、Sturm–Liouville Weyl $m$-函数与一维散射共振亚纯延拓',
+    relationBadge: '博士研究精讲',
+  },
+  ana_phd_ch6: {
+    targetSite: ANA,
+    targetKind: 'problem' as const,
+    targetId: 'ana-phd-ch6',
+    targetTitle: 'Pohozaev 临界指数不存在性、分数阶 Sobolev $H^s$ 嵌入与聚焦 NLS 维里有限时间爆破',
+    relationBadge: '博士研究精讲',
+  },
+  acm_phd_ch1: {
+    targetSite: ACM,
+    targetKind: 'problem' as const,
+    targetId: 'acm-phd-ch1',
+    targetTitle: '博士资格考精讲 CH1：Bernstein 椭圆解析收敛率与第二类重心 Chebyshev 插值稳定性',
+    relationBadge: '博士研究精讲',
+  },
+  acm_phd_ch2: {
+    targetSite: ACM,
+    targetKind: 'problem' as const,
+    targetId: 'acm-phd-ch2',
+    targetTitle: '研究级超纲精讲 CH2：自协调障碍函数、牛顿减量二次收缩与路径跟踪内点法复杂度',
+    relationBadge: '博士研究精讲',
+  },
+  acm_phd_ch3: {
+    targetSite: ACM,
+    targetKind: 'problem' as const,
+    targetId: 'acm-phd-ch3',
+    targetTitle: '研究级超纲精讲 CH3：Halko–Martinsson–Tropp 随机 SVD 误差界与 Lieb 矩阵 Bernstein 不等式',
+    relationBadge: '博士研究精讲',
+  },
+  acm_phd_ch4: {
+    targetSite: ACM,
+    targetKind: 'problem' as const,
+    targetId: 'acm-phd-ch4',
+    targetTitle: '博士资格考精讲 CH4：辛 Störmer–Verlet 后向误差分析与修正哈密顿量指数级长时守恒',
+    relationBadge: '博士研究精讲',
+  },
+  acm_phd_ch5: {
+    targetSite: ACM,
+    targetKind: 'problem' as const,
+    targetId: 'acm-phd-ch5',
+    targetTitle: '研究级超纲精讲 CH5：有限元外微积分 FEEC、离散 de Rham 复形与 Babuška–Brezzi 稳定性',
+    relationBadge: '博士研究精讲',
+  },
+  acm_phd_ch6: {
+    targetSite: ACM,
+    targetKind: 'problem' as const,
+    targetId: 'acm-phd-ch6',
+    targetTitle: '研究级超纲精讲 CH6：熵正则最优传输 Sinkhorn 射影收缩与 Nesterov 加速 Lyapunov 证明',
+    relationBadge: '博士研究精讲',
+  },
+  ps_phd_ch1: {
+    targetSite: PS,
+    targetKind: 'problem' as const,
+    targetId: 'ps-phd-ch1',
+    targetTitle: '研究前沿精讲 1：Stein 方法可交换对耦合与显式 $O(n^{-1/2})$ Wasserstein 中心极限定理',
+    relationBadge: '博士研究精讲',
+  },
+  ps_phd_ch2: {
+    targetSite: PS,
+    targetKind: 'problem' as const,
+    targetId: 'ps-phd-ch2',
+    targetTitle: '研究前沿精讲 2：Wigner 半圆律 Stieltjes 自洽方程与 Sanov–Varadhan 大偏差相变统一视角',
+    relationBadge: '博士研究精讲',
+  },
+  ps_phd_ch3: {
+    targetSite: PS,
+    targetKind: 'problem' as const,
+    targetId: 'ps-phd-ch3',
+    targetTitle: '研究前沿精讲 3：一维随机热方程温和解时空正则性与 $\\mathrm{SLE}_\\kappa$ Bessel 过程相变机制',
+    relationBadge: '博士研究精讲',
+  },
+  ps_phd_ch4: {
+    targetSite: PS,
+    targetKind: 'problem' as const,
+    targetId: 'ps-phd-ch4',
+    targetTitle: '研究前沿精讲 4：高维均值 James–Stein 收缩支配（SURE 与超调和判据）及 LAN 卷积效率理论',
+    relationBadge: '博士研究精讲',
+  },
+  ps_phd_ch5: {
+    targetSite: PS,
+    targetKind: 'problem' as const,
+    targetId: 'ps-phd-ch5',
+    targetTitle: '研究前沿精讲 5：Le Cam 两点法、Fano 多假设打包与 $f$-散度数据处理极小极大下界体系',
+    relationBadge: '博士研究精讲',
+  },
+  ps_phd_ch6: {
+    targetSite: PS,
+    targetKind: 'problem' as const,
+    targetId: 'ps-phd-ch6',
+    targetTitle: '研究前沿精讲 6：高维 LASSO 受限特征值神谕不等式、高斯对数 Sobolev 集中与 Dudley 度量熵链式法',
+    relationBadge: '博士研究精讲',
+  },
 };
 
 // ---------------------------------------------------------------------
@@ -525,6 +694,107 @@ const PROBLEM_LINKS: Record<string, CrossSiteLinkItem[]> = {
   ],
   'ps-p-9': [
     { targetSite: ZPY, targetKind: 'problem', targetId: 'zpy-w-15-exp', targetTitle: '基础力学实验核心题：弯扭组合圆管电测布片方案与主应力分离测定', relationBadge: '力学实验应用', whyHelpful: '电测桥路利用对称布片正交抵消弯曲与扭转信号，正是线性模型分块投影的物理实现。' },
+  ],
+
+  // === PhD / Research-Frontier Walkthrough Cross-Site Links (all 24 problems) ===
+  'yau-phd-ch1': [
+    { ...T.acm_phd_ch4, whyHelpful: '辛 Störmer–Verlet 后向误差分析与修正哈密顿量指数长时守恒，直接对应 Liouville–Arnold 环面作用量角结构。' },
+    { ...T.ana_phd_ch5, whyHelpful: '半经典 Weyl 渐近与作用量量子化条件同源于相空间辛体积不变量。' },
+  ],
+  'yau-phd-ch2': [
+    { ...T.acm_phd_ch5, whyHelpful: '有限元外微积分 FEEC 与离散 de Rham 上同调复形直接刻画磁单极规范联络与拓扑陈-西蒙斯结构。' },
+    { ...T.ana_phd_ch4, whyHelpful: 'Hörmander 加权 $L^2$ 估计中的复线丛曲率正性与电磁规范场第一陈数共享同一几何框架。' },
+  ],
+  'yau-phd-ch3': [
+    { ...T.ps_phd_ch2, whyHelpful: 'Sanov–Varadhan 大偏差相变与自洽方程直接支撑二维统计场论临界标度与自由能奇异性分析。' },
+    { ...T.ps_phd_ch3, whyHelpful: '二维临界界面 $\mathrm{SLE}_\kappa$ 与随机热方程正则性对应 BKT 相变与临界共形场论涨落。' },
+  ],
+  'yau-phd-ch4': [
+    { ...T.ana_phd_ch2, whyHelpful: 'Kato–Rellich 自伴扰动、Weyl 本质谱与 Birman–Schwinger 计数为磁场朗道能级与能隙拓扑保护提供严格谱论基础。' },
+    { ...T.ps_phd_ch2, whyHelpful: 'Laughlin 波函数模方对应二维对数库仑气体，与随机矩阵特征值排斥及半圆律高度同构。' },
+  ],
+  'yau-phd-ch5': [
+    { ...T.ana_phd_ch6, whyHelpful: '非线性波动与聚焦色散方程的维里爆破分析与 Raychaudhuri 测地线聚焦奇点形成在能量方法上紧密呼应。' },
+    { ...T.ana_phd_ch5, whyHelpful: '黑洞准正则模与 Kerr 超辐射放大在数学上归结为散射共振的亚纯延拓极点问题。' },
+  ],
+  'yau-phd-ch6': [
+    { ...T.ana_phd_ch2, whyHelpful: 'Dirac 算子零模谱计数与 Fujikawa 调节子迹计算依赖无界自伴算子谱理论与热核紧性。' },
+    { ...T.ps_phd_ch3, whyHelpful: '二维共形场论中心荷与临界标度维数直接对应 $\mathrm{SLE}_\kappa$ 的共形不变相变参数。' },
+  ],
+
+  'ana-phd-ch1': [
+    { ...T.acm_phd_ch6, whyHelpful: '熵正则最优传输与 Sinkhorn 射影收缩给出 Brenier 传输映射与 Kantorovich 对偶的可计算逼近。' },
+    { ...T.ps_phd_ch6, whyHelpful: '高斯对数 Sobolev 不等式与 Talagrand 传输不等式共同构成高维集中测度现象的核心骨架。' },
+  ],
+  'ana-phd-ch2': [
+    { ...T.mp_phd_ch4, whyHelpful: '朗道能级与分数量子霍尔能隙直接应用无界自伴算子本质谱稳定性与孤立离散谱理论。' },
+    { ...T.acm_phd_ch3, whyHelpful: '有限维随机矩阵谱集中与 Lieb 矩阵 Bernstein 界是算子谱扰动在计算数学中的直接延伸。' },
+  ],
+  'ana-phd-ch3': [
+    { ...T.acm_phd_ch1, whyHelpful: '驻相高频振荡估计与 Bernstein 椭圆解析收敛率同属复平面与傅里叶高频逼近的核心技术。' },
+    { ...T.mp_phd_ch6, whyHelpful: '共形对称性与动量空间标度律为限制性估计中的尺度不变指标提供物理直觉。' },
+  ],
+  'ana-phd-ch4': [
+    { ...T.mp_phd_ch2, whyHelpful: '复线丛联络曲率与磁单极纤维丛 Wu–Yang 转移函数遵循一致的微分几何上同调规则。' },
+    { ...T.acm_phd_ch5, whyHelpful: '外微分复形与 Hodge 分解在数值偏微分方程中直接体现为有限元外微积分 FEEC 离散复形。' },
+  ],
+  'ana-phd-ch5': [
+    { ...T.mp_phd_ch5, whyHelpful: 'Kerr 黑洞波散射与准正则共振是散射共振亚纯延拓在广义相对论中的代表性应用。' },
+    { ...T.mp_phd_ch1, whyHelpful: 'Liouville–Arnold 可积环面的经典相空间体积直接决定半经典 Weyl 特征值计数主项。' },
+  ],
+  'ana-phd-ch6': [
+    { ...T.mp_phd_ch5, whyHelpful: '聚焦非线性色散方程维里有限时间爆破与广义相对论 Raychaudhuri 聚焦奇点形成共享单调能量论证思想。' },
+    { ...T.ps_phd_ch3, whyHelpful: '一维随机热方程温和解时空正则性直接运用分数阶 Sobolev 空间与热核光滑化估计。' },
+  ],
+
+  'acm-phd-ch1': [
+    { ...T.ana_phd_ch3, whyHelpful: '高频振荡核估计与驻相渐近为高精度重心插值及有理逼近误差界提供调和分析视角。' },
+    { ...T.ana_phd_ch4, whyHelpful: '解析函数在 Bernstein 椭圆内的加权范数控制与复分析 Bergman 空间结构紧密关联。' },
+  ],
+  'acm-phd-ch2': [
+    { ...T.ps_phd_ch5, whyHelpful: '自协调障碍 Hessian 局部度量与信息几何 Fisher 度量、$f$-散度下界在凸对偶结构上高度一致。' },
+    { ...T.mp_phd_ch3, whyHelpful: '自由能有效势的凸性与二阶曲率分析是统计场论与内点障碍法共同关注的几何对象。' },
+  ],
+  'acm-phd-ch3': [
+    { ...T.ps_phd_ch2, whyHelpful: 'Wigner 随机矩阵半圆律与大偏差尾界为随机 SVD 子空间投影和矩阵集中不等式提供概率底座。' },
+    { ...T.ps_phd_ch6, whyHelpful: '高维随机设计矩阵的受限特征值与高斯集中估计直接依赖矩阵 Bernstein 尾界技术。' },
+  ],
+  'acm-phd-ch4': [
+    { ...T.mp_phd_ch1, whyHelpful: 'Liouville–Arnold 环面可积性与绝热不变量解释辛积分器在指数长时间内维持近守恒的几何机制。' },
+    { ...T.ana_phd_ch5, whyHelpful: '修正哈密顿量的截断渐近展开与半经典渐近分析采用同样的指数小余项控制策略。' },
+  ],
+  'acm-phd-ch5': [
+    { ...T.mp_phd_ch2, whyHelpful: 'Maxwell 方程与拓扑陈-西蒙斯规范场的微分形式表述是有限元外微积分 FEEC 保结构离散的直接物理来源。' },
+    { ...T.ana_phd_ch4, whyHelpful: '外微分复形闭值域与加权 $L^2$ 强制性估计与 Babuška–Brezzi 稳定条件同构。' },
+  ],
+  'acm-phd-ch6': [
+    { ...T.ana_phd_ch1, whyHelpful: 'Brenier 极分解与 Kantorovich 对偶给出 Sinkhorn 熵正则最优传输在正则参数趋零时的极限理论。' },
+    { ...T.ps_phd_ch6, whyHelpful: '高维统计估计与对数 Sobolev 集中为加速一阶优化与正则传输提供高维收敛率分析框架。' },
+  ],
+
+  'ps-phd-ch1': [
+    { ...T.ana_phd_ch1, whyHelpful: 'Wasserstein 距离的 Kantorovich–Rubinstein 对偶表述是 Stein 方法推导显式逼近误差界的核心桥梁。' },
+    { ...T.acm_phd_ch6, whyHelpful: '计算最优传输中的熵正则 Sinkhorn 算法给出高维 Wasserstein 距离的可行数值计算途径。' },
+  ],
+  'ps-phd-ch2': [
+    { ...T.acm_phd_ch3, whyHelpful: 'Lieb 矩阵 Bernstein 不等式与随机 SVD 奇异值界是随机矩阵理论在数值线代中的直接落点。' },
+    { ...T.mp_phd_ch3, whyHelpful: '统计场论自由能相变与库仑气鞍点展开直接对应大偏差速率函数与半圆律平衡测度。' },
+  ],
+  'ps-phd-ch3': [
+    { ...T.mp_phd_ch6, whyHelpful: '二维共形场论中心荷与 Virasoro 零矢量方程直接控制临界界面 $\mathrm{SLE}_\kappa$ 的漂移参数与相变点。' },
+    { ...T.ana_phd_ch6, whyHelpful: '分数阶 Sobolev 嵌入与热核时空估计给出随机热方程温和解 Hölder 正则性的精确指数。' },
+  ],
+  'ps-phd-ch4': [
+    { ...T.ana_phd_ch6, whyHelpful: '三维及以上欧氏空间调和与超调和位势性质直接决定 James–Stein 收缩估计量超调和判据的维度门槛。' },
+    { ...T.acm_phd_ch2, whyHelpful: '局部渐近正态展开中的二次对数似然与牛顿减量度量构成统计与优化的共同二阶局部结构。' },
+  ],
+  'ps-phd-ch5': [
+    { ...T.acm_phd_ch2, whyHelpful: '统计极小极大信息论下界与一阶黑盒优化复杂度下界共同采用最坏情况双点与多点不可分构造。' },
+    { ...T.mp_phd_ch3, whyHelpful: 'KL 散度与相对熵变分原理直接连接热力学自由能不等式与统计假设检验下界。' },
+  ],
+  'ps-phd-ch6': [
+    { ...T.ana_phd_ch1, whyHelpful: 'Talagrand 二次传输不等式与对数 Sobolev 理论直接导出高维高斯测度的次高斯集中。' },
+    { ...T.acm_phd_ch3, whyHelpful: '随机矩阵算子范数集中界用于验证高维 LASSO 稀疏恢复所需的受限特征值条件。' },
   ],
 };
 
@@ -734,6 +1004,78 @@ const CHAPTER_LINKS: Record<string, CrossSiteLinkItem[]> = {
     { ...T.acm_lax_milgram, whyHelpful: '卡氏定理、莫尔图乘法与力法正则方程对应能量内积空间的 Lax-Milgram 变分投影。' },
     { ...T.ps_fwl_prob, whyHelpful: '基础力学实验应变电测桥路通道隔离与误差回归对应高斯线性模型 FWL 正交投影。' },
   ],
+  'yau-analysis-studio:ch1': [
+    { ...T.acm_phd_ch6, whyHelpful: '计算最优传输 Sinkhorn 收缩与 Kantorovich 对偶连接实分析测度传输理论。' },
+    { ...T.ps_phd_ch6, whyHelpful: '高斯对数 Sobolev 集中与 Talagrand 传输不等式深化测度与 $L^p$ 空间工具。' },
+  ],
+  'yau-analysis-studio:ch2': [
+    { ...T.mp_phd_ch4, whyHelpful: '量子霍尔朗道能级与拓扑能隙直接应用无界自伴算子谱理论与本质谱稳定性。' },
+    { ...T.acm_phd_ch3, whyHelpful: '随机 SVD 与矩阵 Bernstein 谱界为算子扰动理论提供有限维高维对照。' },
+  ],
+  'yau-analysis-studio:ch3': [
+    { ...T.acm_phd_ch1, whyHelpful: 'Chebyshev 解析逼近与高频插值误差估计直接呼应调和分析傅里叶衰减理论。' },
+    { ...T.mp_phd_ch6, whyHelpful: '场论动量空间标度分析与共形对称性提供高频渐近估计的物理场景。' },
+  ],
+  'yau-analysis-studio:ch4': [
+    { ...T.mp_phd_ch2, whyHelpful: '磁单极纤维丛联络与复线丛曲率正性在复几何 $L^2$ 估计中高度统一。' },
+    { ...T.acm_phd_ch5, whyHelpful: '有限元外微积分 FEEC 离散复形与复分析外微分算子结构直接呼应。' },
+  ],
+  'yau-analysis-studio:ch5': [
+    { ...T.mp_phd_ch1, whyHelpful: 'Liouville–Arnold 可积环面与绝热不变量是哈密顿动力系统的经典几何模型。' },
+    { ...T.mp_phd_ch5, whyHelpful: '黑洞波散射准正则模是散射共振亚纯延拓的典型几何物理问题。' },
+  ],
+  'yau-analysis-studio:ch6': [
+    { ...T.ps_phd_ch3, whyHelpful: '随机热方程温和解时空正则性直接运用热核与分数阶 Sobolev 估计。' },
+    { ...T.acm_phd_ch5, whyHelpful: '有限元外微积分与混合变分稳定性将椭圆 PDE 弱解理论落实到保结构离散。' },
+  ],
+  'yau-applied-studio:ch1': [
+    { ...T.ana_phd_ch3, whyHelpful: '傅里叶限制性与驻相高频估计为谱逼近与重心插值提供调和分析理论基础。' },
+    { ...T.ana_phd_ch4, whyHelpful: '复平面 Bernstein 椭圆解析延拓依赖复分析全纯延拓与极值估计。' },
+  ],
+  'yau-applied-studio:ch2': [
+    { ...T.ps_phd_ch5, whyHelpful: '信息几何散度与极小极大下界与凸优化内点自协调复杂度思想相通。' },
+    { ...T.mp_phd_ch3, whyHelpful: '统计场论有效势凸包与非光滑变分对偶共同刻画平衡态极值结构。' },
+  ],
+  'yau-applied-studio:ch3': [
+    { ...T.ps_phd_ch2, whyHelpful: 'Wigner 随机矩阵半圆律与大偏差尾界直接支撑随机数值线代奇异值集中估计。' },
+    { ...T.ana_phd_ch2, whyHelpful: '无界自伴算子谱扰动理论是矩阵特征值微扰与 Krylov 谱收敛的无限维原型。' },
+  ],
+  'yau-applied-studio:ch4': [
+    { ...T.mp_phd_ch1, whyHelpful: 'Liouville–Arnold 环面与辛几何流是 Störmer–Verlet 后向误差分析的理论基石。' },
+    { ...T.ana_phd_ch5, whyHelpful: '半经典渐近与相空间周期轨分析为长时数值积分稳定性提供解析参照。' },
+  ],
+  'yau-applied-studio:ch5': [
+    { ...T.mp_phd_ch2, whyHelpful: '电磁规范场与外微分几何表述直接驱动有限元外微积分 FEEC 离散复形构造。' },
+    { ...T.ana_phd_ch6, whyHelpful: 'Sobolev 嵌入与非线性椭圆能量估计是有限元误差分析的直接解析前提。' },
+  ],
+  'yau-applied-studio:ch6': [
+    { ...T.ana_phd_ch1, whyHelpful: 'Brenier 极分解与 Kantorovich 对偶是计算最优传输 Sinkhorn 算法的连续极限理论。' },
+    { ...T.ps_phd_ch6, whyHelpful: '高维统计 LASSO 受限特征值与对数 Sobolev 集中为随机优化提供样本复杂度界。' },
+  ],
+  'yau-probstat-studio:ch1': [
+    { ...T.ana_phd_ch1, whyHelpful: 'Wasserstein 距离的 Kantorovich 对偶是 Stein 方法给出显式逼近误差界的关键桥梁。' },
+    { ...T.acm_phd_ch6, whyHelpful: '熵正则最优传输 Sinkhorn 算法提供高维概率测度距离的快速计算框架。' },
+  ],
+  'yau-probstat-studio:ch2': [
+    { ...T.acm_phd_ch3, whyHelpful: 'Lieb 矩阵 Bernstein 界与随机 SVD 奇异值集中是高维概率在计算数学中的核心应用。' },
+    { ...T.mp_phd_ch3, whyHelpful: '统计场论临界自由能与大偏差速率函数相变在数学结构上紧密对应。' },
+  ],
+  'yau-probstat-studio:ch3': [
+    { ...T.mp_phd_ch6, whyHelpful: '二维 CFT 中心荷与临界标度维数直接刻画 $\mathrm{SLE}_\kappa$ 共形不变随机界面。' },
+    { ...T.ana_phd_ch6, whyHelpful: '分数阶 Sobolev 空间与热核估计决定随机偏微分方程温和解的正则性阈值。' },
+  ],
+  'yau-probstat-studio:ch4': [
+    { ...T.ana_phd_ch6, whyHelpful: '高维欧氏空间调和与超调和函数性质直接导出 James–Stein 收缩支配条件。' },
+    { ...T.acm_phd_ch2, whyHelpful: '局部渐近正态二阶似然展开与自协调牛顿度量共享局部曲率结构。' },
+  ],
+  'yau-probstat-studio:ch5': [
+    { ...T.acm_phd_ch2, whyHelpful: '统计极小极大下界与凸优化黑盒复杂度下界共享最坏情况不可分构造技巧。' },
+    { ...T.mp_phd_ch3, whyHelpful: '相对熵与自由能变分下界为统计检验与大偏差提供统一信息论视角。' },
+  ],
+  'yau-probstat-studio:ch6': [
+    { ...T.ana_phd_ch1, whyHelpful: 'Talagrand 传输不等式与对数 Sobolev 理论直接支撑高维统计次高斯集中界。' },
+    { ...T.acm_phd_ch3, whyHelpful: '矩阵集中不等式用于严格验证高维回归设计矩阵的受限特征值条件。' },
+  ],
 };
 
 // ---------------------------------------------------------------------
@@ -852,6 +1194,36 @@ export function getCrossSiteLinksForMockQuestion(q: {
 
   // Keyword sharpening for high-precision question-level matches
   if (appId === MP) {
+    if (/liouville-arnold|hannay|绝热不变量|辛几何|可积环面/.test(hay)) {
+      return [
+        { ...T.acm_phd_ch4, whyHelpful: '辛 Störmer–Verlet 后向误差与修正哈密顿量指数长时守恒直接呼应可积环面几何。' },
+        { ...T.ana_phd_ch5, whyHelpful: '半经典 Weyl 渐近律与相空间辛体积计数同源。' },
+      ];
+    }
+    if (/单极|monopole|chern-simons|陈-西蒙斯|纤维丛|孤子|瞬子/.test(hay)) {
+      return [
+        { ...T.acm_phd_ch5, whyHelpful: '有限元外微积分 FEEC 与离散 de Rham 复形刻画规范场拓扑结构。' },
+        { ...T.ana_phd_ch4, whyHelpful: '复线丛曲率正性与加权 $L^2$ 估计共享纤维丛联络框架。' },
+      ];
+    }
+    if (/bkt|涡旋|重整化群|wilson|临界指数|cft|共形|virasoro|cardy|手征反常|anomaly/.test(hay)) {
+      return [
+        { ...T.ps_phd_ch3, whyHelpful: '二维临界界面 $\mathrm{SLE}_\kappa$ 与共形场论中心荷及标度相变直接对应。' },
+        { ...T.ps_phd_ch2, whyHelpful: 'Sanov–Varadhan 大偏差速率函数相变支撑统计场论鞍点与临界分析。' },
+      ];
+    }
+    if (/kerr|超辐射|raychaudhuri|penrose|奇点|smarr/.test(hay)) {
+      return [
+        { ...T.ana_phd_ch5, whyHelpful: '黑洞准正则模与超辐射在数学上对应散射共振亚纯延拓极点。' },
+        { ...T.ana_phd_ch6, whyHelpful: '聚焦色散方程维里有限时间爆破与测地线聚焦奇点论证思想相通。' },
+      ];
+    }
+    if (/量子霍尔|laughlin|tknn|朗道能级|陈数/.test(hay)) {
+      return [
+        { ...T.ana_phd_ch2, whyHelpful: 'Kato–Rellich 自伴谱与 Weyl 本质谱理论保障朗道能隙拓扑稳定性。' },
+        { ...T.ps_phd_ch2, whyHelpful: 'Laughlin 波函数等离子体类比与随机矩阵特征值库仑气高度同构。' },
+      ];
+    }
     if (/ising|伊辛|mcmc|markov|转移矩阵|自旋/.test(hay)) {
       return [
         { ...T.ps_mgf_cosh, whyHelpful: '精确双曲余弦指数矩上界对应单自旋伊辛配分函数。' },

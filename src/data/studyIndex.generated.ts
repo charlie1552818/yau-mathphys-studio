@@ -350,6 +350,54 @@ export const STUDY_INDEX: StudyIndex = {
       "sourceBadge": "2025 总决赛 · Individual P3",
       "typeLabel": "量子场论·d维Maxwell规范量子化",
       "searchText": "2025 总决赛个人第 3 题：$d$ 维无质量 Maxwell 场库仑规范量子化与 $d=2$ 退化 2025 总决赛 · Individual P3 量子场论·d维Maxwell规范量子化"
+    },
+    {
+      "id": "yau-phd-ch1",
+      "chapterId": "ch1",
+      "title": "博士资格考旗舰题：Liouville-Arnold 环面可积性、作用量绝热不变量与 Hannay 几何角",
+      "sourceBadge": "博士资格考 · CH1 旗舰精讲",
+      "typeLabel": "分析力学·辛几何与 Hannay 几何相",
+      "searchText": "博士资格考旗舰题：Liouville-Arnold 环面可积性、作用量绝热不变量与 Hannay 几何角 博士资格考 · CH1 旗舰精讲 分析力学·辛几何与 Hannay 几何相"
+    },
+    {
+      "id": "yau-phd-ch2",
+      "chapterId": "ch2",
+      "title": "博士资格考旗舰题：狄拉克磁单极 Wu-Yang 纤维丛量子化与 $(2+1)$ 维陈-西蒙斯拓扑光子质量",
+      "sourceBadge": "博士资格考 · CH2 旗舰精讲",
+      "typeLabel": "电动力学·拓扑规范丛与陈-西蒙斯",
+      "searchText": "博士资格考旗舰题：狄拉克磁单极 Wu-Yang 纤维丛量子化与 $(2+1)$ 维陈-西蒙斯拓扑光子质量 博士资格考 · CH2 旗舰精讲 电动力学·拓扑规范丛与陈-西蒙斯"
+    },
+    {
+      "id": "yau-phd-ch3",
+      "chapterId": "ch3",
+      "title": "博士资格考旗舰题：二维 XY 模型 BKT 涡旋解绑、Kosterlitz 重整化群方程与普适刚度跳变 $2/\\pi$",
+      "sourceBadge": "博士资格考 · CH3 旗舰精讲",
+      "typeLabel": "统计场论·BKT 涡旋相变与 RG 流",
+      "searchText": "博士资格考旗舰题：二维 XY 模型 BKT 涡旋解绑、Kosterlitz 重整化群方程与普适刚度跳变 $2/\\pi$ 博士资格考 · CH3 旗舰精讲 统计场论·BKT 涡旋相变与 RG 流"
+    },
+    {
+      "id": "yau-phd-ch4",
+      "chapterId": "ch4",
+      "title": "博士资格考旗舰题：朗道能级、TKNN 第一陈数与 Laughlin $\\nu = 1/m$ 分数量子霍尔等离子体类比",
+      "sourceBadge": "博士资格考 · CH4 旗舰精讲",
+      "typeLabel": "量子力学·量子霍尔拓扑与 Laughlin 态",
+      "searchText": "博士资格考旗舰题：朗道能级、TKNN 第一陈数与 Laughlin $\\nu = 1/m$ 分数量子霍尔等离子体类比 博士资格考 · CH4 旗舰精讲 量子力学·量子霍尔拓扑与 Laughlin 态"
+    },
+    {
+      "id": "yau-phd-ch5",
+      "chapterId": "ch5",
+      "title": "博士资格考旗舰题：类光 Raychaudhuri 聚焦、Penrose 奇点定理、Smarr 恒等式与 Kerr 超辐射",
+      "sourceBadge": "博士资格考 · CH5 旗舰精讲",
+      "typeLabel": "广义相对论·奇点定理与黑洞几何",
+      "searchText": "博士资格考旗舰题：类光 Raychaudhuri 聚焦、Penrose 奇点定理、Smarr 恒等式与 Kerr 超辐射 博士资格考 · CH5 旗舰精讲 广义相对论·奇点定理与黑洞几何"
+    },
+    {
+      "id": "yau-phd-ch6",
+      "chapterId": "ch6",
+      "title": "博士资格考旗舰题：Fujikawa 路径积分手征反常、Atiyah-Singer 指标与二维 CFT 中心荷 / Cardy 熵",
+      "sourceBadge": "博士资格考 · CH6 旗舰精讲",
+      "typeLabel": "量子场论·手征反常与二维共形场论",
+      "searchText": "博士资格考旗舰题：Fujikawa 路径积分手征反常、Atiyah-Singer 指标与二维 CFT 中心荷 / Cardy 熵 博士资格考 · CH6 旗舰精讲 量子场论·手征反常与二维共形场论"
     }
   ]
 };

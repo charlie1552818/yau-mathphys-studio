@@ -202,6 +202,10 @@ function formatTime(ts: number): string {
   return `${mm}/${dd} ${hh}:${mi}`;
 }
 
+function isPhdBeyondSyllabus(q: MockQuestion): boolean {
+  return /博士资格考|研究级超纲|研究前沿/.test(q.sourceLabel ?? '') || q.id.includes('-phd-');
+}
+
 function isExactMatch(selected: string[], answerKeys?: string[]): boolean {
   if (!answerKeys || answerKeys.length === 0 || selected.length === 0) return false;
   return [...selected].sort().join('') === [...answerKeys].sort().join('');
@@ -616,6 +620,7 @@ export function MockExamBank({
   const [browseOnlyBookmarked, setBrowseOnlyBookmarked] = useState<boolean>(false);
   const [browseOnlyWalkthrough, setBrowseOnlyWalkthrough] = useState<boolean>(false);
   const [browseOnlyHighFreq, setBrowseOnlyHighFreq] = useState<boolean>(false);
+  const [browseOnlyPhd, setBrowseOnlyPhd] = useState<boolean>(false);
   const [browseOpenAnsMap, setBrowseOpenAnsMap] = useState<Record<string, boolean>>({});
   const [activeMethodId, setActiveMethodId] = useState<string | null>(() => {
     try {
@@ -784,6 +789,11 @@ export function MockExamBank({
       return it && it.stage !== 3;
     }).length;
   }, [dataset, srsState]);
+
+  const phdBeyondCount = useMemo(() => {
+    if (!dataset) return 0;
+    return dataset.questions.filter((q) => isPhdBeyondSyllabus(q)).length;
+  }, [dataset]);
 
   const bookmarkedQuestions = useMemo(() => {
     if (!dataset) return [];
@@ -1799,6 +1809,7 @@ export function MockExamBank({
       if (browseOnlyBookmarked && !practiceState.bookmarkedKeys[item.dedupeKey]) continue;
       if (browseOnlyWalkthrough && !item.relatedProblemId) continue;
       if (browseOnlyHighFreq && !isHighFreqQuestion(item)) continue;
+      if (browseOnlyPhd && !isPhdBeyondSyllabus(item)) continue;
       const sc = scoreSmartText(
         `${item.stemMarkdown} ${item.answerMarkdown} ${item.options.map((o) => o.text).join(' ')}`,
         browseExpanded,
@@ -1816,6 +1827,7 @@ export function MockExamBank({
     browseOnlyBookmarked,
     browseOnlyWalkthrough,
     browseOnlyHighFreq,
+    browseOnlyPhd,
     practiceState.bookmarkedKeys,
     browseExpanded,
   ]);
@@ -3528,6 +3540,9 @@ export function MockExamBank({
                       )}
                       <span className="badge num">{currentQ.score}</span>
                       {currentQ.sourceLabel && <span className="badge">{currentQ.sourceLabel}</span>}
+                      {isPhdBeyondSyllabus(currentQ) && (
+                        <span className="badge badge--warning">博士研究级超纲</span>
+                      )}
                       {formatSrsStatus(srsState[currentQ.dedupeKey]) && (
                         <span className="badge badge--warning num">
                           <Clock size={11} aria-hidden="true" />
@@ -4666,6 +4681,19 @@ export function MockExamBank({
             >
               高频母题
             </button>
+            {phdBeyondCount > 0 && (
+              <button
+                type="button"
+                className={browseOnlyPhd ? 'chip chip--active chip--sm' : 'chip chip--sm'}
+                aria-pressed={browseOnlyPhd}
+                onClick={() => {
+                  setBrowseOnlyPhd((v) => !v);
+                  setBrowsePage(1);
+                }}
+              >
+                仅看博士研究超纲 · {phdBeyondCount}
+              </button>
+            )}
           </div>
 
           {browseExpanded.availableAliases.length > 0 && (
@@ -4739,6 +4767,7 @@ export function MockExamBank({
                     setBrowseOnlyBookmarked(false);
                     setBrowseOnlyWalkthrough(false);
                     setBrowseOnlyHighFreq(false);
+                    setBrowseOnlyPhd(false);
                     setBrowsePage(1);
                   }}
                 >
@@ -4757,6 +4786,9 @@ export function MockExamBank({
                         <span className="badge badge--accent num">{q.id}</span>
                         <span className="badge">{q.type}</span>
                         <span className="badge">{q.sourceLabel}</span>
+                        {isPhdBeyondSyllabus(q) && (
+                          <span className="badge badge--warning">博士研究级超纲</span>
+                        )}
                         {isHighFreqQuestion(q) && (
                           <span className="badge badge--warning">★ 高频母题</span>
                         )}
