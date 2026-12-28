@@ -498,7 +498,7 @@ function YauWavePacketLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-wavepacket"
       title="一维量子波包演化器（Split-Step FFT）"
-      subtitle="在 $N=128$ 网格上用二阶 Strang 分步傅里叶变换（纯 TS Radix-2 FFT）实时求解含时薛定谔方程，观察展宽、阶跃反射、势垒隧穿与双 $\\delta$ 共振。"
+      subtitle={"在 $N=128$ 网格上用二阶 Strang 分步傅里叶变换（纯 TS Radix-2 FFT）实时求解含时薛定谔方程，观察展宽、阶跃反射、势垒隧穿与双 $\\delta$ 共振。"}
       moduleTag="模块 4 · 量子力学"
       prediction={{
         question: '当能量 $E_0 = k_0^2/2$ 严格大于阶跃势高度 $V_0$（经典粒子应 $100\\%$ 越过台阶）时，量子波包撞击阶跃势会发生什么？',
@@ -855,7 +855,7 @@ function YauHydrogenLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '氢原子精确期望值 $\\langle r\\rangle_{nl}=\\frac{1}{2}[3n^2 - l(l+1)]a_0$ 随角量子数 $l$ 增大而**减小**（$2s$ 为 $6a_0$，$2p$ 为 $5a_0$）！同时 $2s$ 的径向节面数 $n-l-1=1$（位于 $r=2a_0$），而 $2p$ 无径向节面、只有 $l=1$ 个角节面。',
       }}
-      experimentPrompt="先依次点击 `(2,0,0) 2s` 与 `(2,1,0) 2p_z` 对比 $\\langle r\\rangle$ 虚线位置与径向节点；再切换 `(3,0,0)`、`(3,1,0)`、`(3,2,0)` 并拖动方位角，验证总节面数恒为 $n-1$！"
+      experimentPrompt={"先依次点击 `(2,0,0) 2s` 与 `(2,1,0) 2p_z` 对比 $\\langle r\\rangle$ 虚线位置与径向节点；再切换 `(3,0,0)`、`(3,1,0)`、`(3,2,0)` 并拖动方位角，验证总节面数恒为 $n-1$！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-23-2"
@@ -1210,7 +1210,7 @@ function YauBlochLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-bloch"
       title="布洛赫球面、拉莫尔/拉比进动与斯特恩–格拉赫测量"
-      subtitle="可视化自旋 $1/2$ 两能级系统的 $SU(2)\\to SO(3)$ 布洛赫矢量进动，实时投影计算沿任意轴 $\\hat n$ 的斯特恩–格拉赫玻恩测量概率。"
+      subtitle={"可视化自旋 $1/2$ 两能级系统的 $SU(2)\\to SO(3)$ 布洛赫矢量进动，实时投影计算沿任意轴 $\\hat n$ 的斯特恩–格拉赫玻恩测量概率。"}
       moduleTag="模块 4 · 量子力学"
       prediction={{
         question: '在共振拉比振荡（初态 $|0\\rangle$，驱动场沿 $\\hat x$）中，若驱动频率存在失谐 $\\Delta \\neq 0$，布洛赫矢量能否到达南极 $|1\\rangle$ 实现 $100\\%$ 粒子数反转？',
@@ -1224,7 +1224,7 @@ function YauBlochLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '在旋波近似旋转系中 $\\boldsymbol{\\Omega}_{\\text{eff}}=(\\Omega_R,0,\\Delta)$。当 $\\Delta\\neq 0$ 时进动轴向上/下倾斜，从北极出发绕倾斜轴旋转的圆锥永远碰不到南极，最大反转率严格受限于洛伦兹峰 $\\Omega_R^2/(\\Omega_R^2+\\Delta^2)$，同时振荡反而变得**更快**（$\\Omega_{\\text{gen}}=\\sqrt{\\Omega_R^2+\\Delta^2}$）。',
       }}
-      experimentPrompt="在「共振拉比振荡」模式下把初态极角调为 $\\theta_0=0^\\circ$，先令失谐 $\\Delta = 0$ 确认轨迹经过南极 $|1\\rangle$，再逐渐增大 $|\\Delta|$ 观察轨迹圆锥收缩与右侧 $P(\\uparrow_z)$ 振幅下降；再切换测量轴 $\\hat x/\\hat y/\\hat z$！"
+      experimentPrompt={"在「共振拉比振荡」模式下把初态极角调为 $\\theta_0=0^\\circ$，先令失谐 $\\Delta = 0$ 确认轨迹经过南极 $|1\\rangle$，再逐渐增大 $|\\Delta|$ 观察轨迹圆锥收缩与右侧 $P(\\uparrow_z)$ 振幅下降；再切换测量轴 $\\hat x/\\hat y/\\hat z$！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-22-1"
@@ -1443,7 +1443,7 @@ function YauPerturbationLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-perturbation"
       title="二能级微扰论与能级反交叉（Avoided Crossing）"
-      subtitle="直接对比精确本征值 $E_\\pm=\\pm\\sqrt{(\\Delta/2)^2+V^2}$ 与一阶（虚线）、二阶非简并微扰（点线），揭示简并点 $\\Delta\\to 0$ 附近的微扰崩溃与态特征交换。"
+      subtitle={"直接对比精确本征值 $E_\\pm=\\pm\\sqrt{(\\Delta/2)^2+V^2}$ 与一阶（虚线）、二阶非简并微扰（点线），揭示简并点 $\\Delta\\to 0$ 附近的微扰崩溃与态特征交换。"}
       moduleTag="模块 4 · 量子力学"
       prediction={{
         question: '当非对角微扰 $V > 0$ 且两裸能级趋近简并（$\\Delta \\to 0$）时，二阶非简并瑞利–薛定谔微扰公式 $E^{(0)} \\pm V^2/\\Delta$ 与精确能谱相比如何表现？',
@@ -1457,7 +1457,7 @@ function YauPerturbationLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '非简并微扰的展开小量是 $|V/\\Delta| \\ll 1$。一旦 $|V| \\gtrsim |\\Delta|/2$，级数发散，$V^2/\\Delta \\to \\infty$；必须改用简并微扰论对角化 $2\\times 2$ 子块，得到线性于 $V$ 的反交叉能隙 $\\Delta E_{\\min} = 2V$。',
       }}
-      experimentPrompt="将 $\\Delta$ 从 $+2.8$ 缓慢扫过 $0$ 到 $-2.8$：先观察远失谐处点线（二阶微扰）紧贴实线，再看进入砖红色阴影区后点线如何失控发散，并注意右侧 $|E_+\\rangle$ 态成分从 $|1\\rangle$ 平滑翻转为 $|2\\rangle$！"
+      experimentPrompt={"将 $\\Delta$ 从 $+2.8$ 缓慢扫过 $0$ 到 $-2.8$：先观察远失谐处点线（二阶微扰）紧贴实线，再看进入砖红色阴影区后点线如何失控发散，并注意右侧 $|E_+\\rangle$ 态成分从 $|1\\rangle$ 平滑翻转为 $|2\\rangle$！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-23-2"
@@ -1720,7 +1720,7 @@ function YauMinkowskiLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-minkowski"
       title="闵可夫斯基时空助推图（洛伦兹几何与悖论消解）"
-      subtitle="拖动速度 $\\beta=v/c$ 观察 $(ct', x')$ 轴向 $45^\\circ$ 光锥“剪刀式”靠拢、同时超面倾斜、双生子折返跳变与车库长杆的同时性相对性。"
+      subtitle={"拖动速度 $\\beta=v/c$ 观察 $(ct', x')$ 轴向 $45^\\circ$ 光锥“剪刀式”靠拢、同时超面倾斜、双生子折返跳变与车库长杆的同时性相对性。"}
       moduleTag="模块 5 · 广义相对论"
       prediction={{
         question: '在双生子佯谬中，去程与返程期间两人都觉得对方时钟变慢；究竟是什么几何机制打破了对称性，使旅行者返航时严格更年轻？',
@@ -1734,7 +1734,7 @@ function YauMinkowskiLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '在闵氏度规 $(+,-)$ 中，惯性直世界线使固有时**极大**而非极小！旅行者折返时从斜率 $+\\beta$ 的同时超面瞬间切换到斜率 $-\\beta$ 的同时超面，在留守者世界线上直接扫过 $\\Delta(ct_A) = 2\\beta^2 T$ 的时间段。',
       }}
-      experimentPrompt="在「洛伦兹助推」拖动 $\\beta$ 观察不变量双曲线校准单位长度；切换到「双生子佯谬」看两条虚线同时超面夹出的蓝色跳变区间；再切到「车库与长杆」令 $|\\beta| > 0.60$ 见证车库系可同时容纳而杆系不同时关门！"
+      experimentPrompt={"在「洛伦兹助推」拖动 $\\beta$ 观察不变量双曲线校准单位长度；切换到「双生子佯谬」看两条虚线同时超面夹出的蓝色跳变区间；再切到「车库与长杆」令 $|\\beta| > 0.60$ 见证车库系可同时容纳而杆系不同时关门！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-22-3"
@@ -2581,7 +2581,7 @@ function YauPenroseLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-penrose"
       title="彭罗斯共形图探索器（因果结构与视界）"
-      subtitle="通过共形紧致化将无限时空映入有限区域且严格保持光锥 $45^\\circ$ 不变，直观比较闵氏钻石、Kruskal 黑洞四区域与德西特宇宙视界。"
+      subtitle={"通过共形紧致化将无限时空映入有限区域且严格保持光锥 $45^\\circ$ 不变，直观比较闵氏钻石、Kruskal 黑洞四区域与德西特宇宙视界。"}
       moduleTag="模块 5 · 广义相对论"
       prediction={{
         question: '在 Kruskal 黑洞彭罗斯图中，当飞船跨过事件视界 $r=2M$ 进入区域 II 后，为什么即使开动无限大推力的火箭也无法绕开奇点 $r=0$？',
@@ -2595,7 +2595,7 @@ function YauPenroseLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '在彭罗斯图中，光锥处处严格保持 $45^\\circ$，而区域 II 顶部的 $r=0$ 奇点是一条水平类空线！跨过 $45^\\circ$ 视界后，你的整个未来光锥（无论向左还是向右发射光子）都完全被水平奇点截断——避开 $r=0$ 如同试图避开“明天”。',
       }}
-      experimentPrompt="在「Kruskal 黑洞四区域」拖动世界线进度条从 $10\\%$ 推至 $90\\%$，观察观测者局域 $45^\\circ$ 未来光锥在跨过 $r=2M$ 视界前后能否触及 $\\mathscr{I}^+$；再切到「德西特矩形」体会类空 $\\mathscr{I}^+$ 导致的宇宙学事件视界！"
+      experimentPrompt={"在「Kruskal 黑洞四区域」拖动世界线进度条从 $10\\%$ 推至 $90\\%$，观察观测者局域 $45^\\circ$ 未来光锥在跨过 $r=2M$ 视界前后能否触及 $\\mathscr{I}^+$；再切到「德西特矩形」体会类空 $\\mathscr{I}^+$ 导致的宇宙学事件视界！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-24-hr"
@@ -3047,7 +3047,7 @@ function YauKillingLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-killing"
       title="基灵矢量场与测地线守恒动量（Killing Noether 定理）"
-      subtitle="在球面 $S^2$、庞加莱双曲盘 $\\mathbb{H}^2$ 与欧氏平面上可视化等距对称流（基灵场 $K$）与测地线，实时验证内积 $Q = k_\\mu \\dot x^\\mu$ 沿整条测地线严格为常数。"
+      subtitle={"在球面 $S^2$、庞加莱双曲盘 $\\mathbb{H}^2$ 与欧氏平面上可视化等距对称流（基灵场 $K$）与测地线，实时验证内积 $Q = k_\\mu \\dot x^\\mu$ 沿整条测地线严格为常数。"}
       moduleTag="模块 5 · 广义相对论"
       prediction={{
         question: '粒子沿球面 $S^2$ 上一条倾斜角为 $\\alpha$ 的大圆测地线向高纬度攀升时，其方位角速度 $\\dot\\phi$ 会急剧飙升；此时基灵内积 $Q = g(\\partial_\\phi, \\dot\\gamma) = \\sin^2\\theta\\,\\dot\\phi$ 如何变化？',
@@ -3061,7 +3061,7 @@ function YauKillingLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '由于旋转场 $K=\\partial_\\phi$ 满足基灵方程 $\\mathcal{L}_K g = 0$，利用测地线方程 $\\nabla_{\\dot\\gamma}\\dot\\gamma=0$ 立得 $\\frac{\\mathrm{d}}{\\mathrm{d}s}g(K,\\dot\\gamma) = g(\\nabla_{\\dot\\gamma}K,\\dot\\gamma) = \\frac{1}{2}(\\nabla_\\mu K_\\nu + \\nabla_\\nu K_\\mu)\\dot x^\\mu \\dot x^\\nu = 0$，即著名的克莱罗守恒律。',
       }}
-      experimentPrompt="左右拖动弧长滑块 $s$：盯着右图中剧烈起伏的蓝色曲线（度规分量）和砖红色虚线（角速度 $\\dot\\phi$），见证它们的乘积——绿色水平直线 $Q=k_\\mu\\dot x^\\mu$ 纹丝不动！再切换至双曲盘 $\\mathbb{H}^2$ 检验弯曲负常曲率空间！"
+      experimentPrompt={"左右拖动弧长滑块 $s$：盯着右图中剧烈起伏的蓝色曲线（度规分量）和砖红色虚线（角速度 $\\dot\\phi$），见证它们的乘积——绿色水平直线 $Q=k_\\mu\\dot x^\\mu$ 纹丝不动！再切换至双曲盘 $\\mathbb{H}^2$ 检验弯曲负常曲率空间！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-22-3"
@@ -3442,7 +3442,7 @@ function YauFeynmanLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-feynman"
       title="交互式费曼图构建器与幂次计数（Power Counting）"
-      subtitle="在 $\\phi^4$ 理论与 QED 中切换经典树图与圈图，动态计算欧拉圈数 $L=I-V+1$、对称因子 $S$、表面发散度 $D=4L-2I_B-I_F$ 及精确动量空间被积式。"
+      subtitle={"在 $\\phi^4$ 理论与 QED 中切换经典树图与圈图，动态计算欧拉圈数 $L=I-V+1$、对称因子 $S$、表面发散度 $D=4L-2I_B-I_F$ 及精确动量空间被积式。"}
       moduleTag="模块 6 · 量子场论"
       prediction={{
         question: '在 $d=4$ 维 $\\phi^4$ 理论中，若给一个 4 外腿散射图（$E=4$）再串联增加 $1$ 个圈（$L \\to L+1$），它的表面发散度 $D = 4L - 2I_B$ 会怎么变？',
@@ -3456,7 +3456,7 @@ function YauFeynmanLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '由于 $\\lambda$ 在 $d=4$ 维下无量纲，$\\phi^4$ 表面发散度退化为 $D = 4 - E$（QED 为 $D = 4 - E_B - \\frac{3}{2}E_F$），与圈数 $L$ 完全无关！这意味着无论算到多少圈，只有有限几种低外腿图需要抵消项——这正是可重整化的拓扑本质。',
       }}
-      experimentPrompt="在 $\\phi^4$ 理论中依次点击 `树图`、`蝌蚪图`、`鱼图`、`日落图` 对比对称因子 $S=1,2,2,6$，再拖动「附加圈数 $\\Delta L$」滑块确认 $D$ 保持纹丝不动；随后切到 QED 对比 `真空极化`（$D=2$ 但 Ward 恒等式保护！）与 `顶角修正`！"
+      experimentPrompt={"在 $\\phi^4$ 理论中依次点击 `树图`、`蝌蚪图`、`鱼图`、`日落图` 对比对称因子 $S=1,2,2,6$，再拖动「附加圈数 $\\Delta L$」滑块确认 $D$ 保持纹丝不动；随后切到 QED 对比 `真空极化`（$D=2$ 但 Ward 恒等式保护！）与 `顶角修正`！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-25-on"
@@ -3983,7 +3983,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-rgflow"
       title="重整化群（RG）流与 Wilson–Fisher 不动点相图"
-      subtitle="一维模式对比红外自由（QED/$\\phi^4$）与渐近自由（QCD）的相反耦合跑动；二维模式展示 $d=4-\\varepsilon$ 维 Wilson–Fisher 不动点、临界超面与相关/无关本征方向。"
+      subtitle={"一维模式对比红外自由（QED/$\\phi^4$）与渐近自由（QCD）的相反耦合跑动；二维模式展示 $d=4-\\varepsilon$ 维 Wilson–Fisher 不动点、临界超面与相关/无关本征方向。"}
       moduleTag="模块 6 · 量子场论"
       prediction={{
         question: '当空间维度降到上临界维度以下（$d = 4 - \\varepsilon < 4$）时，高斯不动点 $(r=0, u=0)$ 的稳定性如何变化？临界相变的普适类由谁主宰？',
@@ -3997,7 +3997,7 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           '在 $d = 4 - \\varepsilon$ 维，四次耦合量纲 $[u] = \\varepsilon > 0$ 变为相关方向，把临界流从高斯点 $(0,0)$ 推向非平凡鞍点 $(r^*,u^*) \\approx (-\\frac{\\varepsilon}{6}, \\frac{\\varepsilon}{3})$。WF 点仅剩 $1$ 个相关方向（温度 $r$），临界超面沿无关方向被吸引过去，由此解释相变临界指数的普适性！',
       }}
-      experimentPrompt="在「二维 Wilson–Fisher 相图」中将 $\\varepsilon$ 从 $0$ 缓推到 $1.0$，亲眼看非平凡红点从高斯原点分裂而出；再微调初值点 $r_0$ 穿过绿色临界超面，观察红色轨迹如何戏剧性分叉至高温无序相 vs 破缺有序相！最后切换一维模式对比 QCD 渐近自由！"
+      experimentPrompt={"在「二维 Wilson–Fisher 相图」中将 $\\varepsilon$ 从 $0$ 缓推到 $1.0$，亲眼看非平凡红点从高斯原点分裂而出；再微调初值点 $r_0$ 穿过绿色临界超面，观察红色轨迹如何戏剧性分叉至高温无序相 vs 破缺有序相！最后切换一维模式对比 QCD 渐近自由！"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-w-25-on"
@@ -4522,7 +4522,7 @@ function YauTopologyEntanglementLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-topology-entanglement"
       title="拓扑超导 Majorana 零模、Jackiw-Rebbi 畴壁与纠缠谱实验台"
-      subtitle="左图联动展示一维畴壁质量 $m(x) = m_0\\tanh(x/\\xi)$ 的解析 Jackiw-Rebbi 零模波函数与二维手征 BdG 体能隙边沿模色散；右图实时计算约化密度矩阵 Schmidt 谱 $\\{\\lambda_i\\}$ 与冯·诺依曼纠缠熵 $S$。"
+      subtitle={"左图联动展示一维畴壁质量 $m(x) = m_0\\tanh(x/\\xi)$ 的解析 Jackiw-Rebbi 零模波函数与二维手征 BdG 体能隙边沿模色散；右图实时计算约化密度矩阵 Schmidt 谱 $\\{\\lambda_i\\}$ 与冯·诺依曼纠缠熵 $S$。"}
       moduleTag="模块 4 · 量子力学"
       prediction={{
         question: '当畴壁质量幅值 $m_0$ 保持非零、把畴壁宽度 $\\xi$ 拉宽两倍时，Jackiw-Rebbi 束缚零模的能量 $E_0$ 以及远离畴壁处的指数衰减尺度 $\\ell_{\\text{loc}} = v/|m_0|$ 会怎样变化？',
@@ -4536,7 +4536,7 @@ function YauTopologyEntanglementLab({ onJumpToExam }: LabWidgetProps) {
         explanation:
           'Jackiw-Rebbi 零模的存在性仅取决于质量项 $m(x)$ 在 $x\\to\\pm\\infty$ 两侧反号这一拓扑不变量，对畴壁细节宽度 $\\xi$ 免疫。波函数严格取 $\\psi_0(x)\\propto\\operatorname{sech}^{|m_0|\\xi/v}(x/\\xi)$，能量精确保持 $E_0 = 0$，远处渐近行为恒为 $\\exp(-|m_0||x|/v)$。',
       }}
-      experimentPrompt="先把 $m_0$ 从正值滑过 $0$ 到负值，观察体能隙先闭合再重新打开、手征边沿模斜率翻转的过程；再调节 $\\xi$ 验证零模核内展宽而体能隙不变；最后在右侧拖动压缩参数 $r$ 对比 $D=2$ 虚拟键纠缠饱和到 $\\ln 2$ 与双模压缩态无界熵增的差异。"
+      experimentPrompt={"先把 $m_0$ 从正值滑过 $0$ 到负值，观察体能隙先闭合再重新打开、手征边沿模斜率翻转的过程；再调节 $\\xi$ 验证零模核内展宽而体能隙不变；最后在右侧拖动压缩参数 $r$ 对比 $D=2$ 虚拟键纠缠饱和到 $\\ln 2$ 与双模压缩态无界熵增的差异。"}
       equations={equations}
       stateSummary={stateSummary}
       examProblemId="yau-phd-ch4"
@@ -4855,7 +4855,7 @@ function YauKerrHawkingLab({ onJumpToExam }: LabWidgetProps) {
     <LabShell
       labId="yau-kerr-hawking"
       title="Kerr 黑洞能层、Penrose 能量提取与 Painlevé-Gullstrand 视界流速"
-      subtitle="左图按精确 Boyer-Lindquist 方程绘制旋转 Kerr 黑洞内外视界 $r_\\pm$ 与静态极限能层 $r_{\\text{ergo}}(\\theta)$ 并计算 Penrose 能量提取上限；右图展示 Painlevé-Gullstrand 河流流速 $v(r)/c = -\\sqrt{2M/r}$ 与穿过视界 $r=2M$ 时向内倾倒的局部光锥，并对比 Kerr 与 BTZ 黑洞霍金温度。"
+      subtitle={"左图按精确 Boyer-Lindquist 方程绘制旋转 Kerr 黑洞内外视界 $r_\\pm$ 与静态极限能层 $r_{\\text{ergo}}(\\theta)$ 并计算 Penrose 能量提取上限；右图展示 Painlevé-Gullstrand 河流流速 $v(r)/c = -\\sqrt{2M/r}$ 与穿过视界 $r=2M$ 时向内倾倒的局部光锥，并对比 Kerr 与 BTZ 黑洞霍金温度。"}
       moduleTag="模块 5 · 广义相对论"
       prediction={{
         question: '当 Kerr 黑洞自旋增大至极端极限 $a/M \\to 1$ 时，赤道静态极限面半径 $r_{\\text{ergo}}(\\pi/2)$、外视界半径 $r_+$ 与 Penrose 最大能量提取占比 $\\eta_{\\max}$ 分别趋近什么数值？',
