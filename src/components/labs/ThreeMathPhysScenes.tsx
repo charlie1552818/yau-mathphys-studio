@@ -213,7 +213,7 @@ function Kerr3DScene() {
       />
       <div className="three-lab-controls">
         <label className="three-slider">
-          <span>无量纲自旋 $a/M$ = <strong>{fmt(spin, 2)}</strong></span>
+          <span>无量纲自旋 a/M = <strong>{fmt(spin, 2)}</strong></span>
           <input
             type="range"
             min={0}
