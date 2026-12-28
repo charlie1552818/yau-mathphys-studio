@@ -1958,7 +1958,7 @@
           "note": "规范场量子化的本质是「消去非物理自由度并保护约束」，横向投影 $\\delta_{ij}^\\perp$ 是必写核心。"
         }
       ],
-      "examReadyAnswer": "三步闭环：规范不变与 $\\Pi^0=0$ 约束 → 库仑规范消 $A_0$ 并写横向投影 $\\delta_{ij}^\\perp$ 得 $d-2$ 偏振 → $d=2$ 显式推出常电场无传播光子。",
+      "examReadyAnswer": "三步推导：规范不变与 $\\Pi^0=0$ 约束，继而库仑规范消 $A_0$ 并写横向投影 $\\delta_{ij}^\\perp$ 得 $d-2$ 偏振，继而$d=2$ 显式推出常电场无传播光子。",
       "closingRecap": {
         "oneSentenceCore": "规范场量子化的本质是「消去非物理自由度并保护约束」，横向投影 $\\delta_{ij}^\\perp$ 是必写核心。",
         "keyConditions": "2025 清华总决赛场论经典题",
@@ -2418,7 +2418,7 @@
           "totalPages": 235
         }
       ],
-      "diagramType": "yau-bloch"
+      "diagramType": "yau-topology-entanglement"
     },
     {
       "id": "yau-phd-ch5",
@@ -2525,7 +2525,7 @@
           "totalPages": 145
         }
       ],
-      "diagramType": "yau-penrose"
+      "diagramType": "yau-kerr-hawking"
     },
     {
       "id": "yau-phd-ch6",

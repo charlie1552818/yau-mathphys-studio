@@ -4277,7 +4277,735 @@ function YauRgFlowLab({ onJumpToExam }: LabWidgetProps) {
 }
 
 /* ============================================================================
- * Export Registry for Yau Modules 4–6 (10 Interactive Labs)
+ * Lab 20: Topological Superconductor Majorana Zero Mode, Jackiw–Rebbi Wall &
+ *         Entanglement Schmidt Spectrum
+ * ============================================================================ */
+
+function logCoshSafe(u: number): number {
+  const a = Math.abs(u);
+  return a + Math.log(0.5 * (1 + Math.exp(-2 * a)));
+}
+
+function YauTopologyEntanglementLab({ onJumpToExam }: LabWidgetProps) {
+  const [m0, setM0] = useState(1.2);
+  const [xi, setXi] = useState(0.85);
+  const [rParam, setRParam] = useState(0.75);
+  const [entMode, setEntMode] = useState<'aklt' | 'tmsv'>('aklt');
+
+  const handleReset = () => {
+    setM0(1.2);
+    setXi(0.85);
+    setRParam(0.75);
+    setEntMode('aklt');
+  };
+
+  const W = 680;
+  const H = 318;
+
+  // Left-top: Jackiw-Rebbi domain wall m(x) & zero mode psi_0(x)
+  const ltL = 44;
+  const ltT = 26;
+  const ltW = 282;
+  const ltH = 128;
+  const xMin = -4.0;
+  const xMax = 4.0;
+  const mPlotMax = 2.8;
+  const sxL = (x: number) => ltL + ((x - xMin) / (xMax - xMin)) * ltW;
+  const syM = (mv: number) => ltT + ltH * 0.5 - clamp(mv / mPlotMax, -1, 1) * (ltH * 0.44);
+
+  // Left-bottom: 2D Chiral BdG dispersion E(k_y)
+  const lbL = 44;
+  const lbT = 180;
+  const lbW = 282;
+  const lbH = 112;
+  const kyMin = -2.6;
+  const kyMax = 2.6;
+  const eMax = 3.2;
+  const sxK = (ky: number) => lbL + ((ky - kyMin) / (kyMax - kyMin)) * lbW;
+  const syE = (ev: number) => lbT + lbH * 0.5 - clamp(ev / eMax, -1, 1) * (lbH * 0.45);
+
+  // Right-top: Schmidt spectrum bars {\lambda_i}
+  const rtL = 374;
+  const rtT = 26;
+  const rtW = 288;
+  const rtH = 128;
+
+  // Right-bottom: von Neumann entanglement entropy S(r)
+  const rbL = 374;
+  const rbT = 180;
+  const rbW = 288;
+  const rbH = 112;
+  const rMax = 2.0;
+  const sPlotMax = entMode === 'aklt' ? 0.85 : 4.0;
+  const sxR = (rv: number) => rbL + (rv / rMax) * rbW;
+  const syS = (sv: number) => rbT + rbH - clamp(sv / sPlotMax, 0, 1) * (rbH - 12) - 4;
+
+  const jrData = useMemo(() => {
+    const absM = Math.abs(m0);
+    const gapClosed = absM < 0.05;
+    const N = 160;
+    const xs: number[] = [];
+    const ms: number[] = [];
+    const rawPsi: number[] = [];
+    const dx = (xMax - xMin) / N;
+    let normSq = 0;
+
+    for (let i = 0; i <= N; i++) {
+      const x = xMin + i * dx;
+      xs.push(x);
+      ms.push(m0 * Math.tanh(x / xi));
+      const val = gapClosed ? 1 : Math.exp(-absM * xi * logCoshSafe(x / xi));
+      rawPsi.push(val);
+      const w = i === 0 || i === N ? 0.5 : 1;
+      normSq += w * val * val * dx;
+    }
+
+    const invNorm = normSq > 1e-12 ? 1 / Math.sqrt(normSq) : 0;
+    const psiNorm = rawPsi.map((v) => v * invNorm);
+    const psiPeak = Math.max(psiNorm[Math.floor(N / 2)] || 1e-6, 1e-6);
+
+    const massPath = xs
+      .map((x, i) => `${i === 0 ? 'M' : 'L'} ${sxL(x).toFixed(1)} ${syM(ms[i]).toFixed(1)}`)
+      .join(' ');
+
+    const psiBaseline = ltT + ltH - 10;
+    const psiSpan = ltH - 24;
+    const syPsi = (p: number) => psiBaseline - clamp(p / psiPeak, 0, 1) * psiSpan;
+
+    const psiPath = xs
+      .map((x, i) => `${i === 0 ? 'M' : 'L'} ${sxL(x).toFixed(1)} ${syPsi(psiNorm[i]).toFixed(1)}`)
+      .join(' ');
+    const psiFill = `${psiPath} L ${sxL(xMax).toFixed(1)} ${psiBaseline.toFixed(1)} L ${sxL(xMin).toFixed(1)} ${psiBaseline.toFixed(1)} Z`;
+
+    // BdG bulk upper/lower band continuum + chiral edge mode E = sgn(m0) * k_y
+    const upperPts: string[] = [];
+    const lowerPts: string[] = [];
+    const bulkSteps = 64;
+    for (let i = 0; i <= bulkSteps; i++) {
+      const ky = kyMin + (i / bulkSteps) * (kyMax - kyMin);
+      const eb = Math.sqrt(absM * absM + ky * ky);
+      upperPts.push(`${i === 0 ? 'M' : 'L'} ${sxK(ky).toFixed(1)} ${syE(eb).toFixed(1)}`);
+      lowerPts.push(`${i === 0 ? 'M' : 'L'} ${sxK(ky).toFixed(1)} ${syE(-eb).toFixed(1)}`);
+    }
+    const upperFill = `${upperPts.join(' ')} L ${sxK(kyMax).toFixed(1)} ${lbT} L ${sxK(kyMin).toFixed(1)} ${lbT} Z`;
+    const lowerFill = `${lowerPts.join(' ')} L ${sxK(kyMax).toFixed(1)} ${lbT + lbH} L ${sxK(kyMin).toFixed(1)} ${lbT + lbH} Z`;
+
+    const chirality = m0 >= 0 ? 1 : -1;
+    const edgePath = `M ${sxK(kyMin).toFixed(1)} ${syE(chirality * kyMin).toFixed(1)} L ${sxK(kyMax).toFixed(1)} ${syE(chirality * kyMax).toFixed(1)}`;
+
+    return {
+      gapClosed,
+      absM,
+      chirality,
+      locLen: gapClosed ? Infinity : 1 / absM,
+      peakDensity: psiPeak * psiPeak,
+      massPath,
+      psiPath,
+      psiFill,
+      upperPath: upperPts.join(' '),
+      lowerPath: lowerPts.join(' '),
+      upperFill,
+      lowerFill,
+      edgePath,
+    };
+  }, [m0, xi]);
+
+  const entData = useMemo(() => {
+    const safeTerm = (p: number) => (p <= 1e-12 ? 0 : -p * Math.log(p));
+
+    const calcEntropy = (rv: number, mode: 'aklt' | 'tmsv') => {
+      if (mode === 'aklt') {
+        const th = Math.tanh(rv);
+        const t2 = th * th;
+        const l1 = 1 / (1 + t2);
+        const l2 = t2 / (1 + t2);
+        return safeTerm(l1) + safeTerm(l2);
+      }
+      const ch = Math.cosh(rv);
+      const sh = Math.sinh(rv);
+      const c2 = ch * ch;
+      const s2 = sh * sh;
+      return (c2 > 1 ? c2 * Math.log(c2) : 0) - (s2 > 1e-12 ? s2 * Math.log(s2) : 0);
+    };
+
+    const lambdas: { label: string; val: number }[] = [];
+    if (entMode === 'aklt') {
+      const th = Math.tanh(rParam);
+      const t2 = th * th;
+      lambdas.push({ label: 'λ₁', val: 1 / (1 + t2) });
+      lambdas.push({ label: 'λ₂', val: t2 / (1 + t2) });
+    } else {
+      const ch = Math.cosh(rParam);
+      const th = Math.tanh(rParam);
+      const invC2 = 1 / (ch * ch);
+      const t2 = th * th;
+      for (let n = 0; n < 7; n++) {
+        lambdas.push({ label: `λ${n}`, val: invC2 * Math.pow(t2, n) });
+      }
+    }
+
+    const sCur = calcEntropy(rParam, entMode);
+    const sCurvePts: string[] = [];
+    for (let i = 0; i <= 80; i++) {
+      const rv = (i / 80) * rMax;
+      const sv = calcEntropy(rv, entMode);
+      sCurvePts.push(`${i === 0 ? 'M' : 'L'} ${sxR(rv).toFixed(1)} ${syS(sv).toFixed(1)}`);
+    }
+
+    const purity =
+      entMode === 'aklt'
+        ? lambdas.reduce((acc, item) => acc + item.val * item.val, 0)
+        : 1 / Math.cosh(2 * rParam);
+
+    return {
+      lambdas,
+      sCur,
+      purity,
+      sCurvePath: sCurvePts.join(' '),
+    };
+  }, [rParam, entMode]);
+
+  const stateSummary = jrData.gapClosed
+    ? `体能隙闭合（m₀ = 0），畴壁束缚零模离域 | ${entMode === 'aklt' ? '双量子比特 / AKLT 虚拟键' : '双模压缩态 TMSV'}：r = ${fmt(rParam, 2)}，纠缠熵 S = ${fmt(entData.sCur, 3)}，纯度 Tr(ρ_A²) = ${fmt(entData.purity, 3)}`
+    : `畴壁质量 m₀ = ${fmtSigned(m0, 2)}，壁宽 ξ = ${fmt(xi, 2)}，局域尺度 ℓ_loc = ${fmt(jrData.locLen, 2)}，手征 σ_z = ${jrData.chirality > 0 ? '+1' : '−1'} | 纠缠熵 S = ${fmt(entData.sCur, 3)}（ln 2 ≈ 0.693），纯度 Tr(ρ_A²) = ${fmt(entData.purity, 3)}`;
+
+  const equations = [
+    `$m(x) = ${fmtSigned(m0, 2)}\\tanh\\!\\left(\\frac{x}{${fmt(xi, 2)}}\\right),\\quad \\psi_0(x) \\propto \\exp\\!\\left(-\\frac{1}{v}\\int_0^x m(s)\\,\\mathrm{d}s\\right) = \\operatorname{sech}^{${fmt(jrData.absM * xi, 2)}}\\!\\left(\\frac{x}{${fmt(xi, 2)}}\\right),\\quad \\ell_{\\text{loc}} = \\frac{v}{|m_0|} = ${Number.isFinite(jrData.locLen) ? fmt(jrData.locLen, 2) : '\\infty'}$`,
+    entMode === 'aklt'
+      ? `$\\lambda_1 = \\frac{1}{1+\\tanh^2 r} = ${fmt(entData.lambdas[0]?.val ?? 1, 3)},\\; \\lambda_2 = \\frac{\\tanh^2 r}{1+\\tanh^2 r} = ${fmt(entData.lambdas[1]?.val ?? 0, 3)},\\; S = -\\sum_i \\lambda_i\\ln\\lambda_i = ${fmt(entData.sCur, 3)}\\;(\\text{AKLT 上限 }\\ln 2 \\approx 0.693)$`
+      : `$\\lambda_n = \\frac{\\tanh^{2n} r}{\\cosh^2 r}\\;(\\lambda_0 = ${fmt(entData.lambdas[0]?.val ?? 1, 3)}),\\quad S(r) = \\cosh^2 r\\ln\\cosh^2 r - \\sinh^2 r\\ln\\sinh^2 r = ${fmt(entData.sCur, 3)}$`,
+  ];
+
+  const controls = (
+    <>
+      <div style={{ gridColumn: '1 / -1', display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+        <button
+          type="button"
+          className={`btn btn--xs ${entMode === 'aklt' ? 'btn--primary' : 'btn--secondary'}`}
+          onClick={() => setEntMode('aklt')}
+        >
+          双量子比特 / AKLT 虚拟键（D = 2）
+        </button>
+        <button
+          type="button"
+          className={`btn btn--xs ${entMode === 'tmsv' ? 'btn--primary' : 'btn--secondary'}`}
+          onClick={() => setEntMode('tmsv')}
+        >
+          双模压缩态 TMSV（热谱纠缠）
+        </button>
+      </div>
+      <label className="lab-slider">
+        <div className="lab-slider__top">
+          <span>拓扑质量幅值 m₀（反号翻转手征）</span>
+          <span className="lab-slider__val">{fmtSigned(m0, 2)}</span>
+        </div>
+        <input type="range" min={-2.4} max={2.4} step={0.1} value={m0} onChange={(e) => setM0(parseFloat(e.target.value))} />
+      </label>
+      <label className="lab-slider">
+        <div className="lab-slider__top">
+          <span>畴壁宽度 ξ</span>
+          <span className="lab-slider__val">{fmt(xi, 2)}</span>
+        </div>
+        <input type="range" min={0.25} max={2.4} step={0.05} value={xi} onChange={(e) => setXi(parseFloat(e.target.value))} />
+      </label>
+      <label className="lab-slider">
+        <div className="lab-slider__top">
+          <span>纠缠耦合 / 压缩参数 r</span>
+          <span className="lab-slider__val">{fmt(rParam, 2)}</span>
+        </div>
+        <input type="range" min={0} max={2.0} step={0.05} value={rParam} onChange={(e) => setRParam(parseFloat(e.target.value))} />
+      </label>
+    </>
+  );
+
+  return (
+    <LabShell
+      labId="yau-topology-entanglement"
+      title="拓扑超导 Majorana 零模、Jackiw-Rebbi 畴壁与纠缠谱实验台"
+      subtitle="左图联动展示一维畴壁质量 $m(x) = m_0\\tanh(x/\\xi)$ 的解析 Jackiw-Rebbi 零模波函数与二维手征 BdG 体能隙边沿模色散；右图实时计算约化密度矩阵 Schmidt 谱 $\\{\\lambda_i\\}$ 与冯·诺依曼纠缠熵 $S$。"
+      moduleTag="模块 4 · 量子力学"
+      prediction={{
+        question: '当畴壁质量幅值 $m_0$ 保持非零、把畴壁宽度 $\\xi$ 拉宽两倍时，Jackiw-Rebbi 束缚零模的能量 $E_0$ 以及远离畴壁处的指数衰减尺度 $\\ell_{\\text{loc}} = v/|m_0|$ 会怎样变化？',
+        options: [
+          '零模能量会从 $E_0 = 0$ 向上抬升，并在 $\\xi$ 足够大时进入体连续谱',
+          '零模严格钉扎在 $E_0 = 0$，波形在壁内展宽，但远处渐近衰减长度仍由渐近体能隙锁定为 $\\ell_{\\text{loc}} = v/|m_0|$',
+          '畴壁越宽，波函数局域得越尖锐，衰减长度按 $1/\\xi$ 缩小',
+          '只要质量分布平滑变化，零模便会立刻消失',
+        ],
+        correctIndex: 1,
+        explanation:
+          'Jackiw-Rebbi 零模的存在性仅取决于质量项 $m(x)$ 在 $x\\to\\pm\\infty$ 两侧反号这一拓扑不变量，对畴壁细节宽度 $\\xi$ 免疫。波函数严格取 $\\psi_0(x)\\propto\\operatorname{sech}^{|m_0|\\xi/v}(x/\\xi)$，能量精确保持 $E_0 = 0$，远处渐近行为恒为 $\\exp(-|m_0||x|/v)$。',
+      }}
+      experimentPrompt="先把 $m_0$ 从正值滑过 $0$ 到负值，观察体能隙先闭合再重新打开、手征边沿模斜率翻转的过程；再调节 $\\xi$ 验证零模核内展宽而体能隙不变；最后在右侧拖动压缩参数 $r$ 对比 $D=2$ 虚拟键纠缠饱和到 $\\ln 2$ 与双模压缩态无界熵增的差异。"
+      equations={equations}
+      stateSummary={stateSummary}
+      examProblemId="yau-phd-ch4"
+      onJumpToExam={onJumpToExam}
+      onReset={handleReset}
+      controls={controls}
+    >
+      <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', maxWidth: 680 }} role="img" aria-label="拓扑超导 Jackiw-Rebbi 畴壁零模与纠缠 Schmidt 谱">
+        <defs>
+          <clipPath id="jr-wall-clip">
+            <rect x={ltL} y={ltT} width={ltW} height={ltH} />
+          </clipPath>
+          <clipPath id="jr-bdg-clip">
+            <rect x={lbL} y={lbT} width={lbW} height={lbH} />
+          </clipPath>
+          <clipPath id="ent-curve-clip">
+            <rect x={rbL} y={rbT} width={rbW} height={rbH} />
+          </clipPath>
+        </defs>
+        <rect x={0} y={0} width={W} height={H} fill={PAL.paper} />
+
+        {/* LEFT-TOP: Jackiw-Rebbi Domain Wall & Zero Mode */}
+        <text x={ltL} y={17} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          畴壁质量 m(x) 与 Jackiw-Rebbi 束缚零模 ψ₀(x)
+        </text>
+        <rect x={ltL} y={ltT} width={ltW} height={ltH} fill={PAL.paper} stroke={PAL.border} />
+        <g clipPath="url(#jr-wall-clip)">
+          <line x1={sxL(0)} y1={ltT} x2={sxL(0)} y2={ltT + ltH} stroke={PAL.grid} strokeDasharray="3 3" />
+          <line x1={ltL} y1={syM(0)} x2={ltL + ltW} y2={syM(0)} stroke={PAL.grid} strokeWidth={1.1} />
+          <rect x={sxL(-xi)} y={ltT} width={sxL(xi) - sxL(-xi)} height={ltH} fill={PAL.amber} fillOpacity={0.09} />
+          {!jrData.gapClosed && <path d={jrData.psiFill} fill={PAL.rust} fillOpacity={0.18} />}
+          <path
+            d={jrData.psiPath}
+            fill="none"
+            stroke={PAL.rust}
+            strokeWidth={2.3}
+            strokeDasharray={jrData.gapClosed ? '5 4' : undefined}
+          />
+          <path d={jrData.massPath} fill="none" stroke={PAL.blue} strokeWidth={2.0} />
+        </g>
+        <text x={ltL + 6} y={ltT + 14} fontSize={9} fontFamily={FONT_MONO} fill={PAL.blue}>
+          m(x) = m₀ tanh(x/ξ)
+        </text>
+        <text x={ltL + ltW - 6} y={ltT + 14} textAnchor="end" fontSize={9} fontFamily={FONT_MONO} fill={PAL.rust}>
+          {jrData.gapClosed ? '零模离域' : `ψ₀(x) 峰值 |ψ|²=${fmt(jrData.peakDensity, 2)}`}
+        </text>
+        <text x={ltL + ltW / 2} y={ltT + ltH + 13} textAnchor="middle" fontSize={9.5} fontFamily={FONT_SANS} fill={PAL.muted}>
+          空间坐标 x（淡黄带为 ±ξ 畴壁区）
+        </text>
+
+        {/* LEFT-BOTTOM: 2D Chiral BdG Bulk vs Edge Dispersion */}
+        <text x={lbL} y={lbT - 7} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          二维手征 BdG 体能隙与手征 Majorana 边沿模 E(k_y)
+        </text>
+        <rect x={lbL} y={lbT} width={lbW} height={lbH} fill={PAL.paper} stroke={PAL.border} />
+        <g clipPath="url(#jr-bdg-clip)">
+          <line x1={lbL} y1={syE(0)} x2={lbL + lbW} y2={syE(0)} stroke={PAL.grid} strokeDasharray="3 3" />
+          <line x1={sxK(0)} y1={lbT} x2={sxK(0)} y2={lbT + lbH} stroke={PAL.grid} strokeDasharray="3 3" />
+          <path d={jrData.upperFill} fill={PAL.blue} fillOpacity={0.14} />
+          <path d={jrData.lowerFill} fill={PAL.blue} fillOpacity={0.14} />
+          <path d={jrData.upperPath} fill="none" stroke={PAL.blue} strokeWidth={1.8} />
+          <path d={jrData.lowerPath} fill="none" stroke={PAL.blue} strokeWidth={1.8} />
+          <path d={jrData.edgePath} fill="none" stroke={PAL.rust} strokeWidth={2.3} />
+          <circle cx={sxK(0)} cy={syE(0)} r={4.2} fill={PAL.green} stroke={PAL.paper} strokeWidth={1.4} />
+        </g>
+        <text x={lbL + 6} y={lbT + 14} fontSize={9} fontFamily={FONT_MONO} fill={PAL.blue}>
+          体能隙 2|m₀| = {fmt(2 * jrData.absM, 2)}
+        </text>
+        <text x={lbL + lbW - 6} y={lbT + lbH - 7} textAnchor="end" fontSize={9} fontFamily={FONT_MONO} fill={PAL.rust}>
+          E_edge = {jrData.chirality > 0 ? '+v k_y' : '−v k_y'}
+        </text>
+        <text x={lbL + lbW / 2} y={H - 8} textAnchor="middle" fontSize={9.5} fontFamily={FONT_SANS} fill={PAL.muted}>
+          沿边界动量 k_y（绿点为 k_y = 0 马约拉纳零模）
+        </text>
+
+        {/* RIGHT-TOP: Schmidt Spectrum Bars */}
+        <text x={rtL} y={17} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          约化密度矩阵 Schmidt 谱 {'{'}λ_i{'}'}（{entMode === 'aklt' ? 'D = 2 虚拟键' : 'TMSV 截断前 7 项'}）
+        </text>
+        <rect x={rtL} y={rtT} width={rtW} height={rtH} fill={PAL.paper} stroke={PAL.border} />
+        {[0.25, 0.5, 0.75, 1.0].map((tick) => {
+          const yTick = rtT + rtH - 18 - tick * (rtH - 32);
+          return (
+            <g key={tick}>
+              <line x1={rtL} y1={yTick} x2={rtL + rtW} y2={yTick} stroke={PAL.grid} strokeDasharray="3 3" />
+              <text x={rtL - 5} y={yTick + 3} textAnchor="end" fontSize={8.5} fontFamily={FONT_MONO} fill={PAL.muted}>
+                {tick.toFixed(2)}
+              </text>
+            </g>
+          );
+        })}
+        {entData.lambdas.map((item, idx) => {
+          const count = entData.lambdas.length;
+          const slotW = (rtW - 24) / count;
+          const barW = Math.min(46, slotW * 0.62);
+          const bx = rtL + 12 + idx * slotW + (slotW - barW) * 0.5;
+          const maxBarH = rtH - 32;
+          const bh = clamp(item.val, 0, 1) * maxBarH;
+          const by = rtT + rtH - 18 - bh;
+          return (
+            <g key={item.label}>
+              <rect
+                x={bx}
+                y={by}
+                width={barW}
+                height={Math.max(1.5, bh)}
+                fill={idx === 0 ? PAL.blue : PAL.green}
+                fillOpacity={0.82}
+              />
+              <text
+                x={bx + barW * 0.5}
+                y={Math.max(rtT + 11, by - 4)}
+                textAnchor="middle"
+                fontSize={8.5}
+                fontFamily={FONT_MONO}
+                fill={PAL.ink}
+              >
+                {fmt(item.val, 2)}
+              </text>
+              <text
+                x={bx + barW * 0.5}
+                y={rtT + rtH - 5}
+                textAnchor="middle"
+                fontSize={9}
+                fontFamily={FONT_MONO}
+                fill={PAL.muted}
+              >
+                {item.label}
+              </text>
+            </g>
+          );
+        })}
+
+        {/* RIGHT-BOTTOM: Entanglement Entropy Curve S(r) */}
+        <text x={rbL} y={rbT - 7} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          冯·诺依曼纠缠熵 S(r) = −Σ λ_i ln λ_i
+        </text>
+        <rect x={rbL} y={rbT} width={rbW} height={rbH} fill={PAL.paper} stroke={PAL.border} />
+        <g clipPath="url(#ent-curve-clip)">
+          {entMode === 'aklt' && (
+            <>
+              <line
+                x1={rbL}
+                y1={syS(Math.LN2)}
+                x2={rbL + rbW}
+                y2={syS(Math.LN2)}
+                stroke={PAL.green}
+                strokeDasharray="4 3"
+                strokeWidth={1.3}
+              />
+              <text x={rbL + 6} y={syS(Math.LN2) - 4} fontSize={8.5} fontFamily={FONT_MONO} fill={PAL.green}>
+                AKLT / 贝尔态上限 ln 2 ≈ 0.693
+              </text>
+            </>
+          )}
+          <path d={entData.sCurvePath} fill="none" stroke={PAL.blue} strokeWidth={2.2} />
+          <line x1={sxR(rParam)} y1={rbT} x2={sxR(rParam)} y2={rbT + rbH} stroke={PAL.rust} strokeDasharray="3 3" strokeWidth={1.1} />
+          <circle cx={sxR(rParam)} cy={syS(entData.sCur)} r={4.6} fill={PAL.rust} stroke={PAL.paper} strokeWidth={1.5} />
+        </g>
+        <text x={rbL + rbW - 6} y={rbT + 15} textAnchor="end" fontSize={9.5} fontWeight={700} fontFamily={FONT_MONO} fill={PAL.rust}>
+          S = {fmt(entData.sCur, 3)}
+        </text>
+        <text x={rbL + rbW / 2} y={H - 8} textAnchor="middle" fontSize={9.5} fontFamily={FONT_SANS} fill={PAL.muted}>
+          耦合 / 压缩参数 r（当前 r = {fmt(rParam, 2)}）
+        </text>
+      </svg>
+    </LabShell>
+  );
+}
+
+/* ============================================================================
+ * Lab 21: Kerr Black Hole Ergosphere, Penrose Extraction & Painlevé–Gullstrand
+ *         Horizon River-Model Flow
+ * ============================================================================ */
+
+function YauKerrHawkingLab({ onJumpToExam }: LabWidgetProps) {
+  const [spin, setSpin] = useState(0.85);
+  const [rObs, setRObs] = useState(2.4);
+  const [massScale, setMassScale] = useState(1.0);
+
+  const handleReset = () => {
+    setSpin(0.85);
+    setRObs(2.4);
+    setMassScale(1.0);
+  };
+
+  const W = 680;
+  const H = 318;
+
+  // Exact Kerr physics (geometric units G = c = 1, M_0 = 1)
+  const sq = Math.sqrt(Math.max(0, 1 - spin * spin));
+  const rPlus = 1 + sq;
+  const rMinus = 1 - sq;
+  const mIrrRatio = Math.sqrt((1 + sq) / 2);
+  const etaMaxPct = (1 - mIrrRatio) * 100;
+  const omegaHM = spin / (2 * rPlus);
+  const tHKerr = sq / (4 * Math.PI * massScale * rPlus);
+  const tHSchw = 1 / (8 * Math.PI * massScale);
+  const tHBtz = Math.sqrt(massScale) / (2 * Math.PI);
+
+  // Left panel: Kerr meridional cross-section (x = r sin theta, z = r cos theta)
+  const kL = 22;
+  const kT = 26;
+  const kW = 300;
+  const kH = 268;
+  const kCx = kL + kW * 0.5;
+  const kCy = kT + kH * 0.46;
+  const kScale = 54; // pixels per M (so r = 2M spans 108 px radius)
+
+  const ergoPath = useMemo(() => {
+    const pts: string[] = [];
+    const steps = 120;
+    for (let i = 0; i <= steps; i++) {
+      const th = (i / steps) * 2 * Math.PI;
+      const c = Math.cos(th);
+      const rE = 1 + Math.sqrt(Math.max(0, 1 - spin * spin * c * c));
+      const px = kCx + rE * Math.sin(th) * kScale;
+      const pz = kCy - rE * Math.cos(th) * kScale;
+      pts.push(`${i === 0 ? 'M' : 'L'} ${px.toFixed(1)} ${pz.toFixed(1)}`);
+    }
+    return `${pts.join(' ')} Z`;
+  }, [spin, kCx, kCy]);
+
+  // Right panels share radial axis r/M in [0.5, 5.5]
+  const pgL = 372;
+  const pgW = 290;
+  const rMin = 0.5;
+  const rMax = 5.5;
+  const sxR = (rv: number) => pgL + ((rv - rMin) / (rMax - rMin)) * pgW;
+
+  // Right-top: Local PG Light Cones strip
+  const lcT = 26;
+  const lcH = 112;
+  const lcBaseY = lcT + lcH - 18;
+
+  // Right-bottom: PG River-Model Inflow Velocity v(r)/c = -sqrt(2M/r)
+  const vT = 166;
+  const vH = 128;
+  const vMin = -2.2;
+  const vMax = 0.25;
+  const syV = (vv: number) => vT + vH - clamp((vv - vMin) / (vMax - vMin), 0, 1) * (vH - 10) - 5;
+
+  const pgVelPath = useMemo(() => {
+    const pts: string[] = [];
+    for (let i = 0; i <= 100; i++) {
+      const rv = rMin + (i / 100) * (rMax - rMin);
+      const vv = -Math.sqrt(2 / rv);
+      pts.push(`${i === 0 ? 'M' : 'L'} ${sxR(rv).toFixed(1)} ${syV(vv).toFixed(1)}`);
+    }
+    return pts.join(' ');
+  }, []);
+
+  const vObs = -Math.sqrt(2 / rObs);
+  const drDtOut = 1 - Math.sqrt(2 / rObs);
+  const drDtIn = -1 - Math.sqrt(2 / rObs);
+
+  const renderLightCone = (rv: number, highlight: boolean) => {
+    const x0 = sxR(rv);
+    const y0 = lcBaseY;
+    const dtPx = highlight ? 48 : 34;
+    const rxPerDt = 18; // screen dx per unit dr/dt for unit dt
+    const slopeOut = 1 - Math.sqrt(2 / rv);
+    const slopeIn = -1 - Math.sqrt(2 / rv);
+    const xOut = x0 + clamp(slopeOut * rxPerDt, -54, 42);
+    const xIn = x0 + clamp(slopeIn * rxPerDt, -58, 36);
+    const yTop = y0 - dtPx;
+    const strokeCol = highlight ? PAL.rust : rv < 2 ? PAL.amber : PAL.blue;
+    return (
+      <g key={`${rv}-${highlight ? 'hl' : 'bg'}`}>
+        <polygon
+          points={`${x0.toFixed(1)},${y0.toFixed(1)} ${xIn.toFixed(1)},${yTop.toFixed(1)} ${xOut.toFixed(1)},${yTop.toFixed(1)}`}
+          fill={strokeCol}
+          fillOpacity={highlight ? 0.28 : 0.14}
+        />
+        <line x1={x0} y1={y0} x2={xIn} y2={yTop} stroke={strokeCol} strokeWidth={highlight ? 2.1 : 1.3} />
+        <line x1={x0} y1={y0} x2={xOut} y2={yTop} stroke={strokeCol} strokeWidth={highlight ? 2.1 : 1.3} />
+        <circle cx={x0} cy={y0} r={highlight ? 4.2 : 2.6} fill={strokeCol} stroke={PAL.paper} strokeWidth={1.1} />
+      </g>
+    );
+  };
+
+  const stateSummary = `Kerr 自旋 a/M = ${fmt(spin, 3)} | 外视界 r_+ = ${fmt(rPlus, 3)}M，内视界 r_- = ${fmt(rMinus, 3)}M | M_irr/M = ${fmt(mIrrRatio, 3)}，Penrose 提取上限 η_max = ${fmt(etaMaxPct, 2)}% | PG 流速 v(${fmt(rObs, 2)}M)/c = ${fmt(vObs, 2)}`;
+
+  const equations = [
+    `$r_\\pm = M\\left(1 \\pm \\sqrt{1 - (a/M)^2}\\right) = (${fmt(rPlus, 3)},\\, ${fmt(rMinus, 3)})M,\\quad M_{\\text{irr}} = ${fmt(mIrrRatio, 3)}M,\\quad \\eta_{\\max} = 1 - \\sqrt{\\frac{1+\\sqrt{1-(a/M)^2}}{2}} = ${fmt(etaMaxPct, 2)}\\%$`,
+    `$\\frac{v_{\\text{PG}}(r)}{c} = -\\sqrt{\\frac{2M}{r}} = ${fmt(vObs, 2)}\\;\\left(\\frac{\\mathrm{d}r}{\\mathrm{d}t}_+ = ${fmtSigned(drDtOut, 2)}\\right),\\quad T_H^{\\text{Kerr}} = ${fmt(tHKerr, 4)},\\quad T_H^{\\text{Schw}} = ${fmt(tHSchw, 4)},\\quad T_H^{\\text{BTZ}} = \\frac{r_+}{2\\pi\\ell^2} = ${fmt(tHBtz, 3)}$`,
+  ];
+
+  const controls = (
+    <>
+      <label className="lab-slider">
+        <div className="lab-slider__top">
+          <span>Kerr 无量纲自旋 a / M</span>
+          <span className="lab-slider__val">{fmt(spin, 3)}</span>
+        </div>
+        <input type="range" min={0} max={0.998} step={0.002} value={spin} onChange={(e) => setSpin(parseFloat(e.target.value))} />
+      </label>
+      <label className="lab-slider">
+        <div className="lab-slider__top">
+          <span>PG 光锥观测半径 r / M（r = 2M 为视界）</span>
+          <span className="lab-slider__val">{fmt(rObs, 2)} M</span>
+        </div>
+        <input type="range" min={0.6} max={5.4} step={0.05} value={rObs} onChange={(e) => setRObs(parseFloat(e.target.value))} />
+      </label>
+      <label className="lab-slider">
+        <div className="lab-slider__top">
+          <span>质量标度 M / M₀（对比 Kerr 负热容与 BTZ 正热容）</span>
+          <span className="lab-slider__val">{fmt(massScale, 1)}</span>
+        </div>
+        <input type="range" min={0.5} max={4.0} step={0.1} value={massScale} onChange={(e) => setMassScale(parseFloat(e.target.value))} />
+      </label>
+    </>
+  );
+
+  return (
+    <LabShell
+      labId="yau-kerr-hawking"
+      title="Kerr 黑洞能层、Penrose 能量提取与 Painlevé-Gullstrand 视界流速"
+      subtitle="左图按精确 Boyer-Lindquist 方程绘制旋转 Kerr 黑洞内外视界 $r_\\pm$ 与静态极限能层 $r_{\\text{ergo}}(\\theta)$ 并计算 Penrose 能量提取上限；右图展示 Painlevé-Gullstrand 河流流速 $v(r)/c = -\\sqrt{2M/r}$ 与穿过视界 $r=2M$ 时向内倾倒的局部光锥，并对比 Kerr 与 BTZ 黑洞霍金温度。"
+      moduleTag="模块 5 · 广义相对论"
+      prediction={{
+        question: '当 Kerr 黑洞自旋增大至极端极限 $a/M \\to 1$ 时，赤道静态极限面半径 $r_{\\text{ergo}}(\\pi/2)$、外视界半径 $r_+$ 与 Penrose 最大能量提取占比 $\\eta_{\\max}$ 分别趋近什么数值？',
+        options: [
+          '赤道能层收缩到 $r_+ = M$，能层彻底消失，无法提取转动能',
+          '外视界收缩到 $r_+ = M$，赤道静态极限面始终停在 $r_{\\text{ergo}}(\\pi/2) = 2M$，最大可提取转动能占比达到 $1 - 1/\\sqrt{2} \\approx 29.3\\%$',
+          '外视界膨胀到 $r_+ = 2M$，最大可提取能量达到 $50\\%$',
+          '能层体积减小，但霍金温度 $T_H$ 发散到无穷大',
+        ],
+        correctIndex: 1,
+        explanation:
+          '由 $r_{\\text{ergo}}(\\theta) = M + \\sqrt{M^2 - a^2\\cos^2\\theta}$ 可知，在赤道 $\\theta = \\pi/2$ 处 $r_{\\text{ergo}} \\equiv 2M$ 与自旋无关；随着 $a \\to M$，外视界收缩至 $r_+ = M$ 使能层达到最厚，由不可约质量 $M_{\\text{irr}} = M/\\sqrt{2}$ 给出 $\\eta_{\\max} = 1 - 1/\\sqrt{2} \\approx 29.29\\%$，同时极端 Kerr 表面引力与霍金温度归零。',
+      }}
+      experimentPrompt="把左图自旋 $a/M$ 从 $0$ 拖到 $0.998$，观察外视界收缩、内视界扩张重合、能层在赤道鼓出且霍金温度降趋于零的过程；再在右图拖动光锥观测半径 $r/M$ 穿过 $r = 2M$，观察右侧出射光线在视界上垂直静止、在视界内完全倒向奇点的因果翻转。"
+      equations={equations}
+      stateSummary={stateSummary}
+      examProblemId="yau-phd-ch5"
+      onJumpToExam={onJumpToExam}
+      onReset={handleReset}
+      controls={controls}
+    >
+      <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', maxWidth: 680 }} role="img" aria-label="Kerr 黑洞能层截面与 Painlevé-Gullstrand 视界流速光锥">
+        <defs>
+          <clipPath id="pg-lc-clip">
+            <rect x={pgL} y={lcT} width={pgW} height={lcH} />
+          </clipPath>
+          <clipPath id="pg-vel-clip">
+            <rect x={pgL} y={vT} width={pgW} height={vH} />
+          </clipPath>
+        </defs>
+        <rect x={0} y={0} width={W} height={H} fill={PAL.paper} />
+
+        {/* LEFT PANEL: Kerr Meridional Cross-Section */}
+        <text x={kL} y={17} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          Kerr 黑洞子午截面：能层 r_ergo(θ) 与内外视界 r_±
+        </text>
+        <rect x={kL} y={kT} width={kW} height={kH} fill={PAL.paper} stroke={PAL.border} />
+
+        {/* Spin axis z and equatorial axis x */}
+        <line x1={kCx} y1={kT + 8} x2={kCx} y2={kT + kH - 42} stroke={PAL.grid} strokeDasharray="3 3" />
+        <line x1={kL + 10} y1={kCy} x2={kL + kW - 10} y2={kCy} stroke={PAL.grid} strokeDasharray="3 3" />
+
+        {/* Ergosphere outer boundary */}
+        <path d={ergoPath} fill={PAL.rust} fillOpacity={0.2} stroke={PAL.rust} strokeWidth={2.0} />
+        {/* Outer Event Horizon r_+ */}
+        <circle cx={kCx} cy={kCy} r={rPlus * kScale} fill={PAL.ink} fillOpacity={0.86} stroke={PAL.blue} strokeWidth={1.8} />
+        {/* Inner Cauchy Horizon r_- */}
+        {rMinus > 0.03 && (
+          <circle
+            cx={kCx}
+            cy={kCy}
+            r={rMinus * kScale}
+            fill="none"
+            stroke={PAL.amber}
+            strokeWidth={1.5}
+            strokeDasharray="4 3"
+          />
+        )}
+        {/* Ring Singularity marker */}
+        <line
+          x1={kCx - Math.max(3, spin * 16)}
+          y1={kCy}
+          x2={kCx + Math.max(3, spin * 16)}
+          y2={kCy}
+          stroke={PAL.paper}
+          strokeWidth={2.2}
+        />
+
+        {/* Labels on Kerr cross-section */}
+        <text x={kCx + 5} y={kT + 20} fontSize={9} fontFamily={FONT_SANS} fill={PAL.muted}>
+          自转轴 z（θ = 0）
+        </text>
+        <text x={kCx + 2 * kScale + 4} y={kCy - 5} fontSize={8.5} fontFamily={FONT_MONO} fill={PAL.rust}>
+          2M
+        </text>
+        <text x={kL + 8} y={kT + 20} fontSize={9} fontFamily={FONT_MONO} fill={PAL.rust}>
+          能层 r_ergo
+        </text>
+        <text x={kL + 8} y={kT + 34} fontSize={9} fontFamily={FONT_MONO} fill={PAL.blue}>
+          外视界 r_+={fmt(rPlus, 2)}M
+        </text>
+        <text x={kL + 8} y={kT + 48} fontSize={9} fontFamily={FONT_MONO} fill={PAL.amber}>
+          内视界 r_-={fmt(rMinus, 2)}M
+        </text>
+
+        {/* Bottom readout box inside left panel */}
+        <rect x={kL + 8} y={kT + kH - 40} width={kW - 16} height={32} fill={PAL.paperAlt} stroke={PAL.border} rx={2} />
+        <text x={kL + 16} y={kT + kH - 26} fontSize={9} fontWeight={700} fontFamily={FONT_MONO} fill={PAL.ink}>
+          M_irr/M = {fmt(mIrrRatio, 3)} | η_max = {fmt(etaMaxPct, 2)}%
+        </text>
+        <text x={kL + 16} y={kT + kH - 13} fontSize={8.8} fontFamily={FONT_MONO} fill={PAL.blue}>
+          MΩ_H = {fmt(omegaHM, 3)} | T_H(Kerr) = {fmt(tHKerr, 4)} | T_H(BTZ) = {fmt(tHBtz, 3)}
+        </text>
+
+        {/* RIGHT-TOP: PG Tilted Local Light Cones */}
+        <text x={pgL} y={17} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          Painlevé-Gullstrand 局部光锥倾倒（dr/dt = ±1 − √(2M/r)）
+        </text>
+        <rect x={pgL} y={lcT} width={pgW} height={lcH} fill={PAL.paper} stroke={PAL.border} />
+        <g clipPath="url(#pg-lc-clip)">
+          <rect x={pgL} y={lcT} width={sxR(2.0) - pgL} height={lcH} fill={PAL.rust} fillOpacity={0.08} />
+          <line x1={sxR(2.0)} y1={lcT} x2={sxR(2.0)} y2={lcT + lcH} stroke={PAL.rust} strokeDasharray="4 3" strokeWidth={1.4} />
+          <line x1={pgL} y1={lcBaseY} x2={pgL + pgW} y2={lcBaseY} stroke={PAL.grid} />
+          {[0.9, 1.5, 2.0, 3.2, 4.6].map((rv) => renderLightCone(rv, false))}
+          {renderLightCone(rObs, true)}
+        </g>
+        <text x={pgL + 6} y={lcT + 14} fontSize={8.8} fontFamily={FONT_SANS} fill={PAL.rust}>
+          r &lt; 2M 视界内：双光刃均向内倾倒
+        </text>
+        <text x={pgL + pgW - 6} y={lcT + 14} textAnchor="end" fontSize={8.8} fontFamily={FONT_MONO} fill={PAL.blue}>
+          dr/dt = ({fmt(drDtIn, 2)}, {fmtSigned(drDtOut, 2)})
+        </text>
+
+        {/* RIGHT-BOTTOM: PG Radial Inflow Velocity v(r)/c */}
+        <text x={pgL} y={vT - 7} fontSize={10.5} fontWeight={700} fontFamily={FONT_SANS} fill={PAL.ink}>
+          河流模型径向内流速度 v(r)/c = −√(2M/r)
+        </text>
+        <rect x={pgL} y={vT} width={pgW} height={vH} fill={PAL.paper} stroke={PAL.border} />
+        <g clipPath="url(#pg-vel-clip)">
+          <rect x={pgL} y={vT} width={sxR(2.0) - pgL} height={vH} fill={PAL.rust} fillOpacity={0.08} />
+          <line x1={pgL} y1={syV(0)} x2={pgL + pgW} y2={syV(0)} stroke={PAL.grid} />
+          <line x1={pgL} y1={syV(-1)} x2={pgL + pgW} y2={syV(-1)} stroke={PAL.amber} strokeDasharray="4 3" strokeWidth={1.2} />
+          <line x1={sxR(2.0)} y1={vT} x2={sxR(2.0)} y2={vT + vH} stroke={PAL.rust} strokeDasharray="4 3" strokeWidth={1.4} />
+          <path d={pgVelPath} fill="none" stroke={PAL.blue} strokeWidth={2.3} />
+          <circle cx={sxR(2.0)} cy={syV(-1.0)} r={4.2} fill={PAL.paper} stroke={PAL.amber} strokeWidth={2} />
+          <circle cx={sxR(rObs)} cy={syV(vObs)} r={4.8} fill={PAL.rust} stroke={PAL.paper} strokeWidth={1.5} />
+        </g>
+        {[0, -1, -2].map((vv) => (
+          <text key={vv} x={pgL - 5} y={syV(vv) + 3} textAnchor="end" fontSize={8.8} fontFamily={FONT_MONO} fill={PAL.muted}>
+            {vv.toFixed(1)}
+          </text>
+        ))}
+        {[1, 2, 3, 4, 5].map((rv) => (
+          <text key={rv} x={sxR(rv)} y={vT + vH + 13} textAnchor="middle" fontSize={8.8} fontFamily={FONT_MONO} fill={PAL.muted}>
+            {rv}M
+          </text>
+        ))}
+        <text x={pgL + pgW - 6} y={syV(-1) - 4} textAnchor="end" fontSize={8.8} fontFamily={FONT_MONO} fill={PAL.amber}>
+          v = −c（事件视界）
+        </text>
+        <text x={pgL + pgW / 2} y={H - 3} textAnchor="middle" fontSize={9.5} fontFamily={FONT_SANS} fill={PAL.muted}>
+          径向坐标 r / M（当前观测点 v/c = {fmt(vObs, 2)}）
+        </text>
+      </svg>
+    </LabShell>
+  );
+}
+
+/* ============================================================================
+ * Export Registry for Yau Modules 4–6 (12 Interactive Labs)
  * ============================================================================ */
 
 export const YAU_LABS_PART2: Record<string, ComponentType<LabWidgetProps>> = {
@@ -4285,10 +5013,12 @@ export const YAU_LABS_PART2: Record<string, ComponentType<LabWidgetProps>> = {
   'yau-hydrogen': YauHydrogenLab,
   'yau-bloch': YauBlochLab,
   'yau-perturbation': YauPerturbationLab,
+  'yau-topology-entanglement': YauTopologyEntanglementLab,
   'yau-minkowski': YauMinkowskiLab,
   'yau-schwarzschild': YauSchwarzschildLab,
   'yau-penrose': YauPenroseLab,
   'yau-killing': YauKillingLab,
+  'yau-kerr-hawking': YauKerrHawkingLab,
   'yau-feynman': YauFeynmanLab,
   'yau-rgflow': YauRgFlowLab,
 };
