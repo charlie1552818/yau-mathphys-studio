@@ -1766,6 +1766,7 @@ export default function App() {
                   onUpdateCustomNote={handleUpdateCustomNote}
                   onOpenContext={handleOpenContext}
                   onOpenPptRef={handleOpenPptRef}
+                  onOpenPdf={handleOpenPdf}
                   onJumpToProblem={handleJumpToProblem}
                 />
               ) : (

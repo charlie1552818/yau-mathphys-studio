@@ -654,32 +654,32 @@ const RAW = {
     "fitzpatrick-electromagnetism.pdf": {
       "pdfUrl": "materials/textbooks/fitzpatrick-electromagnetism.pdf",
       "totalSlides": 307,
-      "displayName": "Fitzpatrick (UT Austin) · Cl"
+      "displayName": "Fitzpatrick (UT Austin) · Classical Electromagnetism"
     },
     "binney-skinner-oxford-qm.pdf": {
       "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
       "totalSlides": 310,
-      "displayName": "Binney & Skinner (Oxford) · "
+      "displayName": "Binney & Skinner (Oxford) · The Physics of Quantum Mechanics"
     },
     "carroll-gr-arxiv-9712019.pdf": {
       "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
       "totalSlides": 238,
-      "displayName": "Sean Carroll (arXiv gr-qc/97"
+      "displayName": "Sean Carroll (arXiv gr-qc/9712019) · Lecture Notes on GR"
     },
     "blau-bern-gr-2025.pdf": {
       "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
       "totalSlides": 1055,
-      "displayName": "Matthias Blau (Bern 2025) · "
+      "displayName": "Matthias Blau (Bern 2025) · Lecture Notes on GR (1055p)"
     },
     "srednicki-ucsb-qft.pdf": {
       "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
       "totalSlides": 616,
-      "displayName": "Mark Srednicki (UCSB) · Quan"
+      "displayName": "Mark Srednicki (UCSB) · Quantum Field Theory (616p)"
     },
     "coleman-harvard-qft.pdf": {
       "pdfUrl": "materials/textbooks/coleman-harvard-qft.pdf",
       "totalSlides": 335,
-      "displayName": "Sidney Coleman (Harvard arXi"
+      "displayName": "Sidney Coleman (Harvard arXiv 1110.5013) · QFT (335p)"
     },
     "kardar-8333-lec01.pdf": {
       "pdfUrl": "materials/mit-kardar/kardar-8333-lec01.pdf",
@@ -814,12 +814,12 @@ const RAW = {
     "landau-vol1-mechanics-cn.pdf": {
       "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
       "totalSlides": 192,
-      "displayName": "Landau & Lifshitz《力学（第1卷·中文第"
+      "displayName": "Landau & Lifshitz《力学（第1卷·中文第5版）》"
     },
     "landau-vol1-mechanics-en.pdf": {
       "pdfUrl": "materials/textbooks/landau-vol1-mechanics-en.pdf",
       "totalSlides": 197,
-      "displayName": "Landau & Lifshitz, Mechanics"
+      "displayName": "Landau & Lifshitz, Mechanics (3rd Ed. EN)"
     },
     "landau-mechanics-commentary-ju.pdf": {
       "pdfUrl": "materials/textbooks/landau-mechanics-commentary-ju.pdf",
@@ -829,22 +829,22 @@ const RAW = {
     "goldstein-classical-mechanics.pdf": {
       "pdfUrl": "materials/textbooks/goldstein-classical-mechanics.pdf",
       "totalSlides": 665,
-      "displayName": "H. Goldstein, Classical Mech"
+      "displayName": "H. Goldstein, Classical Mechanics (Official Ref)"
     },
     "arnold-math-methods-cm.pdf": {
       "pdfUrl": "materials/textbooks/arnold-math-methods-cm.pdf",
       "totalSlides": 536,
-      "displayName": "V. I. Arnold, Mathematical M"
+      "displayName": "V. I. Arnold, Mathematical Methods of Classical Mechanics"
     },
     "griffiths-electrodynamics-en.pdf": {
       "pdfUrl": "materials/textbooks/griffiths-electrodynamics-en.pdf",
       "totalSlides": 623,
-      "displayName": "D. J. Griffiths, Introductio"
+      "displayName": "D. J. Griffiths, Introduction to Electrodynamics (EN Vector)"
     },
     "griffiths-electrodynamics-sols.pdf": {
       "pdfUrl": "materials/textbooks/griffiths-electrodynamics-sols.pdf",
       "totalSlides": 253,
-      "displayName": "Griffiths Electrodynamics So"
+      "displayName": "Griffiths Electrodynamics Solutions Manual (EN)"
     },
     "griffiths-electrodynamics-cn.pdf": {
       "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
