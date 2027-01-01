@@ -756,7 +756,7 @@ const PROBLEM_LINKS: Record<string, CrossSiteLinkItem[]> = {
     { ...T.mp_phd_ch3, whyHelpful: '自由能有效势的凸性与二阶曲率分析是统计场论与内点障碍法共同关注的几何对象。' },
   ],
   'acm-phd-ch3': [
-    { ...T.ps_phd_ch2, whyHelpful: 'Wigner 随机矩阵半圆律与大偏差尾界为随机 SVD 子空间投影和矩阵集中不等式提供概率底座。' },
+    { ...T.ps_phd_ch2, whyHelpful: 'Wigner 随机矩阵半圆律与大偏差尾界为随机 SVD 子空间投影和矩阵集中不等式提供概率理论基础。' },
     { ...T.ps_phd_ch6, whyHelpful: '高维随机设计矩阵的受限特征值与高斯集中估计直接依赖矩阵 Bernstein 尾界技术。' },
   ],
   'acm-phd-ch4': [

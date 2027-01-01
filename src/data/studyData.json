@@ -790,7 +790,8 @@
           "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
           "docFile": "landau-vol1-mechanics-cn.pdf",
           "pageNum": 14,
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 25
         },
         {
           "bookTitle": "Landau《力学（中文5版）》",
@@ -798,7 +799,8 @@
           "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
           "docFile": "landau-vol1-mechanics-cn.pdf",
           "pageNum": 73,
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 111
         },
         {
           "bookTitle": "David Tong《Classical Dynamics》",
@@ -806,7 +808,8 @@
           "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
           "docFile": "tong-classical-dynamics.pdf",
           "pageNum": 16,
-          "totalPages": 139
+          "totalPages": 139,
+          "endPageNum": 50
         }
       ],
       "diagramType": "yau-kepler"
@@ -900,7 +903,8 @@
           "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
           "docFile": "landau-vol1-mechanics-cn.pdf",
           "pageNum": 14,
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 25
         },
         {
           "bookTitle": "Landau《力学（中文5版）》",
@@ -908,7 +912,8 @@
           "pdfUrl": "materials/textbooks/landau-vol1-mechanics-cn.pdf",
           "docFile": "landau-vol1-mechanics-cn.pdf",
           "pageNum": 73,
-          "totalPages": 192
+          "totalPages": 192,
+          "endPageNum": 111
         },
         {
           "bookTitle": "David Tong《Classical Dynamics》",
@@ -916,7 +921,8 @@
           "pdfUrl": "materials/open-books/tong-classical-dynamics.pdf",
           "docFile": "tong-classical-dynamics.pdf",
           "pageNum": 86,
-          "totalPages": 139
+          "totalPages": 139,
+          "endPageNum": 139
         }
       ],
       "diagramType": "yau-poincare"
@@ -1010,7 +1016,8 @@
           "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
           "docFile": "griffiths-electrodynamics-cn.pdf",
           "pageNum": 320,
-          "totalPages": 378
+          "totalPages": 378,
+          "endPageNum": 364
         },
         {
           "bookTitle": "David Tong《Electromagnetism》",
@@ -1018,7 +1025,8 @@
           "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
           "docFile": "tong-electromagnetism.pdf",
           "pageNum": 103,
-          "totalPages": 236
+          "totalPages": 236,
+          "endPageNum": 141
         },
         {
           "bookTitle": "Griffiths《电动力学导论》",
@@ -1026,7 +1034,8 @@
           "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
           "docFile": "griffiths-electrodynamics-cn.pdf",
           "pageNum": 54,
-          "totalPages": 378
+          "totalPages": 378,
+          "endPageNum": 86
         }
       ],
       "diagramType": "yau-radiation"
@@ -1120,7 +1129,8 @@
           "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
           "docFile": "griffiths-electrodynamics-cn.pdf",
           "pageNum": 144,
-          "totalPages": 378
+          "totalPages": 378,
+          "endPageNum": 177
         },
         {
           "bookTitle": "David Tong《Electromagnetism》",
@@ -1128,7 +1138,8 @@
           "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
           "docFile": "tong-electromagnetism.pdf",
           "pageNum": 49,
-          "totalPages": 236
+          "totalPages": 236,
+          "endPageNum": 74
         },
         {
           "bookTitle": "Griffiths《电动力学导论》",
@@ -1136,7 +1147,8 @@
           "pdfUrl": "materials/textbooks/griffiths-electrodynamics-cn.pdf",
           "docFile": "griffiths-electrodynamics-cn.pdf",
           "pageNum": 197,
-          "totalPages": 378
+          "totalPages": 378,
+          "endPageNum": 233
         }
       ],
       "diagramType": "yau-multipole"
@@ -1223,7 +1235,8 @@
           "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
           "docFile": "tong-statistical-physics.pdf",
           "pageNum": 68,
-          "totalPages": 191
+          "totalPages": 191,
+          "endPageNum": 113
         },
         {
           "bookTitle": "David Tong《Statistical Physics》",
@@ -1231,7 +1244,8 @@
           "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
           "docFile": "tong-statistical-physics.pdf",
           "pageNum": 7,
-          "totalPages": 191
+          "totalPages": 191,
+          "endPageNum": 67
         }
       ],
       "diagramType": "yau-quantum-gas"
@@ -1325,7 +1339,8 @@
           "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
           "docFile": "tong-statistical-physics.pdf",
           "pageNum": 7,
-          "totalPages": 191
+          "totalPages": 191,
+          "endPageNum": 67
         },
         {
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
@@ -1333,7 +1348,8 @@
           "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
           "docFile": "carroll-gr-arxiv-9712019.pdf",
           "pageNum": 171,
-          "totalPages": 238
+          "totalPages": 238,
+          "endPageNum": 223
         },
         {
           "bookTitle": "David Tong《General Relativity》",
@@ -1341,7 +1357,8 @@
           "pdfUrl": "materials/open-books/tong-general-relativity.pdf",
           "docFile": "tong-general-relativity.pdf",
           "pageNum": 240,
-          "totalPages": 290
+          "totalPages": 290,
+          "endPageNum": 265
         }
       ],
       "diagramType": "yau-ising"
@@ -1435,7 +1452,8 @@
           "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
           "docFile": "tong-topics-qm.pdf",
           "pageNum": 10,
-          "totalPages": 251
+          "totalPages": 251,
+          "endPageNum": 30
         },
         {
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
@@ -1443,7 +1461,8 @@
           "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
           "docFile": "binney-skinner-oxford-qm.pdf",
           "pageNum": 68,
-          "totalPages": 310
+          "totalPages": 310,
+          "endPageNum": 83
         },
         {
           "bookTitle": "David Tong《Quantum Mechanics》",
@@ -1451,7 +1470,8 @@
           "pdfUrl": "materials/open-books/tong-quantum-mechanics.pdf",
           "docFile": "tong-quantum-mechanics.pdf",
           "pageNum": 66,
-          "totalPages": 133
+          "totalPages": 133,
+          "endPageNum": 97
         }
       ],
       "diagramType": "yau-wavepacket"
@@ -1538,7 +1558,8 @@
           "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
           "docFile": "binney-skinner-oxford-qm.pdf",
           "pageNum": 46,
-          "totalPages": 310
+          "totalPages": 310,
+          "endPageNum": 66
         },
         {
           "bookTitle": "Binney & Skinner《Quantum Mechanics》",
@@ -1546,7 +1567,8 @@
           "pdfUrl": "materials/textbooks/binney-skinner-oxford-qm.pdf",
           "docFile": "binney-skinner-oxford-qm.pdf",
           "pageNum": 148,
-          "totalPages": 310
+          "totalPages": 310,
+          "endPageNum": 189
         },
         {
           "bookTitle": "David Tong《Topics in QM》",
@@ -1554,7 +1576,8 @@
           "pdfUrl": "materials/open-books/tong-topics-qm.pdf",
           "docFile": "tong-topics-qm.pdf",
           "pageNum": 113,
-          "totalPages": 251
+          "totalPages": 251,
+          "endPageNum": 155
         }
       ],
       "diagramType": "yau-hydrogen"
@@ -1641,7 +1664,8 @@
           "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
           "docFile": "carroll-gr-arxiv-9712019.pdf",
           "pageNum": 136,
-          "totalPages": 238
+          "totalPages": 238,
+          "endPageNum": 148
         },
         {
           "bookTitle": "Matthias Blau《GR Notes (2025)》",
@@ -1649,7 +1673,8 @@
           "pdfUrl": "materials/textbooks/blau-bern-gr-2025.pdf",
           "docFile": "blau-bern-gr-2025.pdf",
           "pageNum": 247,
-          "totalPages": 1055
+          "totalPages": 1055,
+          "endPageNum": 248
         },
         {
           "bookTitle": "Sean Carroll《GR Lecture Notes》",
@@ -1657,7 +1682,8 @@
           "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
           "docFile": "carroll-gr-arxiv-9712019.pdf",
           "pageNum": 171,
-          "totalPages": 238
+          "totalPages": 238,
+          "endPageNum": 223
         }
       ],
       "diagramType": "yau-killing"
@@ -1751,7 +1777,8 @@
           "pdfUrl": "materials/textbooks/carroll-gr-arxiv-9712019.pdf",
           "docFile": "carroll-gr-arxiv-9712019.pdf",
           "pageNum": 171,
-          "totalPages": 238
+          "totalPages": 238,
+          "endPageNum": 223
         },
         {
           "bookTitle": "David Tong《General Relativity》",
@@ -1759,7 +1786,8 @@
           "pdfUrl": "materials/open-books/tong-general-relativity.pdf",
           "docFile": "tong-general-relativity.pdf",
           "pageNum": 240,
-          "totalPages": 290
+          "totalPages": 290,
+          "endPageNum": 265
         },
         {
           "bookTitle": "David Tong《Statistical Physics》",
@@ -1767,7 +1795,8 @@
           "pdfUrl": "materials/open-books/tong-statistical-physics.pdf",
           "docFile": "tong-statistical-physics.pdf",
           "pageNum": 114,
-          "totalPages": 191
+          "totalPages": 191,
+          "endPageNum": 146
         }
       ],
       "diagramType": "yau-schwarzschild"
@@ -1861,7 +1890,8 @@
           "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
           "docFile": "srednicki-ucsb-qft.pdf",
           "pageNum": 205,
-          "totalPages": 616
+          "totalPages": 616,
+          "endPageNum": 209
         },
         {
           "bookTitle": "Sidney Coleman《Harvard QFT》",
@@ -1869,7 +1899,8 @@
           "pdfUrl": "materials/textbooks/coleman-harvard-qft.pdf",
           "docFile": "coleman-harvard-qft.pdf",
           "pageNum": 289,
-          "totalPages": 335
+          "totalPages": 335,
+          "endPageNum": 335
         },
         {
           "bookTitle": "Mark Srednicki《QFT》",
@@ -1877,7 +1908,8 @@
           "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
           "docFile": "srednicki-ucsb-qft.pdf",
           "pageNum": 144,
-          "totalPages": 616
+          "totalPages": 616,
+          "endPageNum": 151
         }
       ],
       "diagramType": "yau-rgflow"
@@ -1971,7 +2003,8 @@
           "pdfUrl": "materials/textbooks/srednicki-ucsb-qft.pdf",
           "docFile": "srednicki-ucsb-qft.pdf",
           "pageNum": 335,
-          "totalPages": 616
+          "totalPages": 616,
+          "endPageNum": 338
         },
         {
           "bookTitle": "David Tong《QFT》",
@@ -1979,7 +2012,8 @@
           "pdfUrl": "materials/open-books/tong-qft.pdf",
           "docFile": "tong-qft.pdf",
           "pageNum": 130,
-          "totalPages": 155
+          "totalPages": 155,
+          "endPageNum": 155
         },
         {
           "bookTitle": "David Tong《Electromagnetism》",
@@ -1987,7 +2021,8 @@
           "pdfUrl": "materials/open-books/tong-electromagnetism.pdf",
           "docFile": "tong-electromagnetism.pdf",
           "pageNum": 103,
-          "totalPages": 236
+          "totalPages": 236,
+          "endPageNum": 141
         }
       ],
       "diagramType": "yau-feynman"

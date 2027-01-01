@@ -1338,8 +1338,8 @@ function YauPoinsotLab({ onJumpToExam }: LabWidgetProps) {
     axisChoice === 'axis2'
       ? '中间主轴 I₂（双曲鞍点：周期性 180° 翻转失稳！）'
       : axisChoice === 'axis1'
-        ? '最小主轴 I₁（稳定闭环极迹）'
-        : '最大主轴 I₃（稳定闭环极迹）';
+        ? '最小主轴 I₁（稳定闭合极迹）'
+        : '最大主轴 I₃（稳定闭合极迹）';
 
   const handleReset = () => {
     setI1(1.0);
